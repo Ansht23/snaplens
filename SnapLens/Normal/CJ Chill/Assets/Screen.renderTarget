@@ -1,0 +1,20 @@
+- !<RenderTarget/631fad1e-c27f-4da3-ab3a-492515ec5adf>
+  PackagePath: ""
+  UseScreenResolution: true
+  AllocateMips: false
+  Resolution:
+    x: 900
+    y: 1600
+  ResolutionScale: 1.000000
+  AntialiasingMode: Disabled
+  AntialiasingQuality: X4
+  MSAAStrategy: OnlyWhenRequired
+  TAASharpening: 1.000000
+  TAADebug: false
+  TAAColorClamping: true
+  TAAVelocityDilation: true
+  TAADebugConsts: {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}
+  ClearColorOption: BackgroundTexture
+  ClearColor: {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}
+  InputTexture: !<reference> b51da934-2481-4325-aae3-41c8b70f68cc
+  DepthBuffer: Auto
