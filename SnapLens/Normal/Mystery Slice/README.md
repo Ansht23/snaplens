@@ -13,7 +13,7 @@ Tap to slice the tiles. Can you guess the hidden picture before it comes into fo
 
 Open `Mystery Slice.esproj` in Lens Studio 5.26 with the accompanying `Assets` folder, `icon.png` and `preview.mp4` together. The icon is a 320 × 320 PNG. The silent 9:16 preview shows gameplay without giving away the photo.
 
-Tap anywhere to start. Every tap subdivides the mosaic. The visible photo area determines when all tiles have reached one source pixel. Pausing leaves the picture unchanged. Tap **Tap to Replay** to restart.
+Tap anywhere to make the first slice. Each new touch makes one cut. Slice 72 reveals the original photo full-screen. Pausing leaves the mosaic unchanged, and holding a finger down adds no cuts. Use **Tap to Replay** to restart.
 
 ## Before submitting
 

@@ -30,6 +30,7 @@
     burst: false
     art: false
     photo: false
+    tiles: false
   ScriptTypesHidden:
     {}
   ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
@@ -43,6 +44,7 @@
       burst: !<reference.Texture> 00000000-0000-0000-0000-000000000000
       art: !<reference.Texture> 00000000-0000-0000-0000-000000000000
       photo: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      tiles: !<reference.Texture> 00000000-0000-0000-0000-000000000000
   ScriptTypes:
     -
       {}

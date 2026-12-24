@@ -3,8 +3,11 @@
 //@input Asset.Texture burst
 //@input Asset.Texture art
 //@input Asset.Texture photo
+//@input Asset.Texture tiles
 
-// Each cut subdivides source-pixel rectangles. There is no score or tap limit.
+// Advance once per touch-down, regardless of frame rate or display size.
+var FINAL_SLICE=72, slices=0;
+var dirty=true, settled=false;
 var camera=script.getSceneObject().getComponent("Component.Camera");
 var lastTap=-100,viewScale=1,W=1000,H=1800,unit=1;
 var PI=Math.PI;
@@ -45,111 +48,43 @@ function Batch(name,texture,order,dimX,dimY){
 var intro=new Batch("Sunburst",script.burst,1,768,1366);
 var knife=new Batch("Slice",script.art,4,1024,1024);
 var ui=new Batch("Prompts",script.art,5,1024,1024);
-var pixels,display,picture,sourceWidth,sourceHeight,sourceData,outputData;
-var photoW,photoH,left,bottom,axes,pass,cut,started=false;
-var shading={};
-function loadPhoto(){
-    sourceWidth=script.photo.getWidth();
-    sourceHeight=script.photo.getHeight();
-    if(sourceWidth<1||sourceHeight<1)return;
-    // The only input is the local gorilla JPEG. Read once, then reuse the copy.
-    pixels=ProceduralTextureProvider.createFromTexture(script.photo);
-    sourceData=new Uint8Array(sourceWidth*sourceHeight*4);
-    pixels.control.getPixels(0,0,sourceWidth,sourceHeight,sourceData);
-    outputData=new Uint8Array(sourceData.length);
-    display=ProceduralTextureProvider.createWithFormat(sourceWidth,sourceHeight,TextureFormat.RGBA8Unorm);
-    picture=new Batch("Photo mosaic",display,2,sourceWidth,sourceHeight);
+// All mosaic stages are baked into a single 4 x 3 atlas. At most two
+// adjoining rectangles are visible, even during the finest pass.
+var grid=new Batch("Mosaic",script.tiles,2,1024,1536);
+var photo=new Batch("Photo",script.photo,3,612,459);
+function passFor(count){
+    var level=0,n=1;
+    while(count>=n){
+        count-=n;
+        level++;
+        if(level%2===0)n*=2;
+    }
+    return {level:level,vertical:level%2===1,split:count/n,line:(count+.5)/n};
 }
-function prepare(){
-    // Crop to cover the viewport, keeping the nose and hand in focus.
-    var scale=Math.max(W/sourceWidth,H/sourceHeight);
-    photoW=Math.max(1,Math.min(sourceWidth,Math.round(W/scale)));
-    photoH=Math.max(1,Math.min(sourceHeight,Math.round(H/scale)));
-    left=Math.max(0,Math.min(sourceWidth-photoW,Math.round(sourceWidth*260/612-photoW/2)));
-    bottom=Math.max(0,Math.min(sourceHeight-photoH,Math.round(sourceHeight*244/459-photoH/2)));
-    axes=[[[left,left+photoW]],[[bottom,bottom+photoH]]];
-    // Initialize the margins to avoid transparent fringes with bilinear filtering.
-    outputData.set(sourceData);
-    pass=nextPass(photoH>=photoW?1:0);
-    started=true;
+function tileRegion(level,x,y,w,h){
+    var u=256*(level%4),v=512*Math.floor(level/4);
+    grid.rect((x-.5)*W,(y-.5)*H,w*W,h*H,u+.5+255*x,v+.5+511*y,255*w,511*h);
 }
-function nextPass(axis){
-    for(var k=0;k<2;k++,axis=1-axis){
-        var bands=axes[axis],pending=[];
-        for(var i=0;i<bands.length;i++)if(bands[i][1]-bands[i][0]>1)pending.push(bands[i]);
-        if(pending.length){
-            // Narrower strips can be sliced together as the grid becomes finer.
-            var group=Math.max(1,Math.round(.58*Math.pow(bands.length,2/3)));
-            return {axis:axis,pending:pending,index:0,group:group};
+function drawBoard(){
+    if(slices===FINAL_SLICE){
+        // Use the original image and preserve its aspect ratio at every phone size.
+        var scale=Math.max(W/612,H/459);
+        var w=W/scale,h=H/scale;
+        var l=Math.max(0,Math.min(612-w,260-w/2));
+        var t=Math.max(0,Math.min(459-h,215-h/2));
+        photo.rect(-W/2,-H/2,W,H,l,t,w,h);
+    }else if(slices>0){
+        var p=passFor(slices),q=p.split;
+        if(p.vertical){
+            tileRegion(p.level,q,0,1-q,1);
+            if(q>0)tileRegion(p.level+1,0,0,q,1);
+        }else{
+            tileRegion(p.level,0,q,1,1-q);
+            if(q>0)tileRegion(p.level+1,0,0,1,q);
         }
     }
-    return null;
-}
-// Cache the bevel per tile size. The edge disappears at fine resolutions.
-function lightMap(w,h){
-    var key=w+"x"+h;
-    if(shading[key])return shading[key];
-    var d=Math.min(w,h),radius=Math.min(14,d*.2);
-    var result=new Uint8Array(w*h),strength=clamp((d-2)/9);
-    for(var y=0;y<h;y++)for(var x=0;x<w;x++){
-        var dx=Math.max(0,radius-Math.min(x+.5,w-x-.5));
-        var dy=Math.max(0,radius-Math.min(y+.5,h-y-.5));
-        var depth=Math.sqrt(dx*dx+dy*dy)/radius;
-        var light=depth>1?-.73:depth*(-.25+((x<w/2 ? .31:-.31)*dx+(y<h/2?-.83:.78)*dy)*.4/radius);
-        result[y*w+x]=Math.round(128*(1+strength*light));
-    }
-    shading[key]=result;
-    return result;
-}
-function paint(xs,ys){
-    var w=xs[1]-xs[0],h=ys[1]-ys[0],i,x,y;
-    var r=0,g=0,b=0;
-    var start=(ys[0]*sourceWidth+xs[0])*4;
-    if(w===1&&h===1){
-        outputData[start]=sourceData[start];outputData[start+1]=sourceData[start+1];
-        outputData[start+2]=sourceData[start+2];outputData[start+3]=sourceData[start+3];
-        return;
-    }
-    for(y=0;y<h;y++){
-        i=start+y*sourceWidth*4;
-        for(x=0;x<w;x++,i+=4){
-            r+=sourceData[i];g+=sourceData[i+1];b+=sourceData[i+2];
-        }
-    }
-    var factor=1/(w*h);
-    r=Math.round(r*factor);g=Math.round(g*factor);b=Math.round(b*factor);
-    var bevel=w>2&&h>2?lightMap(w,h):null;
-    for(y=0;y<h;y++){
-        i=start+y*sourceWidth*4;
-        for(x=0;x<w;x++,i+=4){
-            var m=bevel?bevel[y*w+x]:128;
-            outputData[i]=Math.min(255,(r*m)>>7);
-            outputData[i+1]=Math.min(255,(g*m)>>7);
-            outputData[i+2]=Math.min(255,(b*m)>>7);
-        }
-    }
-}
-function subdivide(){
-    var axis=pass.axis,across=axes[1-axis];
-    var end=Math.min(pass.pending.length,pass.index+pass.group);
-    var first=pass.pending[pass.index][0],last=pass.pending[end-1][1];
-    var line=axis===0?((first+last)/2-left)/photoW:1-((first+last)/2-bottom)/photoH;
-    cut={vertical:axis===0,line:line};
-    while(pass.index<end){
-        var band=pass.pending[pass.index++],mid=Math.floor((band[0]+band[1])/2);
-        var other=[mid,band[1]];
-        band[1]=mid;
-        axes[axis].push(other);
-        for(var j=0;j<across.length;j++){
-            if(axis===0){paint(band,across[j]);paint(other,across[j]);}
-            else{paint(across[j],band);paint(across[j],other);}
-        }
-    }
-    display.control.setPixels(0,0,sourceWidth,sourceHeight,outputData);
-    if(pass.index===pass.pending.length){
-        axes[axis].sort(function(a,b){return a[0]-b[0];});
-        pass=nextPass(1-axis);
-    }
+    grid.flush();
+    photo.flush();
 }
 function spark(x,y,r,gold){
     ui.rect(x-r,y-1.2*r,r*2,r*2.4,gold?850:32,408,140,174);
@@ -175,13 +110,11 @@ function drawCut(prev,age){
     ui.pose(0,1,0);
 }
 function drawGame(age){
-    // Keep the very same texture on screen from the first split to the last pixel.
-    picture.rect(-W*.5,-H*.5,W,H,left,sourceHeight-bottom-photoH,photoW,photoH);
-    drawCut(cut,age);
-    if(!pass){
-        if(age>.9)button(2,H*.29,365*unit);
+    if(slices===FINAL_SLICE){
+        if(age>=.9)button(2,H*.29,365*unit);
         return;
     }
+    drawCut(passFor(slices-1),age);
     var titleWidth=unit*764;
     ui.rect(-titleWidth*.5,-H*.304-titleWidth*.121,titleWidth,titleWidth*.242,0,0,1024,248);
     button(1,H*.28,(444-23*(1-clamp(age/.17)))*unit);
@@ -201,27 +134,30 @@ function drawIntro(now){
 }
 global.touchSystem.touchBlocking=true;
 script.createEvent("TouchStartEvent").bind(function(e){
-    if(!picture)return;
     var now=getTime();
-    if(started&&!pass){
+    if(slices===FINAL_SLICE){
+        // Ignore follow-through taps. Only the replay control can restart the Lens.
         var p=e.getTouchPosition();
-        if(now-lastTap<=.9||Math.abs(p.x-.5)*W>222*unit||Math.abs(p.y-.79)*H>85*unit)return;
-        started=false;
-        return;
+        if(now-lastTap<.9||Math.abs(p.x-.5)*W>222*unit||Math.abs(p.y-.79)*H>85*unit)return;
+        slices=0;
+    }else{
+        slices++;
     }
-    if(!started)prepare();
-    if(pass)subdivide();
     lastTap=now;
+    dirty=true;
 });
 script.createEvent("UpdateEvent").bind(function(){
     var extent=camera.getOrthographicSize();
     if(extent.x<=0||extent.y<=0)return;
-    viewScale=extent.x/1000;
-    W=1000;H=extent.y/viewScale;
-    unit=Math.min(W/1000,H/1550);
-    if(!picture)loadPhoto();
-    var now=getTime();
-    if(!started)drawIntro(now);
-    else drawGame(now-lastTap);
-    intro.flush();if(picture)picture.flush();knife.flush();ui.flush();
+    var nextScale=extent.x/1000,nextH=extent.y/nextScale;
+    if(nextScale!==viewScale||nextH!==H)dirty=true;
+    if(slices>0&&settled&&!dirty)return;
+    viewScale=nextScale;H=nextH;
+    unit=Math.min(1,H/1550);
+    var now=getTime(),age=now-lastTap;
+    if(dirty){drawBoard();dirty=false;}
+    if(slices===0)drawIntro(now);
+    else drawGame(age);
+    intro.flush();knife.flush();ui.flush();
+    settled=slices>0&&age>=(slices===FINAL_SLICE ? .9 : .33);
 });

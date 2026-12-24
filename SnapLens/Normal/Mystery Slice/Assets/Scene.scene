@@ -74,6 +74,7 @@
       burst: !<reference.Texture> 84782b14-df53-4e60-982b-3a39796ede38
       art: !<reference.Texture> f5292cf1-5cd8-4595-b396-9f8d6996a16d
       photo: !<reference.Texture> 76fe9ad1-3a46-4fe6-967a-f9d46ba8d40f
+      tiles: !<reference.Texture> a86bd22a-4907-4d6f-a027-98482ff0f078
   ScriptTypes:
     "":
       {}
