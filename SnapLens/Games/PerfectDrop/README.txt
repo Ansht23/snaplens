@@ -1,14 +1,11 @@
-PERFECT DROP ? CANDY CATCH
+Candy Catch
 
-Open PerfectDrop.esproj in Lens Studio. Reopen the project to reload the rebuilt scene if an older scene is still open.
-Tap LET'S PLAY, then drag left/right to move the character. Each collected candy adds 1 point. Each missed candy costs 1 life. Three misses end the run. Tap PLAY AGAIN to restart.
-Fall speed and spawn frequency increase with score, with a maximum speed to keep play manageable. Best score persists locally.
+Open PerfectDrop.esproj in Lens Studio. Keep the existing Lens identity when updating Candy Catch.
+Drag the character to catch candy. Each catch earns one point and plays the bite sound. Three misses end a run.
+LeaderboardInfo initializes the CandyCatch board on startup and submits completed runs on Snapchat. Snapchat controls the game action bar. The offline preview has no social data.
 
-Rendering now uses native scene meshes, a dedicated orthographic camera and a bundled font/material. The old procedural texture renderer was replaced.
-PlayOffline.html runs the same game scripts in a browser. Rebuild it with node tools/preview.cjs.
+Publishing files: icon.png and preview.mp4 are referenced by the project. The preview uses the offline renderer and automated movement. Check the Lens name, media, bite sound and Snapchat action bar on device before manual submission.
+Suggested description: Catch the falling candy as it speeds up. How many can you munch before three slip past?
 
-Verified locally: scoring, speed increase, three misses, restart, character bounds and drag input, browser rendering without errors.
-Live Lens Studio and phone validation remain pending; Lens Studio MCP tools are unavailable in this chat. Existing publishing icon/video may still show the previous coin game and should be replaced before publishing.
-Original assets backed up at ../.checks/perfect-drop/original-before-candy.
-
-Candy eater: each catch animates a bite and plays the Sound-generated Assets/Audio/bite.wav. The copied LeaderboardInfo package supplies the native LeaderboardModule asset. Scores submit at game over; LEADERBOARD opens Snapchat rankings. No sample rankings are displayed. Live score saving/display still need phone verification.
+Run node tools/check-inputs.cjs and node tools/check-leaderboard.cjs for local checks. These use simulated device calls.
+Run node tools/preview.cjs to rebuild PlayOffline.html. To regenerate the publishing copies, run node tools/publishing.cjs with Playwright, Edge and FFmpeg available. Set CANDY_FFMPEG for a custom executable. Reimport regenerated media in Lens Studio.

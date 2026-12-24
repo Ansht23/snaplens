@@ -32,7 +32,7 @@
     biteSound: false
     camera: false
     font: false
-    leaderboardModule: false
+    leaderboardInfo: false
     material: false
   ScriptTypesHidden:
     {}
@@ -46,8 +46,8 @@
     - material: !<reference.Material> 00000000-0000-0000-0000-000000000000
       camera: !<reference.Camera> 00000000-0000-0000-0000-000000000000
       font: !<reference.Font> 00000000-0000-0000-0000-000000000000
-      biteSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
-      leaderboardModule: !<reference.LeaderboardModule> 00000000-0000-0000-0000-000000000000
+      biteSound: !<reference.AudioTrackAsset> 68b41cd3-c53f-459d-b42e-1e1011e6e525
+      leaderboardInfo: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
   ScriptTypes:
     -
       {}

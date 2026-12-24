@@ -3,7 +3,7 @@
 //@input Component.Camera camera
 //@input Asset.Font font
 //@input Asset.AudioTrackAsset biteSound
-//@input Asset.LeaderboardModule leaderboardModule
+//@input Component.ScriptComponent leaderboardInfo
 var Rules=require("./CandyGame");
 global.touchSystem.touchBlocking=true;
 var root=script.getSceneObject(), mats={}, texts={}, sounds={}, pi=Math.PI;
@@ -185,97 +185,46 @@ var footer=node('Instructions');place(footer,0,755);
 label('hint',footer,0,0,17,dark,'DRAG LEFT & RIGHT',240);
 label('best',footer,0,25,12,'886f83','BEST 0',240);
 var modal=paint('Welcome and results',root,260,function(P,B,E,L){
-    B(0,'e9d4d4',-171,276,342,259,27);
-    B(1,'ffffff',-171,269,342,259,27);
-    B(2,'fce6ee',-162,278,324,241,21);
-    B(3,'d65783',-135,455,270,53,18);
-    B(4,'f06f98',-135,450,270,53,18);
+    B(0,'e9d4d4',-171,276,342,229,27);
+    B(1,'ffffff',-171,269,342,229,27);
+    B(2,'fce6ee',-162,278,324,211,21);
+    B(3,'d65783',-135,425,270,53,18);
+    B(4,'f06f98',-135,420,270,53,18);
 });place(modal,0,0);
 label('modalTitle',modal,0,306,32,dark,'CANDY CATCH',280);
 label('modalLine1',modal,0,353,18,dark,'Move to munch the candy',280);
 label('modalLine2',modal,0,384,15,'886f83','',280);
-label('modalLine3',modal,0,411,15,'886f83','',280);
-label('button',modal,0,476,22,'ffffff',"LET'S PLAY",280);
+label('button',modal,0,446,22,'ffffff',"LET'S PLAY",280);
 var decor=[];
 for(var d=0;d<3;d++){var item=candyVisual(root,'display',d,80);decor.push(item);}
 
-var boardOpen=false;
-var trophy=paint('Leaderboard button',root,250,function(P,B,E,L){B(0,'493756',-87,-19,174,38,14);});place(trophy,0,723);label('trophy',trophy,0,0,14,'ffffff','LEADERBOARD',255);
-var boardPanel=paint('Leaderboard status',root,400,function(P,B,E,L){B(0,'fff8ee',-185,270,370,280,20);});place(boardPanel,0,0);
-label('offlineBoard',boardPanel,0,310,19,dark,'',410);label('boardDetail',boardPanel,0,350,13,dark,'',410);
-label('boardInfo',boardPanel,0,395,13,dark,'',410);label('boardBest',boardPanel,0,480,16,pink,'',410);
-label('boardClose',boardPanel,0,520,13,dark,'TAP TO CLOSE',410);label('resultUpload',modal,0,425,10,dark,'',285);
-function isSnapchat(){return global.deviceInfoSystem&&!global.deviceInfoSystem.isEditor()&&!global.deviceInfoSystem.isCameraKit();}
-var submittedMatch=-1,nativeBoard=script.leaderboardModule,lastScore=null;
-var scoreState='none',scoreError='',scoreToken=0,scoreSince=0;
-var boardState='idle',boardError='',boardToken=0,boardSince=0,pendingOpen=false;
-function boardFailure(message){
-    boardState='error';boardError=String(message||'Snapchat could not open the leaderboard.');pendingOpen=false;
-    print('Candy Catch leaderboard: '+boardError);
+// Snapchat owns the game action bar. Use the same startup component as Mango Mania.
+var leaderboard=script.leaderboardInfo,submittedMatch=-1;
+function inSnapchat(){
+    var device=global.deviceInfoSystem;
+    return device&&!device.isEditor()&&!device.isCameraKit();
 }
-function requestNativeBoard(){
-    if(!boardOpen)return;
-    if(!nativeBoard||typeof nativeBoard.show!=='function'){boardFailure('Update Snapchat; native leaderboard API unavailable.');return;}
-    boardState='opening';boardSince=clock;var token=++boardToken;
-    try{nativeBoard.show(function(){
-        if(token!==boardToken||!boardOpen)return;
-        boardState='shown';pendingOpen=false;
-        print('Candy Catch: Snapchat leaderboard opened.');
-    },function(message){if(token===boardToken&&boardOpen)boardFailure(message);});}
-    catch(e){if(token===boardToken)boardFailure(e.message||e);}
-}
-function sendNativeScore(score){
-    if(!isSnapchat())return;
-    lastScore=score;scoreState='pending';scoreSince=clock;scoreError='';var token=++scoreToken;
-    function failed(message){
-        if(token!==scoreToken)return;
-        scoreState='error';scoreError=String(message||'Score submission failed.');
-        print('Candy Catch score not submitted: '+scoreError);
-        if(boardOpen)boardFailure(scoreError);
-    }
-    if(!nativeBoard||typeof nativeBoard.submitScore!=='function'){failed('Update Snapchat; native score API unavailable.');return;}
-    try{nativeBoard.submitScore(score,function(){
-        if(token!==scoreToken)return;
-        scoreState='saved';print('Candy Catch: Snapchat accepted score '+score+'.');
-        if(boardOpen&&pendingOpen)requestNativeBoard();
-    },failed);}catch(e){failed(e.message||e);}
-}
+if(leaderboard){
+    script.createEvent('OnStartEvent').bind(function(){
+        if(!inSnapchat())return;
+        leaderboard.getLeaderboard().then(function(board){
+            print('Candy Catch leaderboard initialized: '+board.name);
+        }).catch(function(error){print('Candy Catch leaderboard initialization failed: '+String(error));});
+    });
+}else if(inSnapchat())print('Candy Catch: missing LeaderboardInfo component');
 function submitResult(){
-    if(submittedMatch===game.matchId)return;submittedMatch=game.matchId;
-    try{if(storage)storage.putInt('perfectDropCandyBest',game.best);}catch(e){}
-    if(!isSnapchat())return;
-    sendNativeScore(game.score);
+    if(submittedMatch===game.matchId)return;
+    submittedMatch=game.matchId;
+    if(!leaderboard||!inSnapchat())return;
+    function failed(error){print('Candy Catch score submission failed: '+String(error));}
+    try{
+        leaderboard.submitScoreAsync(game.score).then(function(){
+            print('Candy Catch score submitted.');
+        }).catch(failed);
+    }catch(error){failed(error);}
 }
-function openBoard(){
-    cancelInput();boardOpen=true;game.paused=true;activeTouch=null;
-    pendingOpen=true;boardError='';boardState='waiting';
-    if(!isSnapchat()){pendingOpen=false;boardState='offline';return;}
-    if(scoreState==='pending')return;
-    if(scoreState==='error'&&lastScore!==null){sendNativeScore(lastScore);return;}
-    requestNativeBoard();
-}
-function closeBoard(){boardOpen=false;game.paused=false;pendingOpen=false;boardToken++;}
-function updateLeaderboardStatus(){
-    if(scoreState==='pending'&&clock-scoreSince>12){
-        scoreToken++;scoreState='error';scoreError='Score request timed out. Check your connection.';
-        if(boardOpen)boardFailure(scoreError);
-    }
-    if(boardState==='opening'&&clock-boardSince>10){boardToken++;boardFailure('Leaderboard request timed out. Try again.');}
-    var first='',second='',action='';
-    if(boardState==='offline'){first='Open this lens in Snapchat';second='Live rankings are unavailable here.';}
-    if(boardState==='waiting'){first='Saving your score...';second='Waiting for Snapchat confirmation.';}
-    if(boardState==='opening'){first='Opening Snapchat...';second='Loading the native leaderboard.';}
-    if(boardState==='shown'){first='Leaderboard opened in Snapchat';second='Return here after closing it.';}
-    if(boardState==='error'){
-        first='Leaderboard unavailable';second=boardError.length>37?boardError.slice(0,34)+'...':boardError;action='TAP HERE TO RETRY';
-    }
-    say('offlineBoard',first);say('boardDetail',second);say('boardBest',action);
-    say('boardInfo',boardState==='error'?'Your score is kept locally.':'Scores load directly in Snapchat');
-    say('resultUpload',!isSnapchat()?'LOCAL BEST SAVED':scoreState==='saved'?'SCORE SAVED IN SNAPCHAT':scoreState==='pending'?'SAVING SCORE...':'SCORE NOT SAVED - TAP TROPHY TO RETRY');
-}
-
 function updateVisuals(){
-    boardPanel.enabled=boardOpen;texts.resultUpload.getSceneObject().enabled=game.phase==='over';updateLeaderboardStatus();if(game.phase==='over')submitResult();
+    if(game.phase==='over'){cancelInput();submitResult();}
     var playing=game.phase==='playing';modal.enabled=!playing;notice.enabled=playing&&game.noticeTime>0;
     place(basket,game.basketX,610,1);
     var caught=game.score>previousScore;previousScore=game.score;
@@ -292,10 +241,10 @@ function updateVisuals(){
     for(i=0;i<decor.length;i++){decor[i].enabled=!playing;place(decor[i],-100+i*100,225,1,Math.sin(clock+i)*.16);}
     if(game.phase==='over'){
         say('modalTitle','SWEET RUN!');say('modalLine1',game.score+' CANDIES COLLECTED');
-        say('modalLine2','BEST '+game.best);say('modalLine3','Three misses. Try for more!');say('button','PLAY AGAIN');
+        say('modalLine2','BEST '+game.best);say('button','PLAY AGAIN');
     }else{
         say('modalTitle','CANDY CATCH');say('modalLine1','Move to munch the candy');
-        say('modalLine2','');say('modalLine3','');say('button',"LET'S PLAY");
+        say('modalLine2','BEST '+game.best);say('button',"LET'S PLAY");
     }
     if(storage&&game.best>savedBest){try{storage.putInt('perfectDropCandyBest',game.best);savedBest=game.best;}catch(e){storage=null;}}
 }
@@ -303,12 +252,12 @@ var activeTouch=null;
 function screenPoint(e){var p=script.camera.screenSpaceToWorldSpace(e.getTouchPosition(),40);return {x:p.x*40,y:400-p.y*40};}
 function touchId(e){return e.getTouchId?e.getTouchId():0;}
 function down(e){
-    if(activeTouch!==null)return;
+    if(activeTouch!==null&&game.phase==='playing')return;
     var p=screenPoint(e);
-    if(boardOpen){if(boardState==='error'&&Math.abs(p.y-480)<25)openBoard();else closeBoard();updateVisuals();return;}
-    if(Math.abs(p.x)<90&&Math.abs(p.y-723)<23){openBoard();updateVisuals();return;}
     if(game.phase!=='playing'){
-        if(Math.abs(p.x)<=150&&p.y>=440&&p.y<=515){game.start();updateVisuals();}
+        if(Math.abs(p.x)<=150&&p.y>=410&&p.y<=485){
+            game.start();updateVisuals();
+        }
         return;
     }
     activeTouch=touchId(e);game.move(p.x);updateVisuals();
@@ -323,6 +272,6 @@ script.createEvent('OnDisableEvent').bind(cancelInput);
 script.createEvent('UpdateEvent').bind(function(){
     var view=script.camera.getOrthographicSize();
     if(view.x>0&&view.y>0){var fit=Math.max(10/view.x,20/view.y);if(Math.abs(fit-1)>.001)script.camera.size*=fit;}
-    var dt=Math.max(0,Math.min(getDeltaTime(),.08));clock+=dt;chew=Math.max(0,chew-dt);if(!boardOpen)game.tick(dt);updateVisuals();
+    var dt=Math.max(0,Math.min(getDeltaTime(),.08));clock+=dt;chew=Math.max(0,chew-dt);game.tick(dt);updateVisuals();
 });
 updateVisuals();

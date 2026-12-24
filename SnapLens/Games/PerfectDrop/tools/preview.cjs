@@ -11,7 +11,7 @@ const html=`<!doctype html><html lang="en"><meta charset="utf-8">
 body{margin:0;background:#172b3c;display:grid;place-items:center;height:100dvh;overflow:hidden}
 canvas{display:block;width:min(100vw,50dvh);height:min(200vw,100dvh);touch-action:none;cursor:pointer}
 </style>
-<canvas width="800" height="1600" aria-label="Candy Catch. Drag the basket to catch candy. Three misses end the game."></canvas>
+<canvas width="800" height="1600" aria-label="Candy Catch. Drag the character to catch candy. Three misses end the game."></canvas>
 <script>
 const exports={};
 (function(exports){${read('CandyGame.js')}
@@ -81,7 +81,7 @@ function render(){
 }
 const runtime=(function(require,vec3,vec4,quat,Rect,HorizontalAlignment,VerticalAlignment,MeshTopology,MeshIndexType,MeshBuilder,getDeltaTime){
 ${read('PerfectDrop.js')}
-return {game,cancelInput,updateVisuals,openBoard,closeBoard};
+return {game,cancelInput,updateVisuals};
 })(name=>name==='./CandyGame'?exports:null,Vector,Vector,{angleAxis:a=>a},{create(){}},{},{},{},{},Mesh,()=>dt);
 visuals.sort((a,b)=>a.renderOrder-b.renderOrder);
 function args(e){const r=canvas.getBoundingClientRect(),x=10*((e.clientX-r.left)/r.width-0.5),y=20*(0.5-(e.clientY-r.top)/r.height);return {getTouchPosition:()=>({x,y}),getTouchId:()=>e.pointerId};}

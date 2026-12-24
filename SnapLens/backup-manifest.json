@@ -1,7 +1,7 @@
 {
   "createdAt": "2026-12-24T05:04:59.851Z",
   "projectCount": 19,
-  "bytes": 90936755,
+  "bytes": 90458327,
   "files": [
     {
       "source": "MangoMania/Assets/Audio/boundary.wav",
@@ -834,14 +834,14 @@
     {
       "source": "PerfectDrop/Assets/PerfectDrop.js",
       "file": "SnapLens/Games/PerfectDrop/Assets/PerfectDrop.js",
-      "bytes": 16562,
-      "sha256": "0470f2f0faedaadbbb90287df064f53f63ad9215f0fd850056a1f907ccf88309"
+      "bytes": 12583,
+      "sha256": "6654db20d5be4e7c19a077b49fcc58abcb1360a9b675fb17426a997b7430b918"
     },
     {
       "source": "PerfectDrop/Assets/PerfectDrop.js.meta",
       "file": "SnapLens/Games/PerfectDrop/Assets/PerfectDrop.js.meta",
-      "bytes": 1686,
-      "sha256": "f1c909345b2dff206022ef18f026efb5ca3c36a93871f54936c485c836d88347"
+      "bytes": 1680,
+      "sha256": "0d40683ceb3af03e7410bfae02574ce5af3d7319ee33e054da43a4825a0abcdf"
     },
     {
       "source": "PerfectDrop/Assets/Render Target.renderTarget",
@@ -858,8 +858,8 @@
     {
       "source": "PerfectDrop/Assets/Scene.scene",
       "file": "SnapLens/Games/PerfectDrop/Assets/Scene.scene",
-      "bytes": 3371,
-      "sha256": "225f87f460a3fb854489167798fb5c0c2c25b82c12bc57e81f14bf3315872b4b"
+      "bytes": 5299,
+      "sha256": "5ac43bfb5d3aa4dac6fdb46887a2fcccfa1adacc484becf0e2d095675d9a0794"
     },
     {
       "source": "PerfectDrop/Assets/Scene.scene.meta",
@@ -870,8 +870,8 @@
     {
       "source": "PerfectDrop/icon.png",
       "file": "SnapLens/Games/PerfectDrop/icon.png",
-      "bytes": 410648,
-      "sha256": "5a68aeaf6dfc75cd18e7b743632a63f46c506946fb15c325bbf9cde1092d40af"
+      "bytes": 17061,
+      "sha256": "303c455712498cf86db41bc48efd8e11b938d2c5a43073c59286d4b32320056e"
     },
     {
       "source": "PerfectDrop/Packages/LeaderboardInfo.lsc",
@@ -888,44 +888,44 @@
     {
       "source": "PerfectDrop/PerfectDrop.esproj",
       "file": "SnapLens/Games/PerfectDrop/PerfectDrop.esproj",
-      "bytes": 1212,
-      "sha256": "b5c5fa238111fc6ac7238e01f42fc5840bc1797ea4ee6a4d0adc99060cd2f5bf"
+      "bytes": 1211,
+      "sha256": "fb2f3a3275215998ee7977442e30815d41cf18882f02ec3002d501bd0e2c7542"
     },
     {
       "source": "PerfectDrop/PlayOffline.html",
       "file": "SnapLens/Games/PerfectDrop/PlayOffline.html",
-      "bytes": 304417,
-      "sha256": "5255772784864176f0db5efb0e639d5cdaa1916f279c408d1523cf14d3c3505d"
+      "bytes": 300697,
+      "sha256": "cc6d55db4dd5f045a569291640296e091faa4a625ae24d8af72a9796668493fd"
     },
     {
       "source": "PerfectDrop/preview.mp4",
       "file": "SnapLens/Games/PerfectDrop/preview.mp4",
-      "bytes": 245512,
-      "sha256": "df719ab5d48222b87e534274c484e9c3704b73a9502eaeffe90151b4fd4765e4"
+      "bytes": 150970,
+      "sha256": "d431744dbbb3d6594d12082164ba885d8ded545c95c7a4f605dbc56cbed06764"
     },
     {
       "source": "PerfectDrop/publishing/Candy-Catch-icon.png",
       "file": "SnapLens/Games/PerfectDrop/publishing/Candy-Catch-icon.png",
-      "bytes": 19231,
-      "sha256": "6a9d61ef77ef9ffa95344ad29fc11e2f21a9dd3ff0403cfc6fcda1af0741c474"
+      "bytes": 17061,
+      "sha256": "303c455712498cf86db41bc48efd8e11b938d2c5a43073c59286d4b32320056e"
     },
     {
       "source": "PerfectDrop/publishing/Candy-Catch-preview.mp4",
       "file": "SnapLens/Games/PerfectDrop/publishing/Candy-Catch-preview.mp4",
-      "bytes": 136837,
-      "sha256": "d4bf8fe91063026b574f256aa6d30018b7e6cd5508d97f21b31b94182268563c"
+      "bytes": 150970,
+      "sha256": "d431744dbbb3d6594d12082164ba885d8ded545c95c7a4f605dbc56cbed06764"
     },
     {
       "source": "PerfectDrop/publishing/validation.json",
       "file": "SnapLens/Games/PerfectDrop/publishing/validation.json",
-      "bytes": 308,
-      "sha256": "3701818728bbe0557d5edf26679799073dd2e07d7ef6bbd9c93e38893d3ac075"
+      "bytes": 346,
+      "sha256": "4934c61f48e3ddb23f794527d4cc27bb833f2de6ef8e34fed3da01c8c55592d0"
     },
     {
       "source": "PerfectDrop/README.txt",
       "file": "SnapLens/Games/PerfectDrop/README.txt",
-      "bytes": 1462,
-      "sha256": "f0794a09c6ef5357eb45020ae3e6cdc264db99b0d11a6edfcf39661550829bb2"
+      "bytes": 1124,
+      "sha256": "a15b69b1ce0a47af1f833875aad1051f585d4945b42a54b10d07d2e7e9f0d958"
     },
     {
       "source": "PerfectDrop/THIRD_PARTY_LICENSES.md",
@@ -936,14 +936,14 @@
     {
       "source": "PerfectDrop/tools/preview.cjs",
       "file": "SnapLens/Games/PerfectDrop/tools/preview.cjs",
-      "bytes": 5672,
-      "sha256": "720028ef16bc1844d298580cffceb9c008a829a19e918d18307719bd791752f5"
+      "bytes": 5751,
+      "sha256": "d0ede471ac407d99baa56c7940b283bac4b6dc5b3b6860d42f9f9545cff5382d"
     },
     {
       "source": "PerfectDrop/tools/publishing.cjs",
       "file": "SnapLens/Games/PerfectDrop/tools/publishing.cjs",
-      "bytes": 3835,
-      "sha256": "7bc41ea3a5cfdf4feb59792920d5ab0c0a03f46633a433a64adb7a5884db6aa5"
+      "bytes": 3894,
+      "sha256": "9eb5b9e76e4f398207966457fbaca8d61f682eac7408164e8b5ec25f39b2e643"
     },
     {
       "source": "StreetShowdown/aiming.png",
@@ -2996,6 +2996,19 @@
       "file": "SnapLens/Normal/Varun Dhawan/Varun Dhawan.esproj",
       "bytes": 1212,
       "sha256": "53061134b6455b622de2a9c3fc9e1e22e9308ce9a370f47331182378f5970a66"
+    },
+    {
+      "source": "PerfectDrop/tools/check-inputs.cjs",
+      "file": "SnapLens/Games/PerfectDrop/tools/check-inputs.cjs",
+      "bytes": 1129,
+      "sha256": "6ec12765faceaf89e4a8a520997574712d60798239582d31f77beb4c9214bded"
+    },
+    {
+      "source": "PerfectDrop/tools/check-leaderboard.cjs",
+      "file": "SnapLens/Games/PerfectDrop/tools/check-leaderboard.cjs",
+      "bytes": 2549,
+      "sha256": "bdbe068575e2ef6222fa3f2ecc516db153df2510f248d000509931b31e135896"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-24T06:02:28.377Z"
 }

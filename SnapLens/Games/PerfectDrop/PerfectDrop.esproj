@@ -13,7 +13,7 @@ metaInfo:
     []
   tags:
     []
-  lensName: Perfect Drop
+  lensName: Candy Catch
   lensDescriptors:
     []
   lensApplicableContext:
@@ -28,8 +28,8 @@ metaInfo:
     - CameraKit
   platformBundlesEnabled: false
   allowSuspend: false
-  iconHash: 4e102cd19ca22f8c48f8dac313caaa80
-  videoPreviewHash: 16181d37b3711f639606a49b1c4dd367
+  iconHash: 5a9cff695c7df95d22e1548841d8ee85
+  videoPreviewHash: 1ce9fbe102b9a073f0bdcd36a91385b6
   localizationsHash: ""
   fromTemplateName: Default
   fromTemplateUrl: Lens Studio 5.8.1.25040906
