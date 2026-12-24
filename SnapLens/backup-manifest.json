@@ -1,7 +1,7 @@
 {
   "createdAt": "2026-12-24T05:04:59.851Z",
-  "projectCount": 22,
-  "bytes": 94291945.0,
+  "projectCount": 26,
+  "bytes": 101211920,
   "files": [
     {
       "source": "MangoMania/Assets/Audio/boundary.wav",
@@ -3392,7 +3392,559 @@
       "file": "SnapLens/Normal/CJ Sad/Assets/Screen.renderTarget.meta",
       "bytes": 492,
       "sha256": "12a41e18e96cfa55d8fd58925e76a6e6063f9bec425c1944a9f3af26a6e25051"
+    },
+    {
+      "source": "CJ Stylish/CJ Stylish.esproj",
+      "file": "SnapLens/Normal/CJ Stylish/CJ Stylish.esproj",
+      "bytes": 1210,
+      "sha256": "d4b7ae9e0726487ba9de1469611ec460f0ae529239d0ce7fb17d74d7d076a460"
+    },
+    {
+      "source": "CJ Stylish/icon.png",
+      "file": "SnapLens/Normal/CJ Stylish/icon.png",
+      "bytes": 128415,
+      "sha256": "bba8828b708624d9751d7651b00f80bcf53c1faab3b610b8c7ad94a79967474e"
+    },
+    {
+      "source": "CJ Stylish/preview.mp4",
+      "file": "SnapLens/Normal/CJ Stylish/preview.mp4",
+      "bytes": 57945,
+      "sha256": "0a43a54c52c23a03f37c0f2858ce1c23bbabe58642c9a8221ae6f1d99f3860e2"
+    },
+    {
+      "source": "CJ Stylish/preview.png",
+      "file": "SnapLens/Normal/CJ Stylish/preview.png",
+      "bytes": 399570,
+      "sha256": "9b7d302414b303653002473868d9b795efbe5ceebd8c6c6d9447ffacc9efce9e"
+    },
+    {
+      "source": "CJ Stylish/PUBLISHING.md",
+      "file": "SnapLens/Normal/CJ Stylish/PUBLISHING.md",
+      "bytes": 591,
+      "sha256": "d289e2563ec2a77838c70563d4e90254aa76232c9d66cb753264353e69f8e5e7"
+    },
+    {
+      "source": "CJ Stylish/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Normal/CJ Stylish/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "CJ Stylish/Assets/Corner.js",
+      "file": "SnapLens/Normal/CJ Stylish/Assets/Corner.js",
+      "bytes": 1749,
+      "sha256": "c6d8c72be931d98b56b0748633153e64b7fd515962e3fe23723619c9808cc321"
+    },
+    {
+      "source": "CJ Stylish/Assets/Corner.js.meta",
+      "file": "SnapLens/Normal/CJ Stylish/Assets/Corner.js.meta",
+      "bytes": 1469,
+      "sha256": "18ac456ad01700d3cc4e530a34bc281522d45a593804494373b1a52bb06b3ccc"
+    },
+    {
+      "source": "CJ Stylish/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/CJ Stylish/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "ef10b06a13487c6d8316cafd5e59d84f8b6a71a4e8713e4908f353d89cff13ab"
+    },
+    {
+      "source": "CJ Stylish/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/CJ Stylish/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "c05aea6665b3b58ebef82f18edd1d0c1dcd9b28f8533eda917ba86a27523c278"
+    },
+    {
+      "source": "CJ Stylish/Assets/Image.graphShader",
+      "file": "SnapLens/Normal/CJ Stylish/Assets/Image.graphShader",
+      "bytes": 77487,
+      "sha256": "7a4744b3e3432ee305dd669598e40c3ce20eab7bc699635d6003518e9b912d96"
+    },
+    {
+      "source": "CJ Stylish/Assets/Image.graphShader.meta",
+      "file": "SnapLens/Normal/CJ Stylish/Assets/Image.graphShader.meta",
+      "bytes": 494,
+      "sha256": "63d63f91ed462ca75bce5e5f215fb26eb62457e19a4caa29386152f41edc45e2"
+    },
+    {
+      "source": "CJ Stylish/Assets/Image.mat",
+      "file": "SnapLens/Normal/CJ Stylish/Assets/Image.mat",
+      "bytes": 1421,
+      "sha256": "8b581e487f91397b28e79d995bed310ac3943acde93e88f0d29c838c325ae107"
+    },
+    {
+      "source": "CJ Stylish/Assets/Image.mat.meta",
+      "file": "SnapLens/Normal/CJ Stylish/Assets/Image.mat.meta",
+      "bytes": 484,
+      "sha256": "d7c504c35fd443f1081a54f4b53687fe4064514eb8d2a868cc541ec28016e4b2"
+    },
+    {
+      "source": "CJ Stylish/Assets/Overlay.png",
+      "file": "SnapLens/Normal/CJ Stylish/Assets/Overlay.png",
+      "bytes": 448718,
+      "sha256": "b01353dd9c583034efac7dae134db82eb9ecc0968379ba5377a926f56ef81293"
+    },
+    {
+      "source": "CJ Stylish/Assets/Overlay.png.meta",
+      "file": "SnapLens/Normal/CJ Stylish/Assets/Overlay.png.meta",
+      "bytes": 604,
+      "sha256": "36868ca09b54c8d6cbde7865f99acadb19f89b99fd1247d0471489f9b6e16066"
+    },
+    {
+      "source": "CJ Stylish/Assets/Scene.scene",
+      "file": "SnapLens/Normal/CJ Stylish/Assets/Scene.scene",
+      "bytes": 3157,
+      "sha256": "c95040e552b29435cfe696e7c161b2f44c965d5854a9b38cca07d1c15b553d30"
+    },
+    {
+      "source": "CJ Stylish/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/CJ Stylish/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "901be7cd482b3921e40ce687e3b4d24162120347ad343b1a5974fa447610a565"
+    },
+    {
+      "source": "CJ Stylish/Assets/Screen.renderTarget",
+      "file": "SnapLens/Normal/CJ Stylish/Assets/Screen.renderTarget",
+      "bytes": 635,
+      "sha256": "b7647d82bef3e12f6cd6e49bca6c7912b2ce15bee9535832bd81c95f61002c05"
+    },
+    {
+      "source": "CJ Stylish/Assets/Screen.renderTarget.meta",
+      "file": "SnapLens/Normal/CJ Stylish/Assets/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "12a41e18e96cfa55d8fd58925e76a6e6063f9bec425c1944a9f3af26a6e25051"
+    },
+    {
+      "source": "Mystery Slice 2/Mystery Slice 2.esproj",
+      "file": "SnapLens/Normal/Mystery Slice 2/Mystery Slice 2.esproj",
+      "bytes": 1221,
+      "sha256": "e96e4933ddccbf2c131203ed590cbde163a2786004f3bfd365add970ea602764"
+    },
+    {
+      "source": "Mystery Slice 2/icon.png",
+      "file": "SnapLens/Normal/Mystery Slice 2/icon.png",
+      "bytes": 76964,
+      "sha256": "9ef137c26bd3ff9078a67fdb654a5bafba8c380a2906fb1b629537e3b9dbcd27"
+    },
+    {
+      "source": "Mystery Slice 2/preview.mp4",
+      "file": "SnapLens/Normal/Mystery Slice 2/preview.mp4",
+      "bytes": 712764,
+      "sha256": "8a45ad17e088fa94e61435fb05471fb3b24eb232ebd3f5ed5704d9db3b9fc4c0"
+    },
+    {
+      "source": "Mystery Slice 2/README.md",
+      "file": "SnapLens/Normal/Mystery Slice 2/README.md",
+      "bytes": 1329,
+      "sha256": "45f6b7c5ffe7add37d69110552720c08e6b401993f9641e5a1025df653097a84"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/Burst.png",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/Burst.png",
+      "bytes": 540091,
+      "sha256": "190d66ccbbc90589ddc001ec4caab260db4e77c74aec109ef034ba9ddb0166e7"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/Burst.png.meta",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/Burst.png.meta",
+      "bytes": 476,
+      "sha256": "ad12d42e5f9a6ab7587f0318c7cb5198126225bd9e07b8b9b2434ef0eae53598"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "19719f617e73e571f75a31159081bd60cee37a05acb2c4a3189a72b1a4ff3166"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "1fca77753c5c9b587234e4047dd9cdb797d1238503a89db1e5d496e6cf70a0e7"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/HUD.png",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/HUD.png",
+      "bytes": 104474,
+      "sha256": "12371e7372cfd65b0932a770afe9e23f9879eb7282c8215e7dfacc338641955e"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/HUD.png.meta",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/HUD.png.meta",
+      "bytes": 476,
+      "sha256": "932ffdddd6385ea90139b6ad0897f0e3eedb482c2c081166acee672939197e04"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/MysterySlice.js",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/MysterySlice.js",
+      "bytes": 6544,
+      "sha256": "ba0efa93e8212e1d8b9219b296c34c8b9f6f16274350f026f48495a6a9cae458"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/MysterySlice.js.meta",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/MysterySlice.js.meta",
+      "bytes": 1570,
+      "sha256": "2c20b297f8a1fe006a190d0fb1ebb1a184b4e4766e574f96c6c739b6b29c9559"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/Render Target.renderTarget",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/Render Target.renderTarget",
+      "bytes": 613,
+      "sha256": "3cbd0d6a8e2c427dce2739dfba866d260805d69f0b1b51eb7cdb16f8b7111473"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/Render Target.renderTarget.meta",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/Render Target.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "ca4985ece8b0f133ce82a20683bda1b2a06485c79fc40a9e6a4c69724e5ec8c0"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/Reveal.jpg",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/Reveal.jpg",
+      "bytes": 42496,
+      "sha256": "23df644a248c408997962ee8dd19a57a2afe9c6c1578c5dd5e6eb81265efe0e8"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/Reveal.jpg.meta",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/Reveal.jpg.meta",
+      "bytes": 476,
+      "sha256": "a4784f8fc9329ad2677160cff9d21adfe7edb051d0197d0bf2ae331ca0cf8455"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/Scene.scene",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/Scene.scene",
+      "bytes": 2800,
+      "sha256": "d18b1e9a84cc077ea0c2cd3e63eeb844a4cc798e7747df41965657823abae84c"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "f0f3c60728787982fa6840d298d6574f05dedc0baef35efd702ef147141e473a"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/Sprite.graphShader",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/Sprite.graphShader",
+      "bytes": 83616,
+      "sha256": "1a5abfaba76c19417fef1040e10c0e9955b188702b98685cb65e1470c4ce0e94"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/Sprite.graphShader.meta",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/Sprite.graphShader.meta",
+      "bytes": 494,
+      "sha256": "700197ce2c9230cf7b397f124a7378ef28f03f55f634d647cca48da8ba9b53a2"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/Sprite.mat",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/Sprite.mat",
+      "bytes": 3685,
+      "sha256": "8182356aa526f66a542dcf4bea52b8d5aeed0f75cd20d52c6de43b96d8cf214a"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/Sprite.mat.meta",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/Sprite.mat.meta",
+      "bytes": 484,
+      "sha256": "b3be625e62c57fa7cceb65de81bf91dd1ee3fa3dbac9fbe4ccfa034a8154c59d"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/TileStages.png",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/TileStages.png",
+      "bytes": 314879,
+      "sha256": "7c422713d4635668e2eee95856b9e23da155ca47a9f6c1147c38a54415c0c2fb"
+    },
+    {
+      "source": "Mystery Slice 2/Assets/TileStages.png.meta",
+      "file": "SnapLens/Normal/Mystery Slice 2/Assets/TileStages.png.meta",
+      "bytes": 476,
+      "sha256": "32a9d3b8a8067b67c966e35445c27a2dc38a82d02c4c105e84ee8c8d5c0800cd"
+    },
+    {
+      "source": "Mystery Slice 3/Mystery Slice 3.esproj",
+      "file": "SnapLens/Normal/Mystery Slice 3/Mystery Slice 3.esproj",
+      "bytes": 1221,
+      "sha256": "e10b6cca1636ceffff6e1d625ae3d53b0a4afab8d7ef94fa21c426900c9555b4"
+    },
+    {
+      "source": "Mystery Slice 3/icon.png",
+      "file": "SnapLens/Normal/Mystery Slice 3/icon.png",
+      "bytes": 76970,
+      "sha256": "aabdf86deed708e7d5d6f92c04f9977513453f6936cd61f51960e70f520a3d34"
+    },
+    {
+      "source": "Mystery Slice 3/preview.mp4",
+      "file": "SnapLens/Normal/Mystery Slice 3/preview.mp4",
+      "bytes": 817360,
+      "sha256": "036cbfd5a45c2b844b30c3fc1b83e19f92c886ec443e1a73d866d90bc9c0d6f2"
+    },
+    {
+      "source": "Mystery Slice 3/README.md",
+      "file": "SnapLens/Normal/Mystery Slice 3/README.md",
+      "bytes": 1335,
+      "sha256": "de540747f3facd4797b78df7a88e00204a6a94c5ecf402919087ac382472afde"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/Burst.png",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/Burst.png",
+      "bytes": 540091,
+      "sha256": "190d66ccbbc90589ddc001ec4caab260db4e77c74aec109ef034ba9ddb0166e7"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/Burst.png.meta",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/Burst.png.meta",
+      "bytes": 476,
+      "sha256": "ad12d42e5f9a6ab7587f0318c7cb5198126225bd9e07b8b9b2434ef0eae53598"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "19719f617e73e571f75a31159081bd60cee37a05acb2c4a3189a72b1a4ff3166"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "1fca77753c5c9b587234e4047dd9cdb797d1238503a89db1e5d496e6cf70a0e7"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/HUD.png",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/HUD.png",
+      "bytes": 104474,
+      "sha256": "12371e7372cfd65b0932a770afe9e23f9879eb7282c8215e7dfacc338641955e"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/HUD.png.meta",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/HUD.png.meta",
+      "bytes": 476,
+      "sha256": "932ffdddd6385ea90139b6ad0897f0e3eedb482c2c081166acee672939197e04"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/MysterySlice.js",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/MysterySlice.js",
+      "bytes": 6544,
+      "sha256": "b73431e2144163dfa5ba57b86e7ed8e4fce83427b232d85e5dd596deba88f7fc"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/MysterySlice.js.meta",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/MysterySlice.js.meta",
+      "bytes": 1570,
+      "sha256": "2c20b297f8a1fe006a190d0fb1ebb1a184b4e4766e574f96c6c739b6b29c9559"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/Render Target.renderTarget",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/Render Target.renderTarget",
+      "bytes": 613,
+      "sha256": "3cbd0d6a8e2c427dce2739dfba866d260805d69f0b1b51eb7cdb16f8b7111473"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/Render Target.renderTarget.meta",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/Render Target.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "ca4985ece8b0f133ce82a20683bda1b2a06485c79fc40a9e6a4c69724e5ec8c0"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/Reveal.jpg",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/Reveal.jpg",
+      "bytes": 12334,
+      "sha256": "4071ba8b5258331f40c0aca4453cf80220895e380b5fd21cd2107bc07378f8c1"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/Reveal.jpg.meta",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/Reveal.jpg.meta",
+      "bytes": 476,
+      "sha256": "a4784f8fc9329ad2677160cff9d21adfe7edb051d0197d0bf2ae331ca0cf8455"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/Scene.scene",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/Scene.scene",
+      "bytes": 2800,
+      "sha256": "b0407c75a0455163dee1a5490d28abc875ae59ca6979093cebb7e12eae52d8b6"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "54e920f29f79d67ef15897eb7f1b3b1e627f2b844fd67f56fc214799854dd712"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/Sprite.graphShader",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/Sprite.graphShader",
+      "bytes": 83616,
+      "sha256": "1a5abfaba76c19417fef1040e10c0e9955b188702b98685cb65e1470c4ce0e94"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/Sprite.graphShader.meta",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/Sprite.graphShader.meta",
+      "bytes": 494,
+      "sha256": "700197ce2c9230cf7b397f124a7378ef28f03f55f634d647cca48da8ba9b53a2"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/Sprite.mat",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/Sprite.mat",
+      "bytes": 3685,
+      "sha256": "8182356aa526f66a542dcf4bea52b8d5aeed0f75cd20d52c6de43b96d8cf214a"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/Sprite.mat.meta",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/Sprite.mat.meta",
+      "bytes": 484,
+      "sha256": "b3be625e62c57fa7cceb65de81bf91dd1ee3fa3dbac9fbe4ccfa034a8154c59d"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/TileStages.png",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/TileStages.png",
+      "bytes": 316570,
+      "sha256": "8dcc67934769af716619efd39b64ea7efccae5ef61638855f88140ea4d841368"
+    },
+    {
+      "source": "Mystery Slice 3/Assets/TileStages.png.meta",
+      "file": "SnapLens/Normal/Mystery Slice 3/Assets/TileStages.png.meta",
+      "bytes": 476,
+      "sha256": "32a9d3b8a8067b67c966e35445c27a2dc38a82d02c4c105e84ee8c8d5c0800cd"
+    },
+    {
+      "source": "Mystery Slice 4/Mystery Slice 4.esproj",
+      "file": "SnapLens/Normal/Mystery Slice 4/Mystery Slice 4.esproj",
+      "bytes": 1221,
+      "sha256": "10b677959babf84ee3cf83209a5de1f4bf74675a3499df24f8291d3a65e31a6d"
+    },
+    {
+      "source": "Mystery Slice 4/icon.png",
+      "file": "SnapLens/Normal/Mystery Slice 4/icon.png",
+      "bytes": 76877,
+      "sha256": "57d95ede2b4a5bf9616342985cde35d1d7b68c200965f97fd4dafb3bf46cfd14"
+    },
+    {
+      "source": "Mystery Slice 4/preview.mp4",
+      "file": "SnapLens/Normal/Mystery Slice 4/preview.mp4",
+      "bytes": 761324,
+      "sha256": "5e610a62b217627b84867b6e67378c43dbe7c2341fee1ab66eb22187ccc992b8"
+    },
+    {
+      "source": "Mystery Slice 4/README.md",
+      "file": "SnapLens/Normal/Mystery Slice 4/README.md",
+      "bytes": 1342,
+      "sha256": "6631c302de7e28081ff3452cb98c98374759ad203c2637de6b345ba8452a2a05"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/Burst.png",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/Burst.png",
+      "bytes": 540091,
+      "sha256": "190d66ccbbc90589ddc001ec4caab260db4e77c74aec109ef034ba9ddb0166e7"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/Burst.png.meta",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/Burst.png.meta",
+      "bytes": 476,
+      "sha256": "ad12d42e5f9a6ab7587f0318c7cb5198126225bd9e07b8b9b2434ef0eae53598"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "19719f617e73e571f75a31159081bd60cee37a05acb2c4a3189a72b1a4ff3166"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "1fca77753c5c9b587234e4047dd9cdb797d1238503a89db1e5d496e6cf70a0e7"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/HUD.png",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/HUD.png",
+      "bytes": 104474,
+      "sha256": "12371e7372cfd65b0932a770afe9e23f9879eb7282c8215e7dfacc338641955e"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/HUD.png.meta",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/HUD.png.meta",
+      "bytes": 476,
+      "sha256": "932ffdddd6385ea90139b6ad0897f0e3eedb482c2c081166acee672939197e04"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/MysterySlice.js",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/MysterySlice.js",
+      "bytes": 6544,
+      "sha256": "9ba5066a69c8304abe12c2d39681d5e73898403e71132a4b3c041655e8159af7"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/MysterySlice.js.meta",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/MysterySlice.js.meta",
+      "bytes": 1570,
+      "sha256": "2c20b297f8a1fe006a190d0fb1ebb1a184b4e4766e574f96c6c739b6b29c9559"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/Render Target.renderTarget",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/Render Target.renderTarget",
+      "bytes": 613,
+      "sha256": "3cbd0d6a8e2c427dce2739dfba866d260805d69f0b1b51eb7cdb16f8b7111473"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/Render Target.renderTarget.meta",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/Render Target.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "ca4985ece8b0f133ce82a20683bda1b2a06485c79fc40a9e6a4c69724e5ec8c0"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/Reveal.jpg",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/Reveal.jpg",
+      "bytes": 12004,
+      "sha256": "574c0db48900bf550d94b4c608c215e175eb100ba6e5f59e8e2719b176ae4701"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/Reveal.jpg.meta",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/Reveal.jpg.meta",
+      "bytes": 476,
+      "sha256": "a4784f8fc9329ad2677160cff9d21adfe7edb051d0197d0bf2ae331ca0cf8455"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/Scene.scene",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/Scene.scene",
+      "bytes": 2800,
+      "sha256": "a3ba97a13522152211a286a33f3183c42e1b2d8727f5afabec6a0358be905d6a"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "87dc6f495ccdf41343e634a0e86b951a61d8dbaa41b49fbb850093cce4e59d64"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/Sprite.graphShader",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/Sprite.graphShader",
+      "bytes": 83616,
+      "sha256": "1a5abfaba76c19417fef1040e10c0e9955b188702b98685cb65e1470c4ce0e94"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/Sprite.graphShader.meta",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/Sprite.graphShader.meta",
+      "bytes": 494,
+      "sha256": "700197ce2c9230cf7b397f124a7378ef28f03f55f634d647cca48da8ba9b53a2"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/Sprite.mat",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/Sprite.mat",
+      "bytes": 3685,
+      "sha256": "8182356aa526f66a542dcf4bea52b8d5aeed0f75cd20d52c6de43b96d8cf214a"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/Sprite.mat.meta",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/Sprite.mat.meta",
+      "bytes": 484,
+      "sha256": "b3be625e62c57fa7cceb65de81bf91dd1ee3fa3dbac9fbe4ccfa034a8154c59d"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/TileStages.png",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/TileStages.png",
+      "bytes": 319259,
+      "sha256": "1bdc587033b5630740aab34f48f61cdcae8567cd261405c85edb197bb83e6578"
+    },
+    {
+      "source": "Mystery Slice 4/Assets/TileStages.png.meta",
+      "file": "SnapLens/Normal/Mystery Slice 4/Assets/TileStages.png.meta",
+      "bytes": 476,
+      "sha256": "32a9d3b8a8067b67c966e35445c27a2dc38a82d02c4c105e84ee8c8d5c0800cd"
     }
   ],
-  "updatedAt": "2026-12-24T17:18:19.330Z"
+  "updatedAt": "2026-12-24T17:24:45.345Z"
 }

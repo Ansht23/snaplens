@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/25198d7c-0c4a-49e2-a82d-578a10ed4eec>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> b2834faa-8812-4ebf-bccd-95fedfddc693
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> b2834faa-8812-4ebf-bccd-95fedfddc693
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 04c4b263-46b5-41ca-84b2-9772cec99358
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/04c4b263-46b5-41ca-84b2-9772cec99358>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 15315f3a-8cea-4bfa-b287-3d70fe24fbbe
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    sprite: false
+    burst: false
+    art: false
+    photo: false
+    tiles: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - sprite: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      burst: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      art: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      photo: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      tiles: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
