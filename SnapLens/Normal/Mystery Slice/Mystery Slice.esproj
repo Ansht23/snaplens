@@ -1,0 +1,56 @@
+studioVersion:
+  major: 5
+  minor: 26
+  patch: 0
+  build: 26121504
+  type: Public
+coreVersion: 391
+clientVersion: 14.35
+updateCheckpoint: 114
+sceneId: a3af8617-a80a-4981-8176-fc78f1231199
+metaInfo:
+  hints:
+    []
+  tags:
+    []
+  lensName: Mystery Slice
+  lensDescriptors:
+    []
+  lensApplicableContext:
+    - live_camera
+    - reply_camera
+    - video_chat
+  lensApplicability:
+    - Front
+    - Back
+  lensClientCompatibilities:
+    - Mobile
+    - CameraKit
+  platformBundlesEnabled: false
+  allowSuspend: false
+  iconHash: 6f100b8fa12bce06568f7ec2c9cafd96
+  videoPreviewHash: 9951e8e8cc92d5c44de3d97715fd3b89
+  localizationsHash: ""
+  fromTemplateName: Empty Project
+  fromTemplateUrl: Lens Studio 5.0.9.24031623
+  activationCamera: Front
+  sourceMapEnabled: false
+  shaderCacheInvalidationEnabled: false
+  usingMinClientVersions: false
+  androidMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  iOSMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  documentId: 3ac652f0-6feb-448f-9327-5ccb279f847a
+  originalDocumentId: 3ac652f0-6feb-448f-9327-5ccb279f847a
+  packageId: ""
+  packageVersion: ""
+  spkPrivilegeLevel: Generic
+  gluboEnabled: false
+targetPlatform: Snapchat

@@ -1,7 +1,7 @@
 {
   "createdAt": "2026-12-24T05:04:59.851Z",
-  "projectCount": 19,
-  "bytes": 90458327,
+  "projectCount": 20,
+  "bytes": 91954139,
   "files": [
     {
       "source": "MangoMania/Assets/Audio/boundary.wav",
@@ -3008,7 +3008,139 @@
       "file": "SnapLens/Games/PerfectDrop/tools/check-leaderboard.cjs",
       "bytes": 2549,
       "sha256": "bdbe068575e2ef6222fa3f2ecc516db153df2510f248d000509931b31e135896"
+    },
+    {
+      "source": "Mystery Slice/Assets/Burst.png",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/Burst.png",
+      "bytes": 540091,
+      "sha256": "190d66ccbbc90589ddc001ec4caab260db4e77c74aec109ef034ba9ddb0166e7"
+    },
+    {
+      "source": "Mystery Slice/Assets/Burst.png.meta",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/Burst.png.meta",
+      "bytes": 476,
+      "sha256": "ad12d42e5f9a6ab7587f0318c7cb5198126225bd9e07b8b9b2434ef0eae53598"
+    },
+    {
+      "source": "Mystery Slice/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "19719f617e73e571f75a31159081bd60cee37a05acb2c4a3189a72b1a4ff3166"
+    },
+    {
+      "source": "Mystery Slice/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "1fca77753c5c9b587234e4047dd9cdb797d1238503a89db1e5d496e6cf70a0e7"
+    },
+    {
+      "source": "Mystery Slice/Assets/Gorilla Image.jpg",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/Gorilla Image.jpg",
+      "bytes": 52562,
+      "sha256": "9f953f5416b0db9bfc17ca9405dc0b9e5b34b3dd9d0787fe5979248712860040"
+    },
+    {
+      "source": "Mystery Slice/Assets/Gorilla Image.jpg.meta",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/Gorilla Image.jpg.meta",
+      "bytes": 476,
+      "sha256": "a4784f8fc9329ad2677160cff9d21adfe7edb051d0197d0bf2ae331ca0cf8455"
+    },
+    {
+      "source": "Mystery Slice/Assets/HUD.png",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/HUD.png",
+      "bytes": 104474,
+      "sha256": "12371e7372cfd65b0932a770afe9e23f9879eb7282c8215e7dfacc338641955e"
+    },
+    {
+      "source": "Mystery Slice/Assets/HUD.png.meta",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/HUD.png.meta",
+      "bytes": 476,
+      "sha256": "932ffdddd6385ea90139b6ad0897f0e3eedb482c2c081166acee672939197e04"
+    },
+    {
+      "source": "Mystery Slice/Assets/MysterySlice.js",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/MysterySlice.js",
+      "bytes": 9542,
+      "sha256": "790b7c06ab723ca1f17172d1b4ff0b05b310e55115cdd6bf5a47463c9ad558bb"
+    },
+    {
+      "source": "Mystery Slice/Assets/MysterySlice.js.meta",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/MysterySlice.js.meta",
+      "bytes": 1530,
+      "sha256": "8f245208ef33a5e4da4092e8783fa2e1967f7c6a65acf745510c7a6ee0984439"
+    },
+    {
+      "source": "Mystery Slice/Assets/Render Target.renderTarget",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/Render Target.renderTarget",
+      "bytes": 613,
+      "sha256": "3cbd0d6a8e2c427dce2739dfba866d260805d69f0b1b51eb7cdb16f8b7111473"
+    },
+    {
+      "source": "Mystery Slice/Assets/Render Target.renderTarget.meta",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/Render Target.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "ca4985ece8b0f133ce82a20683bda1b2a06485c79fc40a9e6a4c69724e5ec8c0"
+    },
+    {
+      "source": "Mystery Slice/Assets/Scene.scene",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/Scene.scene",
+      "bytes": 2804,
+      "sha256": "b5a9fd6c971206bfc7cbe0bf42a7a0dfbf755a14d1616adfa8e00e0d891699a4"
+    },
+    {
+      "source": "Mystery Slice/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "00fcc7468e563d0456ac5a0461519303e745722a68d690e52b31367c6b856f69"
+    },
+    {
+      "source": "Mystery Slice/Assets/Sprite.graphShader",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/Sprite.graphShader",
+      "bytes": 83616,
+      "sha256": "1a5abfaba76c19417fef1040e10c0e9955b188702b98685cb65e1470c4ce0e94"
+    },
+    {
+      "source": "Mystery Slice/Assets/Sprite.graphShader.meta",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/Sprite.graphShader.meta",
+      "bytes": 494,
+      "sha256": "700197ce2c9230cf7b397f124a7378ef28f03f55f634d647cca48da8ba9b53a2"
+    },
+    {
+      "source": "Mystery Slice/Assets/Sprite.mat",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/Sprite.mat",
+      "bytes": 3685,
+      "sha256": "8182356aa526f66a542dcf4bea52b8d5aeed0f75cd20d52c6de43b96d8cf214a"
+    },
+    {
+      "source": "Mystery Slice/Assets/Sprite.mat.meta",
+      "file": "SnapLens/Normal/Mystery Slice/Assets/Sprite.mat.meta",
+      "bytes": 484,
+      "sha256": "b3be625e62c57fa7cceb65de81bf91dd1ee3fa3dbac9fbe4ccfa034a8154c59d"
+    },
+    {
+      "source": "Mystery Slice/Mystery Slice.esproj",
+      "file": "SnapLens/Normal/Mystery Slice/Mystery Slice.esproj",
+      "bytes": 1219,
+      "sha256": "d8a55411c1188663a3962f43eae93c07a6470276f276f0ff0d87b0fd81f831e1"
+    },
+    {
+      "source": "Mystery Slice/README.md",
+      "file": "SnapLens/Normal/Mystery Slice/README.md",
+      "bytes": 1282,
+      "sha256": "55abbe1a0f6bb047d32c3f692f96576a8f7496b41168f4b1cd6a34ab4bd04e75"
+    },
+    {
+      "source": "Mystery Slice/icon.png",
+      "file": "SnapLens/Normal/Mystery Slice/icon.png",
+      "bytes": 86639,
+      "sha256": "d0a91abe68cf178e2737065c8cb94de6823bb1f3cc929ad64dc9105a3b44a2ac"
+    },
+    {
+      "source": "Mystery Slice/preview.mp4",
+      "file": "SnapLens/Normal/Mystery Slice/preview.mp4",
+      "bytes": 603805,
+      "sha256": "a4df62c155b2ba2bd7a0c0afbd78eb6bde7dc8c1d0873f74fb0d381c71756fdd"
     }
   ],
-  "updatedAt": "2026-12-24T06:02:28.377Z"
+  "updatedAt": "2026-12-24T06:38:01.755Z"
 }

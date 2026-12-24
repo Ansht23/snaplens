@@ -1,0 +1,24 @@
+# Mystery Slice
+
+Tap to slice the tiles. Can you guess the hidden picture before it comes into focus?
+
+## Suggested Snapchat listing
+
+- **Name** — Mystery Slice
+- **Description** — Tap to slice the tiles and uncover a surprise. How soon can you guess what’s hidden?
+- **Tags** — mystery, surprise, puzzle, reveal, prank
+- **Category** — Entertainment, if available
+
+## Project
+
+Open `Mystery Slice.esproj` in Lens Studio 5.26 with the accompanying `Assets` folder, `icon.png` and `preview.mp4` together. The icon is a 320 × 320 PNG. The silent 9:16 preview shows gameplay without giving away the photo.
+
+Tap anywhere to start. Every tap subdivides the mosaic. The visible photo area determines when all tiles have reached one source pixel. Pausing leaves the picture unchanged. Tap **Tap to Replay** to restart.
+
+## Before submitting
+
+1. Check that the question-mark icon and the preview appear under Project Settings.
+2. Test on a phone through Preview Lens. Check repeated taps, pause, the final image and replay.
+3. Confirm permission to distribute the supplied photo. In Publish, select the destination, add relevant tags and review visibility before submitting.
+
+This is a source snapshot prepared for submission. A GitHub push does not submit the Lens to Snapchat.
