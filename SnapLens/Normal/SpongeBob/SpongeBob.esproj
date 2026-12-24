@@ -1,0 +1,56 @@
+studioVersion:
+  major: 5
+  minor: 26
+  patch: 0
+  build: 26121504
+  type: Public
+coreVersion: 391
+clientVersion: 14.35
+updateCheckpoint: 114
+sceneId: 56069cb1-bb08-47a0-9541-d1c6e105b63f
+metaInfo:
+  hints:
+    []
+  tags:
+    []
+  lensName: SpongeBob
+  lensDescriptors:
+    - AI_MUTATED
+  lensApplicableContext:
+    - live_camera
+    - reply_camera
+    - video_chat
+  lensApplicability:
+    - Front
+    - Back
+  lensClientCompatibilities:
+    - Mobile
+    - CameraKit
+  platformBundlesEnabled: false
+  allowSuspend: false
+  iconHash: 50c16ce0032e22959e3b41b7d8e6934a
+  videoPreviewHash: cf5ee7c6141324e08b34b726c9f4a3a5
+  localizationsHash: ""
+  fromTemplateName: Default
+  fromTemplateUrl: Lens Studio 5.4.0.24110404
+  activationCamera: Front
+  sourceMapEnabled: false
+  shaderCacheInvalidationEnabled: false
+  usingMinClientVersions: false
+  androidMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  iOSMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  documentId: a5424e33-e4c2-4f4f-9149-d08926c3eeb7
+  originalDocumentId: 6cbbe498-7947-4bbb-9b42-474ed9176abe
+  packageId: ""
+  packageVersion: ""
+  spkPrivilegeLevel: Generic
+  gluboEnabled: false
+targetPlatform: Snapchat

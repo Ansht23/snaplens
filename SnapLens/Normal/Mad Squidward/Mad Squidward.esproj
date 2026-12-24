@@ -1,0 +1,56 @@
+studioVersion:
+  major: 5
+  minor: 26
+  patch: 0
+  build: 26121504
+  type: Public
+coreVersion: 391
+clientVersion: 14.35
+updateCheckpoint: 114
+sceneId: 2414d5e7-37d1-4623-bf42-ec0ef80314b6
+metaInfo:
+  hints:
+    []
+  tags:
+    []
+  lensName: Mad Squidward
+  lensDescriptors:
+    []
+  lensApplicableContext:
+    - live_camera
+    - reply_camera
+    - video_chat
+  lensApplicability:
+    - Front
+    - Back
+  lensClientCompatibilities:
+    - Mobile
+    - CameraKit
+  platformBundlesEnabled: false
+  allowSuspend: false
+  iconHash: 72735eabe3780f2489cd93af09c2e783
+  videoPreviewHash: 1642dc568664429e7a67853bb8e9f4bb
+  localizationsHash: ""
+  fromTemplateName: Default
+  fromTemplateUrl: Lens Studio 5.4.0.24110404
+  activationCamera: Front
+  sourceMapEnabled: false
+  shaderCacheInvalidationEnabled: false
+  usingMinClientVersions: false
+  androidMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  iOSMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  documentId: 8de8ba44-4d40-4489-96a0-aff6da946693
+  originalDocumentId: 21ce24a6-20e7-4008-be43-d0c8f7d01a80
+  packageId: ""
+  packageVersion: ""
+  spkPrivilegeLevel: Generic
+  gluboEnabled: false
+targetPlatform: Snapchat

@@ -1,0 +1,16 @@
+{
+  "name": "Gully Cricket",
+  "description": "Play two overs of street cricket. Time your swing, bowl on target and compare batting scores with friends on Snapchat.",
+  "tags": [
+    "cricket",
+    "game",
+    "sports",
+    "arcade",
+    "single tap"
+  ],
+  "platform": "Snapchat",
+  "icon": "../icon.png",
+  "previewVideo": "../preview.mp4",
+  "status": "Submit all seven only after checks and rights confirmation. Corner image rights are unconfirmed. No new upload or submission.",
+  "privacy": "The Lens saves personal bests locally and automatically submits completed batting scores to Snapchat in supported sessions. Snapchat displays the leaderboard. No third-party tracking."
+}

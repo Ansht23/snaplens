@@ -1,0 +1,56 @@
+studioVersion:
+  major: 5
+  minor: 26
+  patch: 0
+  build: 26121504
+  type: Public
+coreVersion: 391
+clientVersion: 14.35
+updateCheckpoint: 114
+sceneId: 1309a0f4-4865-44b7-bd61-e16b35f45daf
+metaInfo:
+  hints:
+    []
+  tags:
+    []
+  lensName: Street Showdown
+  lensDescriptors:
+    []
+  lensApplicableContext:
+    - live_camera
+    - reply_camera
+    - video_chat
+  lensApplicability:
+    - Front
+    - Back
+  lensClientCompatibilities:
+    - Mobile
+    - CameraKit
+  platformBundlesEnabled: false
+  allowSuspend: false
+  iconHash: f492a86298e8fa899dd311f998ae74c5
+  videoPreviewHash: ad41f92224ca1bad4f3d3d4bfe4c9d08
+  localizationsHash: ""
+  fromTemplateName: Default
+  fromTemplateUrl: Lens Studio 5.4.0.24110404
+  activationCamera: Front
+  sourceMapEnabled: false
+  shaderCacheInvalidationEnabled: false
+  usingMinClientVersions: false
+  androidMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  iOSMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  documentId: 1254b291-fdea-4c9f-9f20-ce2eac4a76a0
+  originalDocumentId: 69d0e002-74bc-49f6-8390-f7c4a49fbeba
+  packageId: ""
+  packageVersion: ""
+  spkPrivilegeLevel: Generic
+  gluboEnabled: false
+targetPlatform: Snapchat

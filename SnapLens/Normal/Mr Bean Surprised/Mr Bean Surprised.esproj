@@ -1,0 +1,56 @@
+studioVersion:
+  major: 5
+  minor: 26
+  patch: 0
+  build: 26121504
+  type: Public
+coreVersion: 391
+clientVersion: 14.35
+updateCheckpoint: 114
+sceneId: d17c6557-8d45-4695-8cba-0e6c083d4a37
+metaInfo:
+  hints:
+    []
+  tags:
+    []
+  lensName: Mr Bean Surprised
+  lensDescriptors:
+    []
+  lensApplicableContext:
+    - live_camera
+    - reply_camera
+    - video_chat
+  lensApplicability:
+    - Front
+    - Back
+  lensClientCompatibilities:
+    - Mobile
+    - CameraKit
+  platformBundlesEnabled: false
+  allowSuspend: false
+  iconHash: 979aab01b0885efadeec87c3b4ccc964
+  videoPreviewHash: 2149a9c6c44a7da66455d1845dddf723
+  localizationsHash: ""
+  fromTemplateName: Default
+  fromTemplateUrl: Lens Studio 5.4.0.24110404
+  activationCamera: Front
+  sourceMapEnabled: false
+  shaderCacheInvalidationEnabled: false
+  usingMinClientVersions: false
+  androidMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  iOSMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  documentId: 1baf4c17-baf7-4fb1-9f40-ef0c28922c66
+  originalDocumentId: 665aa16b-f19a-410c-b076-903ca4d937ff
+  packageId: ""
+  packageVersion: ""
+  spkPrivilegeLevel: Generic
+  gluboEnabled: false
+targetPlatform: Snapchat

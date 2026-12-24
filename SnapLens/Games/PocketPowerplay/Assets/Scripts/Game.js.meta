@@ -1,0 +1,57 @@
+- !<AssetImportMetadata/ab47444e-fad1-4d4e-bf4f-2eb562030b42>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 1abec12b-8844-4528-944f-f5d0647f71de
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 1abec12b-8844-4528-944f-f5d0647f71de
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 88c5af19-8652-4cbe-9232-17eb653ce6cb
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/88c5af19-8652-4cbe-9232-17eb653ce6cb>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: b82f9c00-3bda-4406-a302-7e19a124d957
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    boundarySound: false
+    camera: false
+    font: false
+    hitSound: false
+    leaderboardInfo: false
+    material: false
+    wicketSound: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - material: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      camera: !<reference.Camera> 00000000-0000-0000-0000-000000000000
+      font: !<reference.Font> 00000000-0000-0000-0000-000000000000
+      hitSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      boundarySound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      wicketSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      leaderboardInfo: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

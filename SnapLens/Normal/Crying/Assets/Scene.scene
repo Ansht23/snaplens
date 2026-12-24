@@ -1,0 +1,95 @@
+- !<Scene/8d899e56-c6a7-4a86-9e8b-479c6e4c19e1>
+  PackagePath: ""
+  objects:
+    - !<own> 8bbca849-e555-4f57-82fe-8b8d74757cc5
+    - !<own> 1c28412b-f0e6-49dd-ba6a-647f5ce7cc6f
+  layers: !<Layers/3c543b4b-ef4e-4920-9b89-2ce59edee9e2>
+    userLayers:
+      []
+  RenderOutput: !<reference> 3c67b93d-24f1-4eaf-a18a-4cd44ab3f88c
+  RenderPreviewOutput: !<reference> 3c67b93d-24f1-4eaf-a18a-4cd44ab3f88c
+  RenderOverlayOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  PhysicsRootWorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  HiddenInCaptureLayers: 0
+  HiddenInDisplayLayers: 0
+  PrefabPreviewEnvironmentInitialized: false
+  PrefabPreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/8bbca849-e555-4f57-82fe-8b8d74757cc5>
+  PrefabRemaps:
+    []
+  Name: Portrait Camera
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6a60b76d-6ac5-4993-8d04-314db3685311
+- !<Camera/6a60b76d-6ac5-4993-8d04-314db3685311>
+  PrefabRemaps:
+    []
+  Name: Camera
+  Enabled: true
+  renderLayer: 1
+  MipmapLevel: 0
+  RenderOrder: 0
+  Size: 20.000000
+  Near: 1.000000
+  Far: 1000.000000
+  Fov: 63.541019
+  ClearColor: !<CameraClearColor>
+    Mode: None
+    Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  ClearDepth: !<CameraClearDepth>
+    Mode: Value
+    Value: 1.000000
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Aspect: 0.562500
+  CameraType: Orthographic
+  DepthMode: Regular
+  DeviceProperty: All
+  AspectPreset: Custom
+  OitLayers: NoOit
+  RenderTarget: !<reference> 3c67b93d-24f1-4eaf-a18a-4cd44ab3f88c
+  DepthStencilRenderTarget: !<reference> 00000000-0000-0000-0000-000000000000
+  MaskTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
+  DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
+- !<ScriptComponent/ae4741e6-4785-4a99-ac0e-b7f67c7dadfd>
+  PrefabRemaps:
+    []
+  Name: Corner image
+  Enabled: true
+  ScriptAsset: !<reference> 0b27bafb-6898-4046-9c2c-32c766935103
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      material: !<reference.Material> 194b6c26-1660-44dd-a79a-02c55d203d30
+      camera: !<reference.Camera> 6a60b76d-6ac5-4993-8d04-314db3685311
+      texture: !<reference.Texture> 5a0893e8-0ac2-4dd6-bb67-9953635436b3
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/1c28412b-f0e6-49dd-ba6a-647f5ce7cc6f>
+  PrefabRemaps:
+    []
+  Name: Crying
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ae4741e6-4785-4a99-ac0e-b7f67c7dadfd

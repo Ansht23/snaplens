@@ -1,0 +1,95 @@
+- !<Scene/c18a9967-4487-4573-ac17-b96688384b77>
+  PackagePath: ""
+  objects:
+    - !<own> 52717e24-6fa8-491c-8318-9fcf726507bc
+    - !<own> fa664d8a-3443-4339-8da3-0e63b0946fe0
+  layers: !<Layers/79172f0b-c8ae-4e69-bd53-e9565819441f>
+    userLayers:
+      []
+  RenderOutput: !<reference> 0626a2c3-6d5d-4896-9162-a60abc443470
+  RenderPreviewOutput: !<reference> 0626a2c3-6d5d-4896-9162-a60abc443470
+  RenderOverlayOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  PhysicsRootWorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  HiddenInCaptureLayers: 0
+  HiddenInDisplayLayers: 0
+  PrefabPreviewEnvironmentInitialized: false
+  PrefabPreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/52717e24-6fa8-491c-8318-9fcf726507bc>
+  PrefabRemaps:
+    []
+  Name: Portrait Camera
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f495a29e-9f21-4c29-bc82-811772f2069c
+- !<Camera/f495a29e-9f21-4c29-bc82-811772f2069c>
+  PrefabRemaps:
+    []
+  Name: Camera
+  Enabled: true
+  renderLayer: 1
+  MipmapLevel: 0
+  RenderOrder: 0
+  Size: 20.000000
+  Near: 1.000000
+  Far: 1000.000000
+  Fov: 63.541019
+  ClearColor: !<CameraClearColor>
+    Mode: None
+    Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  ClearDepth: !<CameraClearDepth>
+    Mode: Value
+    Value: 1.000000
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Aspect: 0.562500
+  CameraType: Orthographic
+  DepthMode: Regular
+  DeviceProperty: All
+  AspectPreset: Custom
+  OitLayers: NoOit
+  RenderTarget: !<reference> 0626a2c3-6d5d-4896-9162-a60abc443470
+  DepthStencilRenderTarget: !<reference> 00000000-0000-0000-0000-000000000000
+  MaskTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
+  DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
+- !<ScriptComponent/90c87270-8bfb-4b4c-b333-342c768a555d>
+  PrefabRemaps:
+    []
+  Name: Corner image
+  Enabled: true
+  ScriptAsset: !<reference> ddaa2ea1-79b8-49b5-bda7-8888b9d14174
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      material: !<reference.Material> 8a97122d-e456-4103-9af2-bdc810bbfbd7
+      camera: !<reference.Camera> f495a29e-9f21-4c29-bc82-811772f2069c
+      texture: !<reference.Texture> 228c6eaa-03c3-452c-99a6-30a9a2c20172
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/fa664d8a-3443-4339-8da3-0e63b0946fe0>
+  PrefabRemaps:
+    []
+  Name: Shrek
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 90c87270-8bfb-4b4c-b333-342c768a555d

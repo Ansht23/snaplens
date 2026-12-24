@@ -1,0 +1,3001 @@
+{
+  "createdAt": "2026-12-24T05:04:59.851Z",
+  "projectCount": 19,
+  "bytes": 90936755,
+  "files": [
+    {
+      "source": "MangoMania/Assets/Audio/boundary.wav",
+      "file": "SnapLens/Games/MangoMania/Assets/Audio/boundary.wav",
+      "bytes": 35324,
+      "sha256": "9ca579139d208c6ab51e6b4d0eaaae7cb7b7549845c9ec7a3b817e4251124b13"
+    },
+    {
+      "source": "MangoMania/Assets/Audio/boundary.wav.meta",
+      "file": "SnapLens/Games/MangoMania/Assets/Audio/boundary.wav.meta",
+      "bytes": 496,
+      "sha256": "d361b639a8b04578e4a8a47443914fc6ae21694a1bdb2316d994e0f3d80c0305"
+    },
+    {
+      "source": "MangoMania/Assets/Audio/hit.wav",
+      "file": "SnapLens/Games/MangoMania/Assets/Audio/hit.wav",
+      "bytes": 5336,
+      "sha256": "b19a1c8331f50acc9de71c0c70fd7596e87dcd6825f400231334f4a862a8e651"
+    },
+    {
+      "source": "MangoMania/Assets/Audio/hit.wav.meta",
+      "file": "SnapLens/Games/MangoMania/Assets/Audio/hit.wav.meta",
+      "bytes": 496,
+      "sha256": "408d2f9b52b2c913291dacb0b874ee605f8622ea374a0c9616b5078be39ef045"
+    },
+    {
+      "source": "MangoMania/Assets/Audio/wicket.wav",
+      "file": "SnapLens/Games/MangoMania/Assets/Audio/wicket.wav",
+      "bytes": 19888,
+      "sha256": "5f0f9021ef79b568f88b785efddac28e7f75f9098a09880c92670f9a372b674a"
+    },
+    {
+      "source": "MangoMania/Assets/Audio/wicket.wav.meta",
+      "file": "SnapLens/Games/MangoMania/Assets/Audio/wicket.wav.meta",
+      "bytes": 496,
+      "sha256": "42023bd98f3650ef6d454f0e4ba2668cb899ecb833a2af51cc600be39bd6a45c"
+    },
+    {
+      "source": "MangoMania/Assets/Fonts/Arcade.ttf",
+      "file": "SnapLens/Games/MangoMania/Assets/Fonts/Arcade.ttf",
+      "bytes": 159184,
+      "sha256": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8"
+    },
+    {
+      "source": "MangoMania/Assets/Fonts/Arcade.ttf.meta",
+      "file": "SnapLens/Games/MangoMania/Assets/Fonts/Arcade.ttf.meta",
+      "bytes": 1460,
+      "sha256": "431ec023d24b05731c2ce455c6f1b5de8ce2ea1df2ef68b6deb5f22175c4f927"
+    },
+    {
+      "source": "MangoMania/Assets/Fonts/OFL.txt",
+      "file": "SnapLens/Games/MangoMania/Assets/Fonts/OFL.txt",
+      "bytes": 4388,
+      "sha256": "5c9e7eee5c6b25f4b05b8d53b2e470ea4962f9ced742d044a98f7d95d1375bab"
+    },
+    {
+      "source": "MangoMania/Assets/Fonts/OFL.txt.meta",
+      "file": "SnapLens/Games/MangoMania/Assets/Fonts/OFL.txt.meta",
+      "bytes": 484,
+      "sha256": "ebe9c85757a4317502f1d348547f101fbfb9a17d61af95f76f3ab245be8a8ce1"
+    },
+    {
+      "source": "MangoMania/Assets/Materials/Arcade.graphShader",
+      "file": "SnapLens/Games/MangoMania/Assets/Materials/Arcade.graphShader",
+      "bytes": 7675,
+      "sha256": "c114172c67eab27d4882469a5e9234039d448a4338afe1d793c329c08e061c88"
+    },
+    {
+      "source": "MangoMania/Assets/Materials/Arcade.graphShader.meta",
+      "file": "SnapLens/Games/MangoMania/Assets/Materials/Arcade.graphShader.meta",
+      "bytes": 494,
+      "sha256": "27c6766f95e6bd97beab87ee9b901bf19e3028f656cc48f294788eb02d23a509"
+    },
+    {
+      "source": "MangoMania/Assets/Materials/Arcade.mat",
+      "file": "SnapLens/Games/MangoMania/Assets/Materials/Arcade.mat",
+      "bytes": 2905,
+      "sha256": "0af1971dbbb071de1654afa01bc85a7714354ec96e471ad36f96a2c100ded1c0"
+    },
+    {
+      "source": "MangoMania/Assets/Materials/Arcade.mat.meta",
+      "file": "SnapLens/Games/MangoMania/Assets/Materials/Arcade.mat.meta",
+      "bytes": 484,
+      "sha256": "0457d50978ef9087807f415f39bdf8ffac82fdc43b73dca5e37f1813e7b19220"
+    },
+    {
+      "source": "MangoMania/Assets/Rendering/Screen.renderTarget",
+      "file": "SnapLens/Games/MangoMania/Assets/Rendering/Screen.renderTarget",
+      "bytes": 629,
+      "sha256": "a2d88858bb393991bf5c1796875f97971bc293fda66c0ed7277943fc80f236a2"
+    },
+    {
+      "source": "MangoMania/Assets/Rendering/Screen.renderTarget.meta",
+      "file": "SnapLens/Games/MangoMania/Assets/Rendering/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "9397846ed7362eb39244f71ccf7001f8e4cb837b941b2ce5d018373978cfc07f"
+    },
+    {
+      "source": "MangoMania/Assets/Scene.scene",
+      "file": "SnapLens/Games/MangoMania/Assets/Scene.scene",
+      "bytes": 8813,
+      "sha256": "ec8b92c57c9650485203bf6c61454de1ece2a12362e4a70508c4cb4cbdabceb2"
+    },
+    {
+      "source": "MangoMania/Assets/Scene.scene.meta",
+      "file": "SnapLens/Games/MangoMania/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "8bd801cefeb7aa644206a2cb227e67d0d09af7d23c07c03842675d6a1669b1ea"
+    },
+    {
+      "source": "MangoMania/Assets/Scripts/Game.js",
+      "file": "SnapLens/Games/MangoMania/Assets/Scripts/Game.js",
+      "bytes": 21273,
+      "sha256": "67b7ecac77290452f6770750f100364a5111a785dde6c9bfd38df3b2d71cbd81"
+    },
+    {
+      "source": "MangoMania/Assets/Scripts/Game.js.meta",
+      "file": "SnapLens/Games/MangoMania/Assets/Scripts/Game.js.meta",
+      "bytes": 1898,
+      "sha256": "014c7db7ea2e98500438aac0d412779bd6c79113ba384778e7fcc8386b8f0cf8"
+    },
+    {
+      "source": "MangoMania/Assets/Scripts/Harvest.js",
+      "file": "SnapLens/Games/MangoMania/Assets/Scripts/Harvest.js",
+      "bytes": 1989,
+      "sha256": "e7ec435f01d20904b8d26a1c3b4dcc69950e8238ab88c276fbffb42cdf51107a"
+    },
+    {
+      "source": "MangoMania/Assets/Scripts/Harvest.js.meta",
+      "file": "SnapLens/Games/MangoMania/Assets/Scripts/Harvest.js.meta",
+      "bytes": 1215,
+      "sha256": "27f6ff6f480631156f9312e3a87191c6db2da40aa4e9bc2d96e84e5bc5fa398a"
+    },
+    {
+      "source": "MangoMania/gameplay.png",
+      "file": "SnapLens/Games/MangoMania/gameplay.png",
+      "bytes": 300946,
+      "sha256": "406773191d2aaeda45f5e0dedc77906c73dfaaae51c23f206c2f5e1216575d22"
+    },
+    {
+      "source": "MangoMania/icon.png",
+      "file": "SnapLens/Games/MangoMania/icon.png",
+      "bytes": 410648,
+      "sha256": "37d762c0119367f135bf801ae8a8b734315444c7ed6aeab7798af6a217a3ff18"
+    },
+    {
+      "source": "MangoMania/MangoMania.esproj",
+      "file": "SnapLens/Games/MangoMania/MangoMania.esproj",
+      "bytes": 1221,
+      "sha256": "bf64e164144367cebc3cf76fd871b0052b0476c4d00ca23ac581c832f71eb995"
+    },
+    {
+      "source": "MangoMania/package.json",
+      "file": "SnapLens/Games/MangoMania/package.json",
+      "bytes": 121,
+      "sha256": "9d38b596f79bddff33259f757658a6327328a7502035aca3e57ac18271d925cd"
+    },
+    {
+      "source": "MangoMania/Packages/LeaderboardInfo.lsc",
+      "file": "SnapLens/Games/MangoMania/Packages/LeaderboardInfo.lsc",
+      "bytes": 42144,
+      "sha256": "2c2a72e535cfd0552a0b16e8d28f9364c28ee6eb5cb23037041cce4d1b117019"
+    },
+    {
+      "source": "MangoMania/Packages/LeaderboardInfo.lsc.meta",
+      "file": "SnapLens/Games/MangoMania/Packages/LeaderboardInfo.lsc.meta",
+      "bytes": 444,
+      "sha256": "d4cc5c145cefe8035d9907c4c67d3b883e41448179f2d9e3604e667eefe120d4"
+    },
+    {
+      "source": "MangoMania/preview.html",
+      "file": "SnapLens/Games/MangoMania/preview.html",
+      "bytes": 325012,
+      "sha256": "7e7dd95b0f1ca60e5673e8026079cd5b8579a88ce9c61fda615ba3d03655dc00"
+    },
+    {
+      "source": "MangoMania/preview.mp4",
+      "file": "SnapLens/Games/MangoMania/preview.mp4",
+      "bytes": 2997753,
+      "sha256": "e97a5612067d7d430ade100d663a4362c800430f50c1e552969bc9b122827e37"
+    },
+    {
+      "source": "MangoMania/publishing/Listing.txt",
+      "file": "SnapLens/Games/MangoMania/publishing/Listing.txt",
+      "bytes": 482,
+      "sha256": "c8aaf4d108a00e4aa80842df58247e5d37b984af25ec448a84d63b16396537ee"
+    },
+    {
+      "source": "MangoMania/publishing/Mango-Mania-gameplay.mp4",
+      "file": "SnapLens/Games/MangoMania/publishing/Mango-Mania-gameplay.mp4",
+      "bytes": 7862586,
+      "sha256": "a641ecbc63d739722b681a82a6bd5f1f03624e996fdeaac5b79fb03afaa4d557"
+    },
+    {
+      "source": "MangoMania/publishing/Mango-Mania-icon.png",
+      "file": "SnapLens/Games/MangoMania/publishing/Mango-Mania-icon.png",
+      "bytes": 118177,
+      "sha256": "87bb30213a008788658d6301081eaf754b179ccd7141182fc91e13d5b1218cd4"
+    },
+    {
+      "source": "MangoMania/publishing/Mango-Mania-preview.mp4",
+      "file": "SnapLens/Games/MangoMania/publishing/Mango-Mania-preview.mp4",
+      "bytes": 2997753,
+      "sha256": "e97a5612067d7d430ade100d663a4362c800430f50c1e552969bc9b122827e37"
+    },
+    {
+      "source": "MangoMania/publishing/Mango-Mania-previous-browser-preview.mp4",
+      "file": "SnapLens/Games/MangoMania/publishing/Mango-Mania-previous-browser-preview.mp4",
+      "bytes": 3386812,
+      "sha256": "a7b935c437d3350daae2b00dfdc9b26e0aeb93495aff0efe7b326bd3f08383e8"
+    },
+    {
+      "source": "MangoMania/publishing/Seven-Lens-Review/checks.json",
+      "file": "SnapLens/Games/MangoMania/publishing/Seven-Lens-Review/checks.json",
+      "bytes": 2310,
+      "sha256": "f2d177bb4f21702e6176ca43e0f19ba7cbc7e89cea977b80e46af8d20aa333ca"
+    },
+    {
+      "source": "MangoMania/publishing/Seven-Lens-Review/CJ/icon.png",
+      "file": "SnapLens/Games/MangoMania/publishing/Seven-Lens-Review/CJ/icon.png",
+      "bytes": 91832,
+      "sha256": "57cae3892c1473e0c150d5612fe0311fa115bc92e0ef7523b68388bea4967cc0"
+    },
+    {
+      "source": "MangoMania/publishing/Seven-Lens-Review/CJ/preview.mp4",
+      "file": "SnapLens/Games/MangoMania/publishing/Seven-Lens-Review/CJ/preview.mp4",
+      "bytes": 2423170,
+      "sha256": "709a0ea68e26474f2b9c047886d976332fd316001ab7029281f1f4b77175d234"
+    },
+    {
+      "source": "MangoMania/publishing/Seven-Lens-Review/Crying/icon.png",
+      "file": "SnapLens/Games/MangoMania/publishing/Seven-Lens-Review/Crying/icon.png",
+      "bytes": 99637,
+      "sha256": "cbc5ce273bed1eca029dd37d0b1a9c39fbb0396ae6db3015ab024d961eff5de0"
+    },
+    {
+      "source": "MangoMania/publishing/Seven-Lens-Review/Crying/preview.mp4",
+      "file": "SnapLens/Games/MangoMania/publishing/Seven-Lens-Review/Crying/preview.mp4",
+      "bytes": 2423945,
+      "sha256": "df8863ce5c5cc23ab6ad0999dd17c35060f78037f709861df6d8ec7269cfa7bd"
+    },
+    {
+      "source": "MangoMania/publishing/Seven-Lens-Review/index.html",
+      "file": "SnapLens/Games/MangoMania/publishing/Seven-Lens-Review/index.html",
+      "bytes": 4248,
+      "sha256": "643a5b638d3881d87689aa2fc81bcb7223329a5e483b0efc512a81614533720f"
+    },
+    {
+      "source": "MangoMania/publishing/Seven-Lens-Review/MangoMania/icon.png",
+      "file": "SnapLens/Games/MangoMania/publishing/Seven-Lens-Review/MangoMania/icon.png",
+      "bytes": 410648,
+      "sha256": "37d762c0119367f135bf801ae8a8b734315444c7ed6aeab7798af6a217a3ff18"
+    },
+    {
+      "source": "MangoMania/publishing/Seven-Lens-Review/MangoMania/preview.mp4",
+      "file": "SnapLens/Games/MangoMania/publishing/Seven-Lens-Review/MangoMania/preview.mp4",
+      "bytes": 2997753,
+      "sha256": "e97a5612067d7d430ade100d663a4362c800430f50c1e552969bc9b122827e37"
+    },
+    {
+      "source": "MangoMania/publishing/Seven-Lens-Review/Nonchalant/icon.png",
+      "file": "SnapLens/Games/MangoMania/publishing/Seven-Lens-Review/Nonchalant/icon.png",
+      "bytes": 89489,
+      "sha256": "04fabc013edf02f31dac616c987e47df54667a3fc1b3087733b051c8ef5bea0d"
+    },
+    {
+      "source": "MangoMania/publishing/Seven-Lens-Review/Nonchalant/preview.mp4",
+      "file": "SnapLens/Games/MangoMania/publishing/Seven-Lens-Review/Nonchalant/preview.mp4",
+      "bytes": 2525523,
+      "sha256": "da166a1bd792215475bbcaece4b47174058c57ac2c41dbf5fdff888098a930bd"
+    },
+    {
+      "source": "MangoMania/publishing/Seven-Lens-Review/PocketPowerplay/icon.png",
+      "file": "SnapLens/Games/MangoMania/publishing/Seven-Lens-Review/PocketPowerplay/icon.png",
+      "bytes": 410648,
+      "sha256": "f801f047f1d52c260e0022daa40cf36164499022b276b9d82e8e09b2e31765ee"
+    },
+    {
+      "source": "MangoMania/publishing/Seven-Lens-Review/PocketPowerplay/preview.mp4",
+      "file": "SnapLens/Games/MangoMania/publishing/Seven-Lens-Review/PocketPowerplay/preview.mp4",
+      "bytes": 1696875,
+      "sha256": "1ce2e0f1a483e890c554f47bfe466317b284889c09fc4b6745b8477e129a7329"
+    },
+    {
+      "source": "MangoMania/publishing/Seven-Lens-Review/Shrek/icon.png",
+      "file": "SnapLens/Games/MangoMania/publishing/Seven-Lens-Review/Shrek/icon.png",
+      "bytes": 87955,
+      "sha256": "47d0018e8dda920956377ffd35707ad92e0ac98c90c5ba62867b43b3e44b0b4c"
+    },
+    {
+      "source": "MangoMania/publishing/Seven-Lens-Review/Shrek/preview.mp4",
+      "file": "SnapLens/Games/MangoMania/publishing/Seven-Lens-Review/Shrek/preview.mp4",
+      "bytes": 2388031,
+      "sha256": "826ac720513dc5aae6b4dfaff679905a0c262a03e891fb6260040633fd53ed19"
+    },
+    {
+      "source": "MangoMania/publishing/Seven-Lens-Review/SpongeBob/icon.png",
+      "file": "SnapLens/Games/MangoMania/publishing/Seven-Lens-Review/SpongeBob/icon.png",
+      "bytes": 144528,
+      "sha256": "6e0a333bf4976cfcb13c84c432737fc0651993cd926f4d913d19f98615ec571e"
+    },
+    {
+      "source": "MangoMania/publishing/Seven-Lens-Review/SpongeBob/preview.mp4",
+      "file": "SnapLens/Games/MangoMania/publishing/Seven-Lens-Review/SpongeBob/preview.mp4",
+      "bytes": 2440655,
+      "sha256": "cbd9a8cb8fa220cb54e98f04380a0c018b55e3a75ffbc868a3619c53173b239d"
+    },
+    {
+      "source": "MangoMania/README.md",
+      "file": "SnapLens/Games/MangoMania/README.md",
+      "bytes": 2427,
+      "sha256": "eb6f8a1941e679e18aaf469ee5a7859e709366ee79b556c060750da96215887f"
+    },
+    {
+      "source": "MangoMania/STATUS.json",
+      "file": "SnapLens/Games/MangoMania/STATUS.json",
+      "bytes": 1574,
+      "sha256": "e8aa8478714127db670436cd06b0a9c063758251a50c590215a9fd103a133299"
+    },
+    {
+      "source": "MangoMania/tests/assets.test.js",
+      "file": "SnapLens/Games/MangoMania/tests/assets.test.js",
+      "bytes": 3161,
+      "sha256": "4ecaadea30e9ef1d3a4a8958a1ccb1b0dc57a2e08195df923be3a5c3391545ca"
+    },
+    {
+      "source": "MangoMania/tests/harvest.test.js",
+      "file": "SnapLens/Games/MangoMania/tests/harvest.test.js",
+      "bytes": 2255,
+      "sha256": "8374a7b8cba1fa071c0ec544e09ba4cad92942627ba9281f2f50120891723c03"
+    },
+    {
+      "source": "MangoMania/tests/runtime.test.js",
+      "file": "SnapLens/Games/MangoMania/tests/runtime.test.js",
+      "bytes": 4475,
+      "sha256": "e87d2e001a4ca8af813f540738045749907e775905ce2b3a1124c28c4abf355c"
+    },
+    {
+      "source": "MangoMania/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Games/MangoMania/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "MangoMania/tools/preview.js",
+      "file": "SnapLens/Games/MangoMania/tools/preview.js",
+      "bytes": 4873,
+      "sha256": "192ea7d0604217362fb1ddd0f055f2d0361d810bb24c819f0fa4ec1b6664789d"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Audio/boundary.wav",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Audio/boundary.wav",
+      "bytes": 35324,
+      "sha256": "9ca579139d208c6ab51e6b4d0eaaae7cb7b7549845c9ec7a3b817e4251124b13"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Audio/boundary.wav.meta",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Audio/boundary.wav.meta",
+      "bytes": 496,
+      "sha256": "afbb01f5294b2901e06c672a8aae92264c17226ddc68884a4295a8c61fb07089"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Audio/hit.wav",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Audio/hit.wav",
+      "bytes": 5336,
+      "sha256": "b19a1c8331f50acc9de71c0c70fd7596e87dcd6825f400231334f4a862a8e651"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Audio/hit.wav.meta",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Audio/hit.wav.meta",
+      "bytes": 496,
+      "sha256": "7f0516648f071bbed924593fe02d93e3b2904f7ed419f737299edaba3aef466f"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Audio/wicket.wav",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Audio/wicket.wav",
+      "bytes": 19888,
+      "sha256": "5f0f9021ef79b568f88b785efddac28e7f75f9098a09880c92670f9a372b674a"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Audio/wicket.wav.meta",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Audio/wicket.wav.meta",
+      "bytes": 496,
+      "sha256": "aeb9e69667a5b336e731a295867a0609296e39daaf8e723c957cabe3a84e93fd"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Fonts/Arcade.ttf",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Fonts/Arcade.ttf",
+      "bytes": 159184,
+      "sha256": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Fonts/Arcade.ttf.meta",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Fonts/Arcade.ttf.meta",
+      "bytes": 1460,
+      "sha256": "afbe139ed12c991138bbcd0bdc3837a2dd1fd9492f10a28a1a59e39415a4e3fa"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Fonts/OFL.txt",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Fonts/OFL.txt",
+      "bytes": 4388,
+      "sha256": "5c9e7eee5c6b25f4b05b8d53b2e470ea4962f9ced742d044a98f7d95d1375bab"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Fonts/OFL.txt.meta",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Fonts/OFL.txt.meta",
+      "bytes": 484,
+      "sha256": "e62620fd5ea5070443a212e5378b0f179a4e0b873f6c38ab8e3eaaa460331c56"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Materials/Arcade.graphShader",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Materials/Arcade.graphShader",
+      "bytes": 7675,
+      "sha256": "c114172c67eab27d4882469a5e9234039d448a4338afe1d793c329c08e061c88"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Materials/Arcade.graphShader.meta",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Materials/Arcade.graphShader.meta",
+      "bytes": 494,
+      "sha256": "4c1c3d4ec79763ef823f1fefe63718d47ab796e8f72f9e25d6de3eb67d743ca9"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Materials/Arcade.mat",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Materials/Arcade.mat",
+      "bytes": 2905,
+      "sha256": "c28176bc347713a609539b064c022431a1af8d5aea492160c0bb595e3dabeea8"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Materials/Arcade.mat.meta",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Materials/Arcade.mat.meta",
+      "bytes": 484,
+      "sha256": "2f5cbf388ed5098b12ac23518d517e32320cf2cd3581a832414a529164d9e176"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Rendering/Screen.renderTarget",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Rendering/Screen.renderTarget",
+      "bytes": 629,
+      "sha256": "551b224b6132caa026ddd003f7099a9b576a40673a066f9df6ceec25b71c5558"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Rendering/Screen.renderTarget.meta",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Rendering/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "ca4985ece8b0f133ce82a20683bda1b2a06485c79fc40a9e6a4c69724e5ec8c0"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Scene.scene",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Scene.scene",
+      "bytes": 9632,
+      "sha256": "d26e9a7065b6265af93c0d79a4147fa1f9f3bdb8c796fa5fc6293edd51b8876a"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Scene.scene.meta",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "9b68c8f9352811334c5d16ac6b801533596dc5d0d5d1c0ac5ab92fa928ebde0c"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Scripts/Cricket.js",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Scripts/Cricket.js",
+      "bytes": 5515,
+      "sha256": "6099e0a012e0fd256c4d4119ade52bc18db73fba15436d4eb8b6ae153616e606"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Scripts/Cricket.js.meta",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Scripts/Cricket.js.meta",
+      "bytes": 1215,
+      "sha256": "3faa33727b81da5c07d2b97c3a15414d12fc6585e89e14a89ebde523d48a41dd"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Scripts/Game.js",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Scripts/Game.js",
+      "bytes": 37813,
+      "sha256": "d64d243fb7ccae7ebd831f1933bd64ed8e16c3921413aa5a621e9c800423738c"
+    },
+    {
+      "source": "PocketPowerplay/Assets/Scripts/Game.js.meta",
+      "file": "SnapLens/Games/PocketPowerplay/Assets/Scripts/Game.js.meta",
+      "bytes": 1898,
+      "sha256": "3af0e6fd0f9c3f030cb2e9fe92f9ccedfc812e6aa7aa006d2460d2c0f67f7504"
+    },
+    {
+      "source": "PocketPowerplay/friend-views.png",
+      "file": "SnapLens/Games/PocketPowerplay/friend-views.png",
+      "bytes": 213161,
+      "sha256": "294e6959921c0b08174c64a6a1b8f21de2483518aa53409bede573c8b11204c8"
+    },
+    {
+      "source": "PocketPowerplay/global-views.png",
+      "file": "SnapLens/Games/PocketPowerplay/global-views.png",
+      "bytes": 237152,
+      "sha256": "9a37f512d32a96957f9e46d16c30963936d63a17105362d65c66de9f19ddf35e"
+    },
+    {
+      "source": "PocketPowerplay/icon.png",
+      "file": "SnapLens/Games/PocketPowerplay/icon.png",
+      "bytes": 410648,
+      "sha256": "f801f047f1d52c260e0022daa40cf36164499022b276b9d82e8e09b2e31765ee"
+    },
+    {
+      "source": "PocketPowerplay/innings-views.png",
+      "file": "SnapLens/Games/PocketPowerplay/innings-views.png",
+      "bytes": 301468,
+      "sha256": "d24b4aff89d6dd99b6f733788fe3d455995baaf477ef5bed8508cbcb46a55db1"
+    },
+    {
+      "source": "PocketPowerplay/package.json",
+      "file": "SnapLens/Games/PocketPowerplay/package.json",
+      "bytes": 130,
+      "sha256": "3211247bacd3c48cbc387da7d19e77791be2cda32e8262b9b81f991aa1e8fedf"
+    },
+    {
+      "source": "PocketPowerplay/Packages/AiPreviewAgentInspect.lspkg",
+      "file": "SnapLens/Games/PocketPowerplay/Packages/AiPreviewAgentInspect.lspkg",
+      "bytes": 668226,
+      "sha256": "4bdba107f7c21d25245777e9289f5164ac22c054e053c21ab8854347ed6b5107"
+    },
+    {
+      "source": "PocketPowerplay/Packages/AiPreviewAgentInspect.lspkg.meta",
+      "file": "SnapLens/Games/PocketPowerplay/Packages/AiPreviewAgentInspect.lspkg.meta",
+      "bytes": 444,
+      "sha256": "5c844aa6db10704ba44e09e8ed92efd8b2e91a0fbc11275b988dfd9e9dc0381f"
+    },
+    {
+      "source": "PocketPowerplay/Packages/LeaderboardInfo.lsc",
+      "file": "SnapLens/Games/PocketPowerplay/Packages/LeaderboardInfo.lsc",
+      "bytes": 42144,
+      "sha256": "2c2a72e535cfd0552a0b16e8d28f9364c28ee6eb5cb23037041cce4d1b117019"
+    },
+    {
+      "source": "PocketPowerplay/Packages/LeaderboardInfo.lsc.meta",
+      "file": "SnapLens/Games/PocketPowerplay/Packages/LeaderboardInfo.lsc.meta",
+      "bytes": 444,
+      "sha256": "34753e9f7e51f2bc92631980a653b24ea200f26c81aca3f38c02ba9925392234"
+    },
+    {
+      "source": "PocketPowerplay/PocketPowerplay.esproj",
+      "file": "SnapLens/Games/PocketPowerplay/PocketPowerplay.esproj",
+      "bytes": 1223,
+      "sha256": "256e6e3cd64236d49858a0aff64c224d06e3c9bf287329c4fc10634e9350cc32"
+    },
+    {
+      "source": "PocketPowerplay/preview.html",
+      "file": "SnapLens/Games/PocketPowerplay/preview.html",
+      "bytes": 345086,
+      "sha256": "777c0b78ae56d1afc612622bda4751751202471ef200ec4aaea79c48042a13e2"
+    },
+    {
+      "source": "PocketPowerplay/preview.mp4",
+      "file": "SnapLens/Games/PocketPowerplay/preview.mp4",
+      "bytes": 1696875,
+      "sha256": "1ce2e0f1a483e890c554f47bfe466317b284889c09fc4b6745b8477e129a7329"
+    },
+    {
+      "source": "PocketPowerplay/publishing/Gully-Cricket-full-match.mp4",
+      "file": "SnapLens/Games/PocketPowerplay/publishing/Gully-Cricket-full-match.mp4",
+      "bytes": 14056071,
+      "sha256": "35dbea4d59653fd7f9a3b87a152e86ad2463197982a7953fe44de73a842e63db"
+    },
+    {
+      "source": "PocketPowerplay/publishing/Gully-Cricket-gameplay.mp4",
+      "file": "SnapLens/Games/PocketPowerplay/publishing/Gully-Cricket-gameplay.mp4",
+      "bytes": 3724061,
+      "sha256": "1ea1bab9829b6f7c840e4665f775152bfbf0e3077cdfde7e7286093c7b8f0d23"
+    },
+    {
+      "source": "PocketPowerplay/publishing/Gully-Cricket-icon.png",
+      "file": "SnapLens/Games/PocketPowerplay/publishing/Gully-Cricket-icon.png",
+      "bytes": 104763,
+      "sha256": "0830c918974da948a067c7b06a9239eef080fe627b7fcf60b38aee72ebe9ffb6"
+    },
+    {
+      "source": "PocketPowerplay/publishing/Gully-Cricket-preview.mp4",
+      "file": "SnapLens/Games/PocketPowerplay/publishing/Gully-Cricket-preview.mp4",
+      "bytes": 1696875,
+      "sha256": "1ce2e0f1a483e890c554f47bfe466317b284889c09fc4b6745b8477e129a7329"
+    },
+    {
+      "source": "PocketPowerplay/publishing/Gully-Cricket-previous-browser-preview.mp4",
+      "file": "SnapLens/Games/PocketPowerplay/publishing/Gully-Cricket-previous-browser-preview.mp4",
+      "bytes": 1875986,
+      "sha256": "3a914729905dea513eb2b894906def7249a08319ec2601019602bb897b6f080a"
+    },
+    {
+      "source": "PocketPowerplay/publishing/icon.png",
+      "file": "SnapLens/Games/PocketPowerplay/publishing/icon.png",
+      "bytes": 9373,
+      "sha256": "d3ecb2a5f1bb3d16be7ddce308224641e4e43ebfb196d57407231fadb6a56213"
+    },
+    {
+      "source": "PocketPowerplay/publishing/listing.json",
+      "file": "SnapLens/Games/PocketPowerplay/publishing/listing.json",
+      "bytes": 686,
+      "sha256": "349e4e8425a2db98a7ea4ccc76f996d2e5766ebc6172917ff396dca07b43dabe"
+    },
+    {
+      "source": "PocketPowerplay/README.md",
+      "file": "SnapLens/Games/PocketPowerplay/README.md",
+      "bytes": 4262,
+      "sha256": "1244edc18580aba99aef3488a197203aa54cbd967eae76b01b8b88cb87b63b7e"
+    },
+    {
+      "source": "PocketPowerplay/reference/AccessJSfromJS_ComponentA.js.meta",
+      "file": "SnapLens/Games/PocketPowerplay/reference/AccessJSfromJS_ComponentA.js.meta",
+      "bytes": 1153,
+      "sha256": "691f4b939d4d16507b8d33d02b79036c8b7591fc14221198d4ba94ff8b20c95f"
+    },
+    {
+      "source": "PocketPowerplay/reference/CameraClick.wav.meta",
+      "file": "SnapLens/Games/PocketPowerplay/reference/CameraClick.wav.meta",
+      "bytes": 496,
+      "sha256": "7b4406a68f3ec8643f8b87d26fc58f7d05f69882e56c0fb6c7f9f248ce9e7984"
+    },
+    {
+      "source": "PocketPowerplay/reference/Green.mat",
+      "file": "SnapLens/Games/PocketPowerplay/reference/Green.mat",
+      "bytes": 3116,
+      "sha256": "8eeb1fcf2750b2e35359d3f73167f3ba1750e5d5feab34b65e63781cc3279eaf"
+    },
+    {
+      "source": "PocketPowerplay/reference/Green.mat.meta",
+      "file": "SnapLens/Games/PocketPowerplay/reference/Green.mat.meta",
+      "bytes": 484,
+      "sha256": "649098c7bd0af649e999bab9fff9f35041c35c3c801a98245b17a939b4d05c4d"
+    },
+    {
+      "source": "PocketPowerplay/reference/LICENSE.md",
+      "file": "SnapLens/Games/PocketPowerplay/reference/LICENSE.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "PocketPowerplay/reference/Render Target.renderTarget",
+      "file": "SnapLens/Games/PocketPowerplay/reference/Render Target.renderTarget",
+      "bytes": 616,
+      "sha256": "cb689fdf5c70267d37c154451418f914d54218d2737fccef15538e812cf1cab7"
+    },
+    {
+      "source": "PocketPowerplay/reference/Render Target.renderTarget.meta",
+      "file": "SnapLens/Games/PocketPowerplay/reference/Render Target.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "ca4985ece8b0f133ce82a20683bda1b2a06485c79fc40a9e6a4c69724e5ec8c0"
+    },
+    {
+      "source": "PocketPowerplay/reference/sample.esproj",
+      "file": "SnapLens/Games/PocketPowerplay/reference/sample.esproj",
+      "bytes": 876,
+      "sha256": "23d416189350df3a2f69ea46567727537925bb828d673c0692975e0a5192aeed"
+    },
+    {
+      "source": "PocketPowerplay/reference/Scene.scene",
+      "file": "SnapLens/Games/PocketPowerplay/reference/Scene.scene",
+      "bytes": 125151,
+      "sha256": "d76b59f7e88d78185d4fc740c695ce14ee9fdcddec8dc0750e5d76b4c07534c0"
+    },
+    {
+      "source": "PocketPowerplay/reference/Scene.scene.meta",
+      "file": "SnapLens/Games/PocketPowerplay/reference/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "9b68c8f9352811334c5d16ac6b801533596dc5d0d5d1c0ac5ab92fa928ebde0c"
+    },
+    {
+      "source": "PocketPowerplay/reference/SWIS_flat_color.ss_graph.meta",
+      "file": "SnapLens/Games/PocketPowerplay/reference/SWIS_flat_color.ss_graph.meta",
+      "bytes": 494,
+      "sha256": "4c1c3d4ec79763ef823f1fefe63718d47ab796e8f72f9e25d6de3eb67d743ca9"
+    },
+    {
+      "source": "PocketPowerplay/reference/SWIS_frame.mat",
+      "file": "SnapLens/Games/PocketPowerplay/reference/SWIS_frame.mat",
+      "bytes": 4714,
+      "sha256": "652f0aa5824fdce1a3827ced509ca759f146faf545463fb948850ae744e19c47"
+    },
+    {
+      "source": "PocketPowerplay/reference/SWIS_tile.mat",
+      "file": "SnapLens/Games/PocketPowerplay/reference/SWIS_tile.mat",
+      "bytes": 2905,
+      "sha256": "55d97e4647bd2ead5e6b16fe172cde616531d46b145de95d3aa7995d80d6673b"
+    },
+    {
+      "source": "PocketPowerplay/reference/unlitTexture.ss_graph.meta",
+      "file": "SnapLens/Games/PocketPowerplay/reference/unlitTexture.ss_graph.meta",
+      "bytes": 494,
+      "sha256": "a6e3416c1cae1ac8ad3eceb19dd5e7eedec21ed1f23ce1ea9b0db6250a565847"
+    },
+    {
+      "source": "PocketPowerplay/reference/unlitTextureColor.ss_graph.meta",
+      "file": "SnapLens/Games/PocketPowerplay/reference/unlitTextureColor.ss_graph.meta",
+      "bytes": 494,
+      "sha256": "48ecbc0547fbac8b45529f1f0dc27b165200bf7a46dbf65a9ca0ed01f201f1df"
+    },
+    {
+      "source": "PocketPowerplay/STATUS.json",
+      "file": "SnapLens/Games/PocketPowerplay/STATUS.json",
+      "bytes": 3070,
+      "sha256": "f28bb27049b31301df4d88163f01a1250d72fd142ff7d6a3f870a7d5cdd420e9"
+    },
+    {
+      "source": "PocketPowerplay/street-views.png",
+      "file": "SnapLens/Games/PocketPowerplay/street-views.png",
+      "bytes": 295323,
+      "sha256": "2f4a2d5df2ab5e1681e123a7b6fec2314bf42078f6f1e72a4748573dd5f998fc"
+    },
+    {
+      "source": "PocketPowerplay/tests/assets.test.js",
+      "file": "SnapLens/Games/PocketPowerplay/tests/assets.test.js",
+      "bytes": 3532,
+      "sha256": "73593a7796dd62f3c25c5fc4b694f12cfcef18747371e5d8d6acc5d19d1cf92b"
+    },
+    {
+      "source": "PocketPowerplay/tests/cricket.test.js",
+      "file": "SnapLens/Games/PocketPowerplay/tests/cricket.test.js",
+      "bytes": 5822,
+      "sha256": "ad63a88f8fa9288a6699ae4364f7b25ff1cb5aa6191c85acb1558c8bbb72d4f4"
+    },
+    {
+      "source": "PocketPowerplay/tests/runtime.test.js",
+      "file": "SnapLens/Games/PocketPowerplay/tests/runtime.test.js",
+      "bytes": 5268,
+      "sha256": "58c277feb9658b17c9ef574592d31bea29ef4289f4f2d6fdd839c85b5a8f2f1d"
+    },
+    {
+      "source": "PocketPowerplay/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Games/PocketPowerplay/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "PocketPowerplay/tools/build.js",
+      "file": "SnapLens/Games/PocketPowerplay/tools/build.js",
+      "bytes": 5994,
+      "sha256": "40e3d9ef9891776b196760fc968a95c2bd24e2e4c5264210d9fdc05fb4c12a14"
+    },
+    {
+      "source": "PocketPowerplay/tools/icon.ps1",
+      "file": "SnapLens/Games/PocketPowerplay/tools/icon.ps1",
+      "bytes": 1444,
+      "sha256": "442695362d25df83a1ca9f1cd669d1b0cd7a73d86c1ce05ee366395f641a48cc"
+    },
+    {
+      "source": "PocketPowerplay/tools/preview.js",
+      "file": "SnapLens/Games/PocketPowerplay/tools/preview.js",
+      "bytes": 4881,
+      "sha256": "41bc28f0b5ed70322db7243fc34f521f6763e66c004a9648e46567f6e52f0210"
+    },
+    {
+      "source": "PerfectDrop/Assets/Audio/bite.wav",
+      "file": "SnapLens/Games/PerfectDrop/Assets/Audio/bite.wav",
+      "bytes": 48078,
+      "sha256": "703089073c69366f4a2ffb94d7593d9d725c3202c7a1a8cf993649a55281e853"
+    },
+    {
+      "source": "PerfectDrop/Assets/Audio/bite.wav.meta",
+      "file": "SnapLens/Games/PerfectDrop/Assets/Audio/bite.wav.meta",
+      "bytes": 496,
+      "sha256": "7500a5ac2972e564c1fa9ff1a0ec2cdd06dd2b8942ab025ed56940b3036912a5"
+    },
+    {
+      "source": "PerfectDrop/Assets/CandyGame.js",
+      "file": "SnapLens/Games/PerfectDrop/Assets/CandyGame.js",
+      "bytes": 1942,
+      "sha256": "5cfe643c2fb6a132e83d1a151047ecdf6049f738934b425fd28281ccc96fe401"
+    },
+    {
+      "source": "PerfectDrop/Assets/CandyGame.js.meta",
+      "file": "SnapLens/Games/PerfectDrop/Assets/CandyGame.js.meta",
+      "bytes": 1215,
+      "sha256": "7665e5068500c79b95094f2bc29b659c23063830108b9f839887aac67e529748"
+    },
+    {
+      "source": "PerfectDrop/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Games/PerfectDrop/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "7c3581713cfb449c79acad65e208185569621342604f6213a2f2038a11410948"
+    },
+    {
+      "source": "PerfectDrop/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Games/PerfectDrop/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 574,
+      "sha256": "389023e16c905f5276039f200b782025888d9da112e52d2effe1a1d33fa1e625"
+    },
+    {
+      "source": "PerfectDrop/Assets/Fonts/Arcade.ttf",
+      "file": "SnapLens/Games/PerfectDrop/Assets/Fonts/Arcade.ttf",
+      "bytes": 159184,
+      "sha256": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8"
+    },
+    {
+      "source": "PerfectDrop/Assets/Fonts/Arcade.ttf.meta",
+      "file": "SnapLens/Games/PerfectDrop/Assets/Fonts/Arcade.ttf.meta",
+      "bytes": 1460,
+      "sha256": "309043f1844a5464814233945e2337dbc1729555daa5e4d8aed78d2404d33460"
+    },
+    {
+      "source": "PerfectDrop/Assets/Fonts/OFL.txt",
+      "file": "SnapLens/Games/PerfectDrop/Assets/Fonts/OFL.txt",
+      "bytes": 4388,
+      "sha256": "5c9e7eee5c6b25f4b05b8d53b2e470ea4962f9ced742d044a98f7d95d1375bab"
+    },
+    {
+      "source": "PerfectDrop/Assets/Fonts/OFL.txt.meta",
+      "file": "SnapLens/Games/PerfectDrop/Assets/Fonts/OFL.txt.meta",
+      "bytes": 484,
+      "sha256": "af83c9f899ccfc0c7236efc021d056e2676f35ac32ee33654e4a59a50d7b85e6"
+    },
+    {
+      "source": "PerfectDrop/Assets/Materials/Arcade.graphShader",
+      "file": "SnapLens/Games/PerfectDrop/Assets/Materials/Arcade.graphShader",
+      "bytes": 7675,
+      "sha256": "c114172c67eab27d4882469a5e9234039d448a4338afe1d793c329c08e061c88"
+    },
+    {
+      "source": "PerfectDrop/Assets/Materials/Arcade.graphShader.meta",
+      "file": "SnapLens/Games/PerfectDrop/Assets/Materials/Arcade.graphShader.meta",
+      "bytes": 494,
+      "sha256": "f4d6f43a931313d7a842515fb57c016f2b16e1188b94f67841a9b6cfc12c32f0"
+    },
+    {
+      "source": "PerfectDrop/Assets/Materials/Arcade.mat",
+      "file": "SnapLens/Games/PerfectDrop/Assets/Materials/Arcade.mat",
+      "bytes": 2905,
+      "sha256": "e45e548f33c093bbcda367c2ea10bd5c65633a61e12c9709f76d1e8d343f1a8a"
+    },
+    {
+      "source": "PerfectDrop/Assets/Materials/Arcade.mat.meta",
+      "file": "SnapLens/Games/PerfectDrop/Assets/Materials/Arcade.mat.meta",
+      "bytes": 484,
+      "sha256": "9f07444ac7917d9c6b145d8d0a6345ddb62105b577b0c9ab86bd7c0005a02248"
+    },
+    {
+      "source": "PerfectDrop/Assets/PerfectDrop.js",
+      "file": "SnapLens/Games/PerfectDrop/Assets/PerfectDrop.js",
+      "bytes": 16562,
+      "sha256": "0470f2f0faedaadbbb90287df064f53f63ad9215f0fd850056a1f907ccf88309"
+    },
+    {
+      "source": "PerfectDrop/Assets/PerfectDrop.js.meta",
+      "file": "SnapLens/Games/PerfectDrop/Assets/PerfectDrop.js.meta",
+      "bytes": 1686,
+      "sha256": "f1c909345b2dff206022ef18f026efb5ca3c36a93871f54936c485c836d88347"
+    },
+    {
+      "source": "PerfectDrop/Assets/Render Target.renderTarget",
+      "file": "SnapLens/Games/PerfectDrop/Assets/Render Target.renderTarget",
+      "bytes": 607,
+      "sha256": "46b96024c16ade993639324adc66fde5cc29e208e7449d95e911bbc52916a468"
+    },
+    {
+      "source": "PerfectDrop/Assets/Render Target.renderTarget.meta",
+      "file": "SnapLens/Games/PerfectDrop/Assets/Render Target.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "2f137835b09f375cbdb6e8adf16c5843d6982fbb381a8edddd83f894c2be138f"
+    },
+    {
+      "source": "PerfectDrop/Assets/Scene.scene",
+      "file": "SnapLens/Games/PerfectDrop/Assets/Scene.scene",
+      "bytes": 3371,
+      "sha256": "225f87f460a3fb854489167798fb5c0c2c25b82c12bc57e81f14bf3315872b4b"
+    },
+    {
+      "source": "PerfectDrop/Assets/Scene.scene.meta",
+      "file": "SnapLens/Games/PerfectDrop/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "9e9ded895d4f1a822cae08a4fc13eee922992d9ea98f85d47db470ee6d84e081"
+    },
+    {
+      "source": "PerfectDrop/icon.png",
+      "file": "SnapLens/Games/PerfectDrop/icon.png",
+      "bytes": 410648,
+      "sha256": "5a68aeaf6dfc75cd18e7b743632a63f46c506946fb15c325bbf9cde1092d40af"
+    },
+    {
+      "source": "PerfectDrop/Packages/LeaderboardInfo.lsc",
+      "file": "SnapLens/Games/PerfectDrop/Packages/LeaderboardInfo.lsc",
+      "bytes": 42144,
+      "sha256": "2c2a72e535cfd0552a0b16e8d28f9364c28ee6eb5cb23037041cce4d1b117019"
+    },
+    {
+      "source": "PerfectDrop/Packages/LeaderboardInfo.lsc.meta",
+      "file": "SnapLens/Games/PerfectDrop/Packages/LeaderboardInfo.lsc.meta",
+      "bytes": 444,
+      "sha256": "d4cc5c145cefe8035d9907c4c67d3b883e41448179f2d9e3604e667eefe120d4"
+    },
+    {
+      "source": "PerfectDrop/PerfectDrop.esproj",
+      "file": "SnapLens/Games/PerfectDrop/PerfectDrop.esproj",
+      "bytes": 1212,
+      "sha256": "b5c5fa238111fc6ac7238e01f42fc5840bc1797ea4ee6a4d0adc99060cd2f5bf"
+    },
+    {
+      "source": "PerfectDrop/PlayOffline.html",
+      "file": "SnapLens/Games/PerfectDrop/PlayOffline.html",
+      "bytes": 304417,
+      "sha256": "5255772784864176f0db5efb0e639d5cdaa1916f279c408d1523cf14d3c3505d"
+    },
+    {
+      "source": "PerfectDrop/preview.mp4",
+      "file": "SnapLens/Games/PerfectDrop/preview.mp4",
+      "bytes": 245512,
+      "sha256": "df719ab5d48222b87e534274c484e9c3704b73a9502eaeffe90151b4fd4765e4"
+    },
+    {
+      "source": "PerfectDrop/publishing/Candy-Catch-icon.png",
+      "file": "SnapLens/Games/PerfectDrop/publishing/Candy-Catch-icon.png",
+      "bytes": 19231,
+      "sha256": "6a9d61ef77ef9ffa95344ad29fc11e2f21a9dd3ff0403cfc6fcda1af0741c474"
+    },
+    {
+      "source": "PerfectDrop/publishing/Candy-Catch-preview.mp4",
+      "file": "SnapLens/Games/PerfectDrop/publishing/Candy-Catch-preview.mp4",
+      "bytes": 136837,
+      "sha256": "d4bf8fe91063026b574f256aa6d30018b7e6cd5508d97f21b31b94182268563c"
+    },
+    {
+      "source": "PerfectDrop/publishing/validation.json",
+      "file": "SnapLens/Games/PerfectDrop/publishing/validation.json",
+      "bytes": 308,
+      "sha256": "3701818728bbe0557d5edf26679799073dd2e07d7ef6bbd9c93e38893d3ac075"
+    },
+    {
+      "source": "PerfectDrop/README.txt",
+      "file": "SnapLens/Games/PerfectDrop/README.txt",
+      "bytes": 1462,
+      "sha256": "f0794a09c6ef5357eb45020ae3e6cdc264db99b0d11a6edfcf39661550829bb2"
+    },
+    {
+      "source": "PerfectDrop/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Games/PerfectDrop/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "PerfectDrop/tools/preview.cjs",
+      "file": "SnapLens/Games/PerfectDrop/tools/preview.cjs",
+      "bytes": 5672,
+      "sha256": "720028ef16bc1844d298580cffceb9c008a829a19e918d18307719bd791752f5"
+    },
+    {
+      "source": "PerfectDrop/tools/publishing.cjs",
+      "file": "SnapLens/Games/PerfectDrop/tools/publishing.cjs",
+      "bytes": 3835,
+      "sha256": "7bc41ea3a5cfdf4feb59792920d5ab0c0a03f46633a433a64adb7a5884db6aa5"
+    },
+    {
+      "source": "StreetShowdown/aiming.png",
+      "file": "SnapLens/Games/StreetShowdown/aiming.png",
+      "bytes": 103989,
+      "sha256": "5fb707798dcc2afc7a567e834f604466556237a358791962e67dcaccc1d1ec7e"
+    },
+    {
+      "source": "StreetShowdown/Assets/Audio/boundary.wav",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Audio/boundary.wav",
+      "bytes": 35324,
+      "sha256": "9ca579139d208c6ab51e6b4d0eaaae7cb7b7549845c9ec7a3b817e4251124b13"
+    },
+    {
+      "source": "StreetShowdown/Assets/Audio/boundary.wav.meta",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Audio/boundary.wav.meta",
+      "bytes": 496,
+      "sha256": "df55fa6fde20448788aa5d210544ac1a478fe3e438f264d9a7f39c19f9daa560"
+    },
+    {
+      "source": "StreetShowdown/Assets/Audio/hit.wav",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Audio/hit.wav",
+      "bytes": 5336,
+      "sha256": "b19a1c8331f50acc9de71c0c70fd7596e87dcd6825f400231334f4a862a8e651"
+    },
+    {
+      "source": "StreetShowdown/Assets/Audio/hit.wav.meta",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Audio/hit.wav.meta",
+      "bytes": 496,
+      "sha256": "7500a5ac2972e564c1fa9ff1a0ec2cdd06dd2b8942ab025ed56940b3036912a5"
+    },
+    {
+      "source": "StreetShowdown/Assets/Audio/wicket.wav",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Audio/wicket.wav",
+      "bytes": 19888,
+      "sha256": "5f0f9021ef79b568f88b785efddac28e7f75f9098a09880c92670f9a372b674a"
+    },
+    {
+      "source": "StreetShowdown/Assets/Audio/wicket.wav.meta",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Audio/wicket.wav.meta",
+      "bytes": 496,
+      "sha256": "31ffae1998bccf1637e9fa91176f6d523e5148e2a7c2ecf3b998c051b2b4ef90"
+    },
+    {
+      "source": "StreetShowdown/Assets/Fonts/Arcade.ttf",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Fonts/Arcade.ttf",
+      "bytes": 159184,
+      "sha256": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8"
+    },
+    {
+      "source": "StreetShowdown/Assets/Fonts/Arcade.ttf.meta",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Fonts/Arcade.ttf.meta",
+      "bytes": 1460,
+      "sha256": "309043f1844a5464814233945e2337dbc1729555daa5e4d8aed78d2404d33460"
+    },
+    {
+      "source": "StreetShowdown/Assets/Fonts/OFL.txt",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Fonts/OFL.txt",
+      "bytes": 4388,
+      "sha256": "5c9e7eee5c6b25f4b05b8d53b2e470ea4962f9ced742d044a98f7d95d1375bab"
+    },
+    {
+      "source": "StreetShowdown/Assets/Fonts/OFL.txt.meta",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Fonts/OFL.txt.meta",
+      "bytes": 484,
+      "sha256": "af83c9f899ccfc0c7236efc021d056e2676f35ac32ee33654e4a59a50d7b85e6"
+    },
+    {
+      "source": "StreetShowdown/Assets/Materials/Arcade.graphShader",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Materials/Arcade.graphShader",
+      "bytes": 7675,
+      "sha256": "c114172c67eab27d4882469a5e9234039d448a4338afe1d793c329c08e061c88"
+    },
+    {
+      "source": "StreetShowdown/Assets/Materials/Arcade.graphShader.meta",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Materials/Arcade.graphShader.meta",
+      "bytes": 494,
+      "sha256": "f4d6f43a931313d7a842515fb57c016f2b16e1188b94f67841a9b6cfc12c32f0"
+    },
+    {
+      "source": "StreetShowdown/Assets/Materials/Arcade.mat",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Materials/Arcade.mat",
+      "bytes": 2905,
+      "sha256": "e45e548f33c093bbcda367c2ea10bd5c65633a61e12c9709f76d1e8d343f1a8a"
+    },
+    {
+      "source": "StreetShowdown/Assets/Materials/Arcade.mat.meta",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Materials/Arcade.mat.meta",
+      "bytes": 484,
+      "sha256": "9f07444ac7917d9c6b145d8d0a6345ddb62105b577b0c9ab86bd7c0005a02248"
+    },
+    {
+      "source": "StreetShowdown/Assets/Rendering/Screen.renderTarget",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Rendering/Screen.renderTarget",
+      "bytes": 629,
+      "sha256": "80acae06aaed54476006d65dd7fd6bb51304b4a8191341df06b05fec9b812b37"
+    },
+    {
+      "source": "StreetShowdown/Assets/Rendering/Screen.renderTarget.meta",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Rendering/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "a2f6d450f5523c56626825d7d1f22c4bba29b876be75b5f79f4e02eeb7808608"
+    },
+    {
+      "source": "StreetShowdown/Assets/Scene.scene",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Scene.scene",
+      "bytes": 8910,
+      "sha256": "5fc50151b34fa81c4419ec3fc7f339337a4424953d07302a0f4456f638644e50"
+    },
+    {
+      "source": "StreetShowdown/Assets/Scene.scene.meta",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "e4f38d09956241d8b598bcfeaba43133fa7f06830b292143159005234ac725d5"
+    },
+    {
+      "source": "StreetShowdown/Assets/Scripts/Duel.js",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Scripts/Duel.js",
+      "bytes": 6565,
+      "sha256": "a377df233dfb9ff5b010d30ddd0c4b026570afdc2cee65e8fc95132eb8d7f3c0"
+    },
+    {
+      "source": "StreetShowdown/Assets/Scripts/Duel.js.meta",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Scripts/Duel.js.meta",
+      "bytes": 1215,
+      "sha256": "689c93ed8c603529e1b485e89440eb5f38c58327e27576684c1984cebcc7c20d"
+    },
+    {
+      "source": "StreetShowdown/Assets/Scripts/Game.js",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Scripts/Game.js",
+      "bytes": 26829,
+      "sha256": "a3ae6104aeaee20ca103af4ac285c7c2dc7ceef6e1617083b1832f14fd24c991"
+    },
+    {
+      "source": "StreetShowdown/Assets/Scripts/Game.js.meta",
+      "file": "SnapLens/Games/StreetShowdown/Assets/Scripts/Game.js.meta",
+      "bytes": 2020,
+      "sha256": "2e450f4d3f35f929f60d28af3719f97c63a96ccc266a7de26e91de7ad6209b59"
+    },
+    {
+      "source": "StreetShowdown/gameplay.png",
+      "file": "SnapLens/Games/StreetShowdown/gameplay.png",
+      "bytes": 102291,
+      "sha256": "2b4aa6dc95b644361b5b2cb2ffc1b2dde50a1704bcc96548560952e7abb3a6b1"
+    },
+    {
+      "source": "StreetShowdown/hiding.png",
+      "file": "SnapLens/Games/StreetShowdown/hiding.png",
+      "bytes": 103581,
+      "sha256": "74f85b3718da5141b99de78e1fc32677733b85fd974f0b98e943c3086be573a6"
+    },
+    {
+      "source": "StreetShowdown/icon.png",
+      "file": "SnapLens/Games/StreetShowdown/icon.png",
+      "bytes": 410648,
+      "sha256": "d7b074c532fc2baba9ab9a0387a7a013748ddcf08d1849136accec4a40380635"
+    },
+    {
+      "source": "StreetShowdown/leaderboard.png",
+      "file": "SnapLens/Games/StreetShowdown/leaderboard.png",
+      "bytes": 63510,
+      "sha256": "145e7932faad3b7e293ca02db6f80d3350e7ff6667ada295378eacd55860a199"
+    },
+    {
+      "source": "StreetShowdown/package.json",
+      "file": "SnapLens/Games/StreetShowdown/package.json",
+      "bytes": 154,
+      "sha256": "2640319423ae6a07817c01a11f252a503ec0157541b37aac834617dfb8ccd590"
+    },
+    {
+      "source": "StreetShowdown/Packages/LeaderboardInfo.lsc",
+      "file": "SnapLens/Games/StreetShowdown/Packages/LeaderboardInfo.lsc",
+      "bytes": 42144,
+      "sha256": "2c2a72e535cfd0552a0b16e8d28f9364c28ee6eb5cb23037041cce4d1b117019"
+    },
+    {
+      "source": "StreetShowdown/Packages/LeaderboardInfo.lsc.meta",
+      "file": "SnapLens/Games/StreetShowdown/Packages/LeaderboardInfo.lsc.meta",
+      "bytes": 444,
+      "sha256": "d4cc5c145cefe8035d9907c4c67d3b883e41448179f2d9e3604e667eefe120d4"
+    },
+    {
+      "source": "StreetShowdown/preview.html",
+      "file": "SnapLens/Games/StreetShowdown/preview.html",
+      "bytes": 335904,
+      "sha256": "f4d29c40ec3d29a364675f75cf48c5d4a58a0075a7013e5cae1e3e091ff9d107"
+    },
+    {
+      "source": "StreetShowdown/preview.mp4",
+      "file": "SnapLens/Games/StreetShowdown/preview.mp4",
+      "bytes": 396959,
+      "sha256": "6885ee2390e77e33560db582b8cbb76d1aeb9878fdc00315dbdc0306a21066a2"
+    },
+    {
+      "source": "StreetShowdown/publishing/media-validation.json",
+      "file": "SnapLens/Games/StreetShowdown/publishing/media-validation.json",
+      "bytes": 630,
+      "sha256": "7ac44f40219ff08e23e148f0c37304d9507f52f641101459c26c4fcf261075d7"
+    },
+    {
+      "source": "StreetShowdown/publishing/preview-contact-sheet.png",
+      "file": "SnapLens/Games/StreetShowdown/publishing/preview-contact-sheet.png",
+      "bytes": 133901,
+      "sha256": "d387ad9d179134c832ddaa07d1417d750d4b35c9197fe9f4761cc11d4800909b"
+    },
+    {
+      "source": "StreetShowdown/publishing/Street-Showdown-icon.png",
+      "file": "SnapLens/Games/StreetShowdown/publishing/Street-Showdown-icon.png",
+      "bytes": 29216,
+      "sha256": "73948f0c708529c8f883119e6a9b70b28c4c4acdeb145dcd872fdef691b533b9"
+    },
+    {
+      "source": "StreetShowdown/publishing/Street-Showdown-preview.mp4",
+      "file": "SnapLens/Games/StreetShowdown/publishing/Street-Showdown-preview.mp4",
+      "bytes": 450275,
+      "sha256": "f4d10f39b76aaab33975f1808268165905f259436c1a202f60c8fd92964e21c7"
+    },
+    {
+      "source": "StreetShowdown/PUBLISHING.md",
+      "file": "SnapLens/Games/StreetShowdown/PUBLISHING.md",
+      "bytes": 2890,
+      "sha256": "66749c94f2cfc325528788f821f6c193af814460481406bc32dd38221c13fd77"
+    },
+    {
+      "source": "StreetShowdown/README.md",
+      "file": "SnapLens/Games/StreetShowdown/README.md",
+      "bytes": 5978,
+      "sha256": "585561c0e2205fbb69f52a2f3e893ac9eb8a9e0c7fedce29c95a1804c81579c9"
+    },
+    {
+      "source": "StreetShowdown/result.png",
+      "file": "SnapLens/Games/StreetShowdown/result.png",
+      "bytes": 48348,
+      "sha256": "f4eece440eca12be13eea31e0bdd4883629f240701e7ef95f9bd9322adc0a52a"
+    },
+    {
+      "source": "StreetShowdown/STATUS.json",
+      "file": "SnapLens/Games/StreetShowdown/STATUS.json",
+      "bytes": 1424,
+      "sha256": "59b2f645a86f9a63f94b9497350db3637d24a9c0fac2541e0bff0d8c51de7c43"
+    },
+    {
+      "source": "StreetShowdown/StreetShowdown.code-workspace",
+      "file": "SnapLens/Games/StreetShowdown/StreetShowdown.code-workspace",
+      "bytes": 53,
+      "sha256": "62ce64e48dc91603d2c5f4ab538c175ed867077c6c3e5028a991e538896758c8"
+    },
+    {
+      "source": "StreetShowdown/StreetShowdown.esproj",
+      "file": "SnapLens/Games/StreetShowdown/StreetShowdown.esproj",
+      "bytes": 1215,
+      "sha256": "d05c2801fa32505d8845e03f363e45be854a5da48111048cecdfcfe6d86d5bbb"
+    },
+    {
+      "source": "StreetShowdown/tests/assets.test.js",
+      "file": "SnapLens/Games/StreetShowdown/tests/assets.test.js",
+      "bytes": 3173,
+      "sha256": "0b2b24e308ca8f1f6110cb68dc7a512259d5876731ed8b407cc1b49560e2f4a0"
+    },
+    {
+      "source": "StreetShowdown/tests/duel.test.js",
+      "file": "SnapLens/Games/StreetShowdown/tests/duel.test.js",
+      "bytes": 4078,
+      "sha256": "b1b53e3a2a77f2508cb8a60be82f6d0738b42cec4ecc41cac9f288997650d3f6"
+    },
+    {
+      "source": "StreetShowdown/tests/integration.test.js",
+      "file": "SnapLens/Games/StreetShowdown/tests/integration.test.js",
+      "bytes": 5355,
+      "sha256": "408b31431881e067763e641806738c927b9d9ad0794a49e41f663f2b90a1965c"
+    },
+    {
+      "source": "StreetShowdown/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Games/StreetShowdown/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "StreetShowdown/title.png",
+      "file": "SnapLens/Games/StreetShowdown/title.png",
+      "bytes": 102905,
+      "sha256": "aae401d584e5cc2623a48d077c77d13b61e960801c9d4645c66c9dc4fdd362f3"
+    },
+    {
+      "source": "StreetShowdown/tools/check-browser.cjs",
+      "file": "SnapLens/Games/StreetShowdown/tools/check-browser.cjs",
+      "bytes": 4201,
+      "sha256": "8a8b4af80c23ee71b2b5c8a5bf072feaa32592ac6bb29ff380059846805f9720"
+    },
+    {
+      "source": "StreetShowdown/tools/prepare-publishing.cjs",
+      "file": "SnapLens/Games/StreetShowdown/tools/prepare-publishing.cjs",
+      "bytes": 7462,
+      "sha256": "f569743b90b8c24ea98d70a50341295e8fe68b3693ab5483082221efe96218c5"
+    },
+    {
+      "source": "StreetShowdown/tools/preview-template.txt",
+      "file": "SnapLens/Games/StreetShowdown/tools/preview-template.txt",
+      "bytes": 4873,
+      "sha256": "192ea7d0604217362fb1ddd0f055f2d0361d810bb24c819f0fa4ec1b6664789d"
+    },
+    {
+      "source": "StreetShowdown/tools/preview.cjs",
+      "file": "SnapLens/Games/StreetShowdown/tools/preview.cjs",
+      "bytes": 5630,
+      "sha256": "b1e01b678fe24351924eca72006a4d7bec1d2aa2c1c326a8e36795c57024abb6"
+    },
+    {
+      "source": "StreetShowdown/tools/render-helpers.txt",
+      "file": "SnapLens/Games/StreetShowdown/tools/render-helpers.txt",
+      "bytes": 4148,
+      "sha256": "88ebdbc490d425a80a9a7434235b2a3995baadb2d413719428160c6f3d02c5b4"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/Assets/CJ.png",
+      "file": "SnapLens/Normal/CJ/Assets/CJ.png",
+      "bytes": 407860,
+      "sha256": "ba6b12be2ac41c14a74809e5abae48e7830f0db4e943a02db5f7b2bb73ad7814"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/Assets/CJ.png.meta",
+      "file": "SnapLens/Normal/CJ/Assets/CJ.png.meta",
+      "bytes": 604,
+      "sha256": "70cab1c80c5c64c64c6e53c91f588c4713b5db922c0c516933fba198f93090ad"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/Assets/Corner.js",
+      "file": "SnapLens/Normal/CJ/Assets/Corner.js",
+      "bytes": 1547,
+      "sha256": "f05fafdce37eaf44af173ad0e1b8022f4836d64c26d0866e2d80e42fbf997682"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/Assets/Corner.js.meta",
+      "file": "SnapLens/Normal/CJ/Assets/Corner.js.meta",
+      "bytes": 1469,
+      "sha256": "cf39f496bdb94f09dbfe53d3b1697e0752ffd6ce0e72eea19de2eef85ab80cce"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/CJ/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "f0a3a4badc995a4ad8d12d982ea851085fe7fc7ec229a83285ab19824554c51c"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/CJ/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "67e7139311a39d855c18364d2be15516393bb000841deb94e90e490c362b4117"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/Assets/Image.graphShader",
+      "file": "SnapLens/Normal/CJ/Assets/Image.graphShader",
+      "bytes": 77487,
+      "sha256": "7a4744b3e3432ee305dd669598e40c3ce20eab7bc699635d6003518e9b912d96"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/Assets/Image.graphShader.meta",
+      "file": "SnapLens/Normal/CJ/Assets/Image.graphShader.meta",
+      "bytes": 494,
+      "sha256": "58495946974452973f0cca052d7df5e44228ded7d4bafb3651613741960253e9"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/Assets/Image.mat",
+      "file": "SnapLens/Normal/CJ/Assets/Image.mat",
+      "bytes": 1421,
+      "sha256": "8f1ae513b05e40781114a884c81def0a6e544ceeba6bc2db2e15e7036fdfd9ef"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/Assets/Image.mat.meta",
+      "file": "SnapLens/Normal/CJ/Assets/Image.mat.meta",
+      "bytes": 484,
+      "sha256": "00f5033955c43370a794bf24d4e49c07d9068cce15779c5038dd7fb16926b662"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/Assets/Scene.scene",
+      "file": "SnapLens/Normal/CJ/Assets/Scene.scene",
+      "bytes": 3149,
+      "sha256": "0435351bc439ebb35bbf25e2ae7077c5f1c5836ed3d2d2b522c2fd0a9033f166"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/CJ/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "d8a66a0c0cd1b2d9cee2657f78a0ad0ca7c8cc23e778888110f984b56268628d"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/Assets/Screen.renderTarget",
+      "file": "SnapLens/Normal/CJ/Assets/Screen.renderTarget",
+      "bytes": 635,
+      "sha256": "23f9fa52371559f42c849baa066bbea4651005f250665caf6083ec23d86ac233"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/Assets/Screen.renderTarget.meta",
+      "file": "SnapLens/Normal/CJ/Assets/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "c08c4bed231a80e7fc95920f160a31bc2dfaaf43ca38e808e8129b47790ac225"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/CJ.esproj",
+      "file": "SnapLens/Normal/CJ/CJ.esproj",
+      "bytes": 1212,
+      "sha256": "b24fd710356d4c5d6b71112e498984c2db92d67fb4aab96f7aca0463e173f35c"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/icon.png",
+      "file": "SnapLens/Normal/CJ/icon.png",
+      "bytes": 91832,
+      "sha256": "57cae3892c1473e0c150d5612fe0311fa115bc92e0ef7523b68388bea4967cc0"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/preview.mp4",
+      "file": "SnapLens/Normal/CJ/preview.mp4",
+      "bytes": 2423170,
+      "sha256": "709a0ea68e26474f2b9c047886d976332fd316001ab7029281f1f4b77175d234"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Normal/CJ/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/Assets/Corner.js",
+      "file": "SnapLens/Normal/CJ Surprised/Assets/Corner.js",
+      "bytes": 1747,
+      "sha256": "395208fd95b3ed9f899317575792b234831bb448ff73ee0c082b16a3d8c7a4a3"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/Assets/Corner.js.meta",
+      "file": "SnapLens/Normal/CJ Surprised/Assets/Corner.js.meta",
+      "bytes": 1469,
+      "sha256": "18ac456ad01700d3cc4e530a34bc281522d45a593804494373b1a52bb06b3ccc"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/CJ Surprised/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "ef10b06a13487c6d8316cafd5e59d84f8b6a71a4e8713e4908f353d89cff13ab"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/CJ Surprised/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "c05aea6665b3b58ebef82f18edd1d0c1dcd9b28f8533eda917ba86a27523c278"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/Assets/Image.graphShader",
+      "file": "SnapLens/Normal/CJ Surprised/Assets/Image.graphShader",
+      "bytes": 77487,
+      "sha256": "7a4744b3e3432ee305dd669598e40c3ce20eab7bc699635d6003518e9b912d96"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/Assets/Image.graphShader.meta",
+      "file": "SnapLens/Normal/CJ Surprised/Assets/Image.graphShader.meta",
+      "bytes": 494,
+      "sha256": "63d63f91ed462ca75bce5e5f215fb26eb62457e19a4caa29386152f41edc45e2"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/Assets/Image.mat",
+      "file": "SnapLens/Normal/CJ Surprised/Assets/Image.mat",
+      "bytes": 1421,
+      "sha256": "8b581e487f91397b28e79d995bed310ac3943acde93e88f0d29c838c325ae107"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/Assets/Image.mat.meta",
+      "file": "SnapLens/Normal/CJ Surprised/Assets/Image.mat.meta",
+      "bytes": 484,
+      "sha256": "d7c504c35fd443f1081a54f4b53687fe4064514eb8d2a868cc541ec28016e4b2"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/Assets/Overlay.png",
+      "file": "SnapLens/Normal/CJ Surprised/Assets/Overlay.png",
+      "bytes": 394987,
+      "sha256": "a3868e88ece622de4716ba7bfa87b1226de8075f0e9fae2014738a50f48964cc"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/Assets/Overlay.png.meta",
+      "file": "SnapLens/Normal/CJ Surprised/Assets/Overlay.png.meta",
+      "bytes": 604,
+      "sha256": "36868ca09b54c8d6cbde7865f99acadb19f89b99fd1247d0471489f9b6e16066"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/Assets/Scene.scene",
+      "file": "SnapLens/Normal/CJ Surprised/Assets/Scene.scene",
+      "bytes": 3159,
+      "sha256": "02afbe60501e3ec2e70e6d20cc1dea4d7504a737561bdba5a18c7a9fdbdf9571"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/CJ Surprised/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "4e80f2ddadfbc2c404a5825cdc539d37de568983a755cef2f5d4e4e0988ffa9f"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/Assets/Screen.renderTarget",
+      "file": "SnapLens/Normal/CJ Surprised/Assets/Screen.renderTarget",
+      "bytes": 635,
+      "sha256": "b7647d82bef3e12f6cd6e49bca6c7912b2ce15bee9535832bd81c95f61002c05"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/Assets/Screen.renderTarget.meta",
+      "file": "SnapLens/Normal/CJ Surprised/Assets/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "12a41e18e96cfa55d8fd58925e76a6e6063f9bec425c1944a9f3af26a6e25051"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/CJ Surprised.esproj",
+      "file": "SnapLens/Normal/CJ Surprised/CJ Surprised.esproj",
+      "bytes": 1212,
+      "sha256": "c1a898bcd29858f655ce188ecfa500b58a6b4138322042bbd17f8697b85cdcf3"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/icon.png",
+      "file": "SnapLens/Normal/CJ Surprised/icon.png",
+      "bytes": 80517,
+      "sha256": "bb22bab6ec7ea2e217da60baa49c44503ba684892eb36e07c52448f02226cb0e"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/preview.mp4",
+      "file": "SnapLens/Normal/CJ Surprised/preview.mp4",
+      "bytes": 70649,
+      "sha256": "79eddc0489aea2ab56f363b81c665da582d4bf0c6263085481f6311ba493683e"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/preview.png",
+      "file": "SnapLens/Normal/CJ Surprised/preview.png",
+      "bytes": 335399,
+      "sha256": "7ebcb398f76a32a21133fc4f67ed2d16a5f590fd257c8a7995c0879a8ef637e3"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/PUBLISHING.md",
+      "file": "SnapLens/Normal/CJ Surprised/PUBLISHING.md",
+      "bytes": 860,
+      "sha256": "603776c3ebb8b203355180311f8595dc928446628a038389acbcd0bfdd71b9f6"
+    },
+    {
+      "source": "CornerLenses/Projects/CJ Surprised/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Normal/CJ Surprised/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/Assets/Corner.js",
+      "file": "SnapLens/Normal/Crying/Assets/Corner.js",
+      "bytes": 1546,
+      "sha256": "bd79b4672fc4c01de718864d048eb0f779a951533ed5cbd838d6cabac9a08cd4"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/Assets/Corner.js.meta",
+      "file": "SnapLens/Normal/Crying/Assets/Corner.js.meta",
+      "bytes": 1469,
+      "sha256": "1abbfc0016a935061f746e431486b51ef653794779723e2d4341aac74136c2a0"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/Assets/Crying.png",
+      "file": "SnapLens/Normal/Crying/Assets/Crying.png",
+      "bytes": 293732,
+      "sha256": "0a019418b4e9cb9cd826bc9599e733e1911fb86fabeafd23c9eb0e156197a2fc"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/Assets/Crying.png.meta",
+      "file": "SnapLens/Normal/Crying/Assets/Crying.png.meta",
+      "bytes": 604,
+      "sha256": "84fc24dc3f7bff9c991bb4db431e5030c2c2cd1b3346ed5babe2fdc7d4cfa1c9"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/Crying/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "60f5a8ef4ae6d02cd7205f1b9db11479bcec7a43c5fb2099673d59cc4c76e82b"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/Crying/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "c70ad7008043ae8a58b13c8e187f9fe363fd776d75f9d31959e9013fb770ccac"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/Assets/Image.graphShader",
+      "file": "SnapLens/Normal/Crying/Assets/Image.graphShader",
+      "bytes": 77487,
+      "sha256": "7a4744b3e3432ee305dd669598e40c3ce20eab7bc699635d6003518e9b912d96"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/Assets/Image.graphShader.meta",
+      "file": "SnapLens/Normal/Crying/Assets/Image.graphShader.meta",
+      "bytes": 494,
+      "sha256": "2017763cf176fa32b297ef1b9509c1966ca5f2ac988953960a1cde0b63a266eb"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/Assets/Image.mat",
+      "file": "SnapLens/Normal/Crying/Assets/Image.mat",
+      "bytes": 1421,
+      "sha256": "661b8505d8c645349a9a056b92666732e1fc8ccc4a03773aa9f97d62c538f5fd"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/Assets/Image.mat.meta",
+      "file": "SnapLens/Normal/Crying/Assets/Image.mat.meta",
+      "bytes": 484,
+      "sha256": "e1713008a73baae0997e06b574cc4de2a8c76e149f234e4dfbfe5628085735cd"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/Assets/Scene.scene",
+      "file": "SnapLens/Normal/Crying/Assets/Scene.scene",
+      "bytes": 3153,
+      "sha256": "d45a1ade10bcde4927b33273f5deef1b87f0db35c2feec214fe8810c0a150c08"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/Crying/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "3d5d794f88d4d68c9d0389356c8adfe5028d0bb92455920e2e5c503e49932c4c"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/Assets/Screen.renderTarget",
+      "file": "SnapLens/Normal/Crying/Assets/Screen.renderTarget",
+      "bytes": 635,
+      "sha256": "14cb764ae62ce416905b81b15e86a0b290057bff8c2463fb7536b1c8ef2e44a6"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/Assets/Screen.renderTarget.meta",
+      "file": "SnapLens/Normal/Crying/Assets/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "f7a2fd880d54b2b3d95c37b44b12e2b97d8c59680353dbf983f6fb70ca23155b"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/Crying.esproj",
+      "file": "SnapLens/Normal/Crying/Crying.esproj",
+      "bytes": 1216,
+      "sha256": "4d5b91604fa9898a0097d8fbd94d45ed62b915e9604e221bcc93e592a7b78270"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/icon.png",
+      "file": "SnapLens/Normal/Crying/icon.png",
+      "bytes": 99637,
+      "sha256": "cbc5ce273bed1eca029dd37d0b1a9c39fbb0396ae6db3015ab024d961eff5de0"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/preview.mp4",
+      "file": "SnapLens/Normal/Crying/preview.mp4",
+      "bytes": 2423945,
+      "sha256": "df8863ce5c5cc23ab6ad0999dd17c35060f78037f709861df6d8ec7269cfa7bd"
+    },
+    {
+      "source": "CornerLenses/Projects/Crying/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Normal/Crying/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/Assets/Corner.js",
+      "file": "SnapLens/Normal/Dog Smart/Assets/Corner.js",
+      "bytes": 1748,
+      "sha256": "e4e970770c71ead9b04869b062a333046211a255e8ee09e93c7ed31eb52d8279"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/Assets/Corner.js.meta",
+      "file": "SnapLens/Normal/Dog Smart/Assets/Corner.js.meta",
+      "bytes": 1469,
+      "sha256": "81503871777ea46862c916e2927e091db1db0b3af412f4cd9ce23b162f3b4807"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/Dog Smart/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "f888f061711a924cf47b8698034dea6e8c30fe74b340379f7b58846cf54a581b"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/Dog Smart/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "5a245d162aa8f482ee90a4739b27050a80f814588e40d1dd17e9ac4d160c475d"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/Assets/Image.graphShader",
+      "file": "SnapLens/Normal/Dog Smart/Assets/Image.graphShader",
+      "bytes": 77487,
+      "sha256": "7a4744b3e3432ee305dd669598e40c3ce20eab7bc699635d6003518e9b912d96"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/Assets/Image.graphShader.meta",
+      "file": "SnapLens/Normal/Dog Smart/Assets/Image.graphShader.meta",
+      "bytes": 494,
+      "sha256": "edfd2b451ba12efa857fd85a3a15954d8ff58d0cf35ff4e60901a59a0e0db76d"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/Assets/Image.mat",
+      "file": "SnapLens/Normal/Dog Smart/Assets/Image.mat",
+      "bytes": 1421,
+      "sha256": "9e86e40093299c1ee684295aa76cd9a24a3ca87e16f51ca9bb37c9d47d5f2c33"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/Assets/Image.mat.meta",
+      "file": "SnapLens/Normal/Dog Smart/Assets/Image.mat.meta",
+      "bytes": 484,
+      "sha256": "6d671b08c319b81176aa7f0bd28d306e618e97f2621989d942926c07228a82a7"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/Assets/Overlay.png",
+      "file": "SnapLens/Normal/Dog Smart/Assets/Overlay.png",
+      "bytes": 228013,
+      "sha256": "b2ccdcf33e52ecd5f2c095f86c790025c686b4ca95895a60af83e76237a46a7e"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/Assets/Overlay.png.meta",
+      "file": "SnapLens/Normal/Dog Smart/Assets/Overlay.png.meta",
+      "bytes": 604,
+      "sha256": "72c13165c7d371ee6fe589c85755cee5b0f7ee491657299a38de81dc5029fce4"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/Assets/Scene.scene",
+      "file": "SnapLens/Normal/Dog Smart/Assets/Scene.scene",
+      "bytes": 3156,
+      "sha256": "153c863c0b8f198b716b8d2536e6a35a140f65d0d292f792c5a29f6dacb14787"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/Dog Smart/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "059a551f0b8a72658cc5b96fd1f5799be28f5e273df60d43ebd47159ea6ac5ce"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/Assets/Screen.renderTarget",
+      "file": "SnapLens/Normal/Dog Smart/Assets/Screen.renderTarget",
+      "bytes": 635,
+      "sha256": "df9ae7099d202b590b5b19cd39f189199085bf6f90bbb4247832f19739f4041c"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/Assets/Screen.renderTarget.meta",
+      "file": "SnapLens/Normal/Dog Smart/Assets/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "92aa587a3ce380114997a29728c683b8a1452ec70378498ad66b32f4c861154e"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/Dog Smart.esproj",
+      "file": "SnapLens/Normal/Dog Smart/Dog Smart.esproj",
+      "bytes": 1209,
+      "sha256": "e65ba5c3ac5fae1b03aa4ea8089fab0d095c110962cb18b4a12a15f1f23e92df"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/icon.png",
+      "file": "SnapLens/Normal/Dog Smart/icon.png",
+      "bytes": 78836,
+      "sha256": "6b447f48f5a7a3bcfe0b9955815fbd174ad7194242c83af4db47bbe3a17808ba"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/preview.mp4",
+      "file": "SnapLens/Normal/Dog Smart/preview.mp4",
+      "bytes": 66639,
+      "sha256": "a391a4100f762477bffce5b8f49be38c3266f278610e4ae2bc97c5997a41cac0"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/preview.png",
+      "file": "SnapLens/Normal/Dog Smart/preview.png",
+      "bytes": 325233,
+      "sha256": "41a2cd55ffbda0829a19bef54159f36c28dc7444ae81994fd89371cf10d98d20"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/PUBLISHING.md",
+      "file": "SnapLens/Normal/Dog Smart/PUBLISHING.md",
+      "bytes": 849,
+      "sha256": "f402bd43fdf1632f525b15c33fb46c8e88f88c74e0e07452ce39e803f07774e3"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Smart/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Normal/Dog Smart/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/Assets/Corner.js",
+      "file": "SnapLens/Normal/Dog Stare/Assets/Corner.js",
+      "bytes": 1749,
+      "sha256": "7ad102a7eb88ba20241adffd37a4e579c094d024105c1564ceff3683d83c5dd7"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/Assets/Corner.js.meta",
+      "file": "SnapLens/Normal/Dog Stare/Assets/Corner.js.meta",
+      "bytes": 1469,
+      "sha256": "034a23c1b3ee3ac43606ff1e6305d6b9c40a9850acc0ba61f19ff830d1b6a03b"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/Dog Stare/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "72984f723b13a2c4e36d320b533cceff90eca6a4aa2f069ea544e46317c1f242"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/Dog Stare/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "4bbc86989ebf4265f66054fd0ba558d192260f0d13be7976b41d3fbe75087f36"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/Assets/Image.graphShader",
+      "file": "SnapLens/Normal/Dog Stare/Assets/Image.graphShader",
+      "bytes": 77487,
+      "sha256": "7a4744b3e3432ee305dd669598e40c3ce20eab7bc699635d6003518e9b912d96"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/Assets/Image.graphShader.meta",
+      "file": "SnapLens/Normal/Dog Stare/Assets/Image.graphShader.meta",
+      "bytes": 494,
+      "sha256": "baee47ffbcfbfa10b477d79380a1a6169ed8f37ddcbcbb25a5776cd60be0e036"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/Assets/Image.mat",
+      "file": "SnapLens/Normal/Dog Stare/Assets/Image.mat",
+      "bytes": 1421,
+      "sha256": "fe6af8b1bb2ff8da2f5d939a4d5e85555e7092006716dc036b7955f27dd003f6"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/Assets/Image.mat.meta",
+      "file": "SnapLens/Normal/Dog Stare/Assets/Image.mat.meta",
+      "bytes": 484,
+      "sha256": "a7a50f0f6be1feb8bcf1d1bfff70a0d81794364450757b1991f349cb1e0bf35f"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/Assets/Overlay.png",
+      "file": "SnapLens/Normal/Dog Stare/Assets/Overlay.png",
+      "bytes": 384687,
+      "sha256": "8a4727176b4dce13554b2451d08650dc877f115fa92b2de4d8ef18d9dd8978b4"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/Assets/Overlay.png.meta",
+      "file": "SnapLens/Normal/Dog Stare/Assets/Overlay.png.meta",
+      "bytes": 604,
+      "sha256": "cd06ceb3d0264a37cf387295f9c45ef296dfdab426eed113872833152cc4923f"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/Assets/Scene.scene",
+      "file": "SnapLens/Normal/Dog Stare/Assets/Scene.scene",
+      "bytes": 3156,
+      "sha256": "a629b2ee19c77d1c184b97602445d88c2b27a99888a04f097329921456fe4b3e"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/Dog Stare/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "ba3a28939a0a0184b548018235959e6eaa83ffd75c0dc675326dcd304821d3b0"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/Assets/Screen.renderTarget",
+      "file": "SnapLens/Normal/Dog Stare/Assets/Screen.renderTarget",
+      "bytes": 635,
+      "sha256": "9f5f93edee73508db6c7b84a069b7a2bc83d284e3637215e19107a913b366ef0"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/Assets/Screen.renderTarget.meta",
+      "file": "SnapLens/Normal/Dog Stare/Assets/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "fcb86bf4adc71f378a88eb3e8282ed539260f6c0f3a84fb60ce03cfd06c6040d"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/Dog Stare.esproj",
+      "file": "SnapLens/Normal/Dog Stare/Dog Stare.esproj",
+      "bytes": 1209,
+      "sha256": "19898d4baa71c3a524a511cba8fce5921cb9e232414936172bdf9c648f7105c8"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/icon.png",
+      "file": "SnapLens/Normal/Dog Stare/icon.png",
+      "bytes": 85991,
+      "sha256": "a17dced001f87a74becaf825852f9b0b39634c40d214b6cff0415ccf246b383c"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/preview.mp4",
+      "file": "SnapLens/Normal/Dog Stare/preview.mp4",
+      "bytes": 70673,
+      "sha256": "1ec9a10e4999210b20a97b66b97e647ab361f43152141871eaa24c0ef93fab87"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/preview.png",
+      "file": "SnapLens/Normal/Dog Stare/preview.png",
+      "bytes": 325526,
+      "sha256": "ad3833d1626a2632f998f00f259f05282f677dd13dc9a09077420373af59d0d6"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/PUBLISHING.md",
+      "file": "SnapLens/Normal/Dog Stare/PUBLISHING.md",
+      "bytes": 851,
+      "sha256": "a771bc1bfa9056d9762c2b14429d1554d1f53a8d3b827f5a8aa1b4373c7df58a"
+    },
+    {
+      "source": "CornerLenses/Projects/Dog Stare/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Normal/Dog Stare/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/Assets/Corner.js",
+      "file": "SnapLens/Normal/Doge Handshake/Assets/Corner.js",
+      "bytes": 1748,
+      "sha256": "8cb34ab2d8aae9ae20d85de48c4c10f09c3d3da6d1aaa175e88cc89e9128f260"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/Assets/Corner.js.meta",
+      "file": "SnapLens/Normal/Doge Handshake/Assets/Corner.js.meta",
+      "bytes": 1469,
+      "sha256": "fb1a28fd21035b303d8d499e769bc67637cd3676c38eeb37b52a20d0f898a150"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/Doge Handshake/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "bf99ebb89a07b720a51c5e8ff147849c9ecf9b9df4cd79065b436cd9f16f791b"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/Doge Handshake/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "18f9c8f685965c8532e497a73ada2a73248a2588c7d8e5a4e92e833ab0a17d40"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/Assets/Image.graphShader",
+      "file": "SnapLens/Normal/Doge Handshake/Assets/Image.graphShader",
+      "bytes": 77487,
+      "sha256": "7a4744b3e3432ee305dd669598e40c3ce20eab7bc699635d6003518e9b912d96"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/Assets/Image.graphShader.meta",
+      "file": "SnapLens/Normal/Doge Handshake/Assets/Image.graphShader.meta",
+      "bytes": 494,
+      "sha256": "595bb955d0ebdefab05acb3296668f25d323f40df9f02db630031af61a701f87"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/Assets/Image.mat",
+      "file": "SnapLens/Normal/Doge Handshake/Assets/Image.mat",
+      "bytes": 1421,
+      "sha256": "cd7c0e286406caaa406bc78a8d6311ac7fcc366a05901ad7d2e5b9c69e6afe14"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/Assets/Image.mat.meta",
+      "file": "SnapLens/Normal/Doge Handshake/Assets/Image.mat.meta",
+      "bytes": 484,
+      "sha256": "0a6f6950cda19348e6672ac996a7945e21459f25403b31efda023408bae6211d"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/Assets/Overlay.png",
+      "file": "SnapLens/Normal/Doge Handshake/Assets/Overlay.png",
+      "bytes": 336803,
+      "sha256": "36dffadfeb576861f658ebf49132435d7560e4c8ae107bd0e596f10aa9311d5c"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/Assets/Overlay.png.meta",
+      "file": "SnapLens/Normal/Doge Handshake/Assets/Overlay.png.meta",
+      "bytes": 604,
+      "sha256": "ca87f79c0adb7a2e51520b5f93205d5856bfa8c934cb92855fa4f018e8e090ba"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/Assets/Scene.scene",
+      "file": "SnapLens/Normal/Doge Handshake/Assets/Scene.scene",
+      "bytes": 3161,
+      "sha256": "2e616ecfacef3fdcbea4d9e566551a79046a652697f52e60ec9fc74fb7e8a106"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/Doge Handshake/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "ca8d4ff78896de225a19a3172d5d106f6d87f1da2358b13976ee3268a6aa485a"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/Assets/Screen.renderTarget",
+      "file": "SnapLens/Normal/Doge Handshake/Assets/Screen.renderTarget",
+      "bytes": 635,
+      "sha256": "e1f2b9a40633f97a72e4d8adb2e43ead2622b7bb18a7beec68ab4d6deaab4e41"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/Assets/Screen.renderTarget.meta",
+      "file": "SnapLens/Normal/Doge Handshake/Assets/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "e68b66fad1e06a8e22bc0fe4f475c5f97813337ca9dc8b4ed7427b5cc02fdaa3"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/Doge Handshake.esproj",
+      "file": "SnapLens/Normal/Doge Handshake/Doge Handshake.esproj",
+      "bytes": 1214,
+      "sha256": "57fb91a6d46992aa2bf7d996457d1e1e76b19f2072210226bc812f75d6597cc8"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/icon.png",
+      "file": "SnapLens/Normal/Doge Handshake/icon.png",
+      "bytes": 71223,
+      "sha256": "e9ac768f626aeaa6b6398c1c54fc060b00a0423412317c1a76ea3fd7a1ec386c"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/preview.mp4",
+      "file": "SnapLens/Normal/Doge Handshake/preview.mp4",
+      "bytes": 73100,
+      "sha256": "ec47db26aa6c5495be27c63278ae32e18fa379405a07ad7a569297adca9dfc3d"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/preview.png",
+      "file": "SnapLens/Normal/Doge Handshake/preview.png",
+      "bytes": 282564,
+      "sha256": "d5ff455c831bdd571fb104c3de2f326b8f90fddc5bdc4e45fe6c7e51bb01203f"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/PUBLISHING.md",
+      "file": "SnapLens/Normal/Doge Handshake/PUBLISHING.md",
+      "bytes": 868,
+      "sha256": "f74af347ede7919a7598fd4f70a22ebc9c989f40f8188aeec33e75cb05ee0bef"
+    },
+    {
+      "source": "CornerLenses/Projects/Doge Handshake/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Normal/Doge Handshake/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/Assets/Corner.js",
+      "file": "SnapLens/Normal/Donald Duck/Assets/Corner.js",
+      "bytes": 1668,
+      "sha256": "c24fba1852d7352dd9fdc24781597f2a494b7ee19eeeddedfd212d1fa12ef429"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/Assets/Corner.js.meta",
+      "file": "SnapLens/Normal/Donald Duck/Assets/Corner.js.meta",
+      "bytes": 1469,
+      "sha256": "6677bf1d818454760cd944448bff08c0e1b74f43301f3aea343d40dffd693a80"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/Donald Duck/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "295642f864353a1d0167b1a5be096f08326760a7a1d5ffd780f4e9827a0e1952"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/Donald Duck/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "c447b5babdc6dbf8e04fe1d54fe8f4d117bdf81991b282530747d84836339717"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/Assets/Image.graphShader",
+      "file": "SnapLens/Normal/Donald Duck/Assets/Image.graphShader",
+      "bytes": 77487,
+      "sha256": "7a4744b3e3432ee305dd669598e40c3ce20eab7bc699635d6003518e9b912d96"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/Assets/Image.graphShader.meta",
+      "file": "SnapLens/Normal/Donald Duck/Assets/Image.graphShader.meta",
+      "bytes": 494,
+      "sha256": "769218cef8273c931856388ab7610b9a0401db8ea4dc63afbb4069faaf77fefe"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/Assets/Image.mat",
+      "file": "SnapLens/Normal/Donald Duck/Assets/Image.mat",
+      "bytes": 1421,
+      "sha256": "e75e9e5f7143ad06b53dd93fd4c96b4ea378db24765efe6ab333a2d1d791722e"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/Assets/Image.mat.meta",
+      "file": "SnapLens/Normal/Donald Duck/Assets/Image.mat.meta",
+      "bytes": 484,
+      "sha256": "5dea919c46c143fe8db4c73421a63eb2206f951b269be8efb06496a9c5d063ba"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/Assets/Overlay.png",
+      "file": "SnapLens/Normal/Donald Duck/Assets/Overlay.png",
+      "bytes": 175057,
+      "sha256": "802436590be1d996a62565dfd389e7d09ac63aca5326b7d5c6e2c4f77daac307"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/Assets/Overlay.png.meta",
+      "file": "SnapLens/Normal/Donald Duck/Assets/Overlay.png.meta",
+      "bytes": 604,
+      "sha256": "86607cb2a2ba4ad7d36bb34f23c923583b7dd5fda9dda913de4dec42391e3af5"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/Assets/Scene.scene",
+      "file": "SnapLens/Normal/Donald Duck/Assets/Scene.scene",
+      "bytes": 3158,
+      "sha256": "a27c84ea8c6a78c10d96ef7f4f0c5ea474ea91338d788865b5ce592d9982fabf"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/Donald Duck/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "5746549a9ab01c15cbf5435ffc4c1453cf13d39a999ccae24312cfc2fca5df6e"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/Assets/Screen.renderTarget",
+      "file": "SnapLens/Normal/Donald Duck/Assets/Screen.renderTarget",
+      "bytes": 635,
+      "sha256": "5a50266c47d454b73e70d8c9815ab1ccca35b5a6b9d069696560ffe9ec81c3fe"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/Assets/Screen.renderTarget.meta",
+      "file": "SnapLens/Normal/Donald Duck/Assets/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "1633a902464390c3c9cfd31424e8c0c90ee5631ac92d48bf713033240f4ea39f"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/Donald Duck.esproj",
+      "file": "SnapLens/Normal/Donald Duck/Donald Duck.esproj",
+      "bytes": 1211,
+      "sha256": "5a1fb11ec8f3e7cf73137c06dfa30f53633cee1acc9b7aac28034b083a9cc408"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/icon.png",
+      "file": "SnapLens/Normal/Donald Duck/icon.png",
+      "bytes": 70010,
+      "sha256": "f83aab056201bec82e4c620fb73185bac5c47934384ebc39c0946c8e6270578b"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/preview.mp4",
+      "file": "SnapLens/Normal/Donald Duck/preview.mp4",
+      "bytes": 66630,
+      "sha256": "58587361bffe825f7555189e7b9a213d5dc8359237f640927ae58dc4b55dae26"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/preview.png",
+      "file": "SnapLens/Normal/Donald Duck/preview.png",
+      "bytes": 342656,
+      "sha256": "6f87348c0b58948a5467a85885b4df9d2139f1221c72b6f9678b4a41407f4141"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/PUBLISHING.md",
+      "file": "SnapLens/Normal/Donald Duck/PUBLISHING.md",
+      "bytes": 861,
+      "sha256": "f540cec08c244b71220456329d4e9837182a8aed52ada8199103a8f9ee1c5034"
+    },
+    {
+      "source": "CornerLenses/Projects/Donald Duck/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Normal/Donald Duck/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/Assets/Corner.js",
+      "file": "SnapLens/Normal/Mad Squidward/Assets/Corner.js",
+      "bytes": 1668,
+      "sha256": "4be610a29f19d558783525f3356438696762f3782ad65f445efe251e12395ed8"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/Assets/Corner.js.meta",
+      "file": "SnapLens/Normal/Mad Squidward/Assets/Corner.js.meta",
+      "bytes": 1469,
+      "sha256": "ef5bd05c2bada8b042aad688d6dd55e5803f4f78a0ab3a14c1ba6e9a05558589"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/Mad Squidward/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "114d6a4cb761eed828a9beb2d9cee5fbe83621d505f387a369f2edd8b781e807"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/Mad Squidward/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "63ff172db17e38314d65658efd5d508532ad6aadb23c3925391c135c08c8d365"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/Assets/Image.graphShader",
+      "file": "SnapLens/Normal/Mad Squidward/Assets/Image.graphShader",
+      "bytes": 77487,
+      "sha256": "7a4744b3e3432ee305dd669598e40c3ce20eab7bc699635d6003518e9b912d96"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/Assets/Image.graphShader.meta",
+      "file": "SnapLens/Normal/Mad Squidward/Assets/Image.graphShader.meta",
+      "bytes": 494,
+      "sha256": "060ca742aa2403f7faacd77bf8f395a2b76ad961870263a50b611e7631f470e6"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/Assets/Image.mat",
+      "file": "SnapLens/Normal/Mad Squidward/Assets/Image.mat",
+      "bytes": 1421,
+      "sha256": "0de2d4cc89fb4cfe7f84a234fd7201d2fe65a43462e95b51b9ebf6051d66eb54"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/Assets/Image.mat.meta",
+      "file": "SnapLens/Normal/Mad Squidward/Assets/Image.mat.meta",
+      "bytes": 484,
+      "sha256": "5baaca273acc3a8c5a1229d45641fc2a03d031a9d699306596a3c40620e8c8b1"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/Assets/Overlay.png",
+      "file": "SnapLens/Normal/Mad Squidward/Assets/Overlay.png",
+      "bytes": 78980,
+      "sha256": "6188b4556a5cb159a26ffffc249d7be72a8eee2586c1530965b80d5b71dfe05c"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/Assets/Overlay.png.meta",
+      "file": "SnapLens/Normal/Mad Squidward/Assets/Overlay.png.meta",
+      "bytes": 604,
+      "sha256": "554fe257b4eff7186ded0e5701d25bb93fd356fe6b3155c496a40b717f840123"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/Assets/Scene.scene",
+      "file": "SnapLens/Normal/Mad Squidward/Assets/Scene.scene",
+      "bytes": 3160,
+      "sha256": "e3a2481e087a0edc10f2c7574e7a6be2f645a6fdc14cfd4e8436e010d8580ff8"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/Mad Squidward/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "d805700325f242e7d6bbafc51503dec967f8e40736cbddc4411a5ea947ffe1f0"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/Assets/Screen.renderTarget",
+      "file": "SnapLens/Normal/Mad Squidward/Assets/Screen.renderTarget",
+      "bytes": 635,
+      "sha256": "9fe3d69fc840535bf576144c0f2cb872143c2ee27498af25ab5fabb36ec995db"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/Assets/Screen.renderTarget.meta",
+      "file": "SnapLens/Normal/Mad Squidward/Assets/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "19953cb48fb3384c4464ddf5be86211cfce4445053d43a7b0ff06430e923848f"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/icon.png",
+      "file": "SnapLens/Normal/Mad Squidward/icon.png",
+      "bytes": 77891,
+      "sha256": "2d7bc9719480cdaf04ebeedd42dc7fb23773aaa29029de9cea3d2b505761f3d9"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/Mad Squidward.esproj",
+      "file": "SnapLens/Normal/Mad Squidward/Mad Squidward.esproj",
+      "bytes": 1213,
+      "sha256": "a57ebedd88c7b5d2b7e4ee7ae477602f9027185e617c61a7592aa7d0b7f43a19"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/preview.mp4",
+      "file": "SnapLens/Normal/Mad Squidward/preview.mp4",
+      "bytes": 65654,
+      "sha256": "85e61de0de7f7b2989122f21b2a798515cef23d68ca7a814796dea25c19ad4f6"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/preview.png",
+      "file": "SnapLens/Normal/Mad Squidward/preview.png",
+      "bytes": 321579,
+      "sha256": "95e282f8e269a63ee2a475088fa4d2af4d63d050124c4f73d81bc444415417b3"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/PUBLISHING.md",
+      "file": "SnapLens/Normal/Mad Squidward/PUBLISHING.md",
+      "bytes": 867,
+      "sha256": "9e6e49a81d746245efd6a9fdf05cab36d244120706114e99a003a08f6f60e91c"
+    },
+    {
+      "source": "CornerLenses/Projects/Mad Squidward/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Normal/Mad Squidward/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/Assets/Corner.js",
+      "file": "SnapLens/Normal/Mr Bean Surprised/Assets/Corner.js",
+      "bytes": 1666,
+      "sha256": "ea00818c60237eec2d5f814296f194245eeae377b4b517eaa7fd986ba8c0b6cf"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/Assets/Corner.js.meta",
+      "file": "SnapLens/Normal/Mr Bean Surprised/Assets/Corner.js.meta",
+      "bytes": 1469,
+      "sha256": "e4b6c02be50326e4796edcc440253b75e2d1b6e893b31b7319099357f82f9a4a"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/Mr Bean Surprised/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "6ccefd3e2f14d4a30e10402f31d509abb51aecb77c6b09a50c40538b69afbad5"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/Mr Bean Surprised/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "fe49a73d3fcb5ff2292284168d587d240c4e8ded7c6f77cd7f3d7a3f48c6bf19"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/Assets/Image.graphShader",
+      "file": "SnapLens/Normal/Mr Bean Surprised/Assets/Image.graphShader",
+      "bytes": 77487,
+      "sha256": "7a4744b3e3432ee305dd669598e40c3ce20eab7bc699635d6003518e9b912d96"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/Assets/Image.graphShader.meta",
+      "file": "SnapLens/Normal/Mr Bean Surprised/Assets/Image.graphShader.meta",
+      "bytes": 494,
+      "sha256": "ca6d95c6342f429496309a6f99a29c2c7cf4f6ba10779b17690d67df54a58a26"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/Assets/Image.mat",
+      "file": "SnapLens/Normal/Mr Bean Surprised/Assets/Image.mat",
+      "bytes": 1421,
+      "sha256": "d898ae9f9678a38124f76e85bd9d628a9fd0d5184a4b9aa4372d34cc3a7bd084"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/Assets/Image.mat.meta",
+      "file": "SnapLens/Normal/Mr Bean Surprised/Assets/Image.mat.meta",
+      "bytes": 484,
+      "sha256": "bce3793e6b707b35692bed6828f9b5c764cfc1601731bbcd1e12cf30df534ae5"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/Assets/Overlay.png",
+      "file": "SnapLens/Normal/Mr Bean Surprised/Assets/Overlay.png",
+      "bytes": 395842,
+      "sha256": "6334ec334e127d0cf6a989c9c64b3230c45df6b4ad55b5bd25a9ea39e0e93389"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/Assets/Overlay.png.meta",
+      "file": "SnapLens/Normal/Mr Bean Surprised/Assets/Overlay.png.meta",
+      "bytes": 604,
+      "sha256": "fcfe18c2035da0ba3cbc37a3a978e06a096846efd174de6bce2c6b7fccb887af"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/Assets/Scene.scene",
+      "file": "SnapLens/Normal/Mr Bean Surprised/Assets/Scene.scene",
+      "bytes": 3164,
+      "sha256": "8234fbf4e01a0e8f536520fb2076df79ca4c7a89d607f841386e9ab8332356f2"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/Mr Bean Surprised/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "4417dd8172c3c6b52cbb9631c3b9f31c3a2276838ad49342ca53240eac3ba2b6"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/Assets/Screen.renderTarget",
+      "file": "SnapLens/Normal/Mr Bean Surprised/Assets/Screen.renderTarget",
+      "bytes": 635,
+      "sha256": "a4e604b04c4842b48adbd9e31cddcce237c4bc9a32c9d855e65a321c7c34fcb9"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/Assets/Screen.renderTarget.meta",
+      "file": "SnapLens/Normal/Mr Bean Surprised/Assets/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "6553a4a882b3c8ae5e1099454558bd2030561598669689cf5a52ac6b1dd022dc"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/icon.png",
+      "file": "SnapLens/Normal/Mr Bean Surprised/icon.png",
+      "bytes": 74168,
+      "sha256": "59422038eb3d89a9801dabfd1d725a9be218383befc3b02a3c8f63e068cd79ab"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/Mr Bean Surprised.esproj",
+      "file": "SnapLens/Normal/Mr Bean Surprised/Mr Bean Surprised.esproj",
+      "bytes": 1217,
+      "sha256": "951a1ab6a35007aad4b15e4b1567cb5224a5cf65c6ef5542e988761d873e820e"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/preview.mp4",
+      "file": "SnapLens/Normal/Mr Bean Surprised/preview.mp4",
+      "bytes": 65355,
+      "sha256": "8d1f91e6f7e2bef0671349317c37ad1dc82ec99a84bf331bd1e1bd80559e198a"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/preview.png",
+      "file": "SnapLens/Normal/Mr Bean Surprised/preview.png",
+      "bytes": 303294,
+      "sha256": "dc808ec66dbdb330e027aec67a282c13589163028dea78446271f4f503bbf9c2"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/PUBLISHING.md",
+      "file": "SnapLens/Normal/Mr Bean Surprised/PUBLISHING.md",
+      "bytes": 879,
+      "sha256": "4e170881414d4a3ccdf2752850f41f515a186d51f4ce60209c1678ea04274cb6"
+    },
+    {
+      "source": "CornerLenses/Projects/Mr Bean Surprised/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Normal/Mr Bean Surprised/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/Assets/Corner.js",
+      "file": "SnapLens/Normal/Nonchalant/Assets/Corner.js",
+      "bytes": 1669,
+      "sha256": "2a3aa2c3c53461ac755d771acef70e9ea5ea5be67d6fb4f7531ee84f01c2cf49"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/Assets/Corner.js.meta",
+      "file": "SnapLens/Normal/Nonchalant/Assets/Corner.js.meta",
+      "bytes": 1469,
+      "sha256": "a7c5f22c5d1ce3b81a4dc32d80f2bdab6e02a81e893bf47fd631f3ab780573cd"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/Nonchalant/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "3c44e8c0fd7b50d0d71b7bb744aacf0dfd00d8cb3434086bb95a5469a9963afa"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/Nonchalant/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "a72714455929d7a3daa3ac972dfb5f86748d6adf883510c3ae84d0fd8bac301e"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/Assets/Image.graphShader",
+      "file": "SnapLens/Normal/Nonchalant/Assets/Image.graphShader",
+      "bytes": 77487,
+      "sha256": "7a4744b3e3432ee305dd669598e40c3ce20eab7bc699635d6003518e9b912d96"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/Assets/Image.graphShader.meta",
+      "file": "SnapLens/Normal/Nonchalant/Assets/Image.graphShader.meta",
+      "bytes": 494,
+      "sha256": "90488975cd3f893c7639e58fbdc9cb5f6050613c4d7c8f9fc6179308190e3b49"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/Assets/Image.mat",
+      "file": "SnapLens/Normal/Nonchalant/Assets/Image.mat",
+      "bytes": 1421,
+      "sha256": "567507e8f749e982a06c457ad04987869e3819869983f4b92bd0a59ff12cd68a"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/Assets/Image.mat.meta",
+      "file": "SnapLens/Normal/Nonchalant/Assets/Image.mat.meta",
+      "bytes": 484,
+      "sha256": "1dddf3a5359d6a40379009e55d92f803128eef5e744acb64c8018832528ab86c"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/Assets/Nonchalant.png",
+      "file": "SnapLens/Normal/Nonchalant/Assets/Nonchalant.png",
+      "bytes": 217719,
+      "sha256": "47f3ad0c1bff79a2979de0b6056ef948e586324e4fd3497397258eece9b532a5"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/Assets/Nonchalant.png.meta",
+      "file": "SnapLens/Normal/Nonchalant/Assets/Nonchalant.png.meta",
+      "bytes": 604,
+      "sha256": "07222d47f96d8f9aec0e2c27a7f342550f1b0ac53824e232b9e64e24dac5c31b"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/Assets/Scene.scene",
+      "file": "SnapLens/Normal/Nonchalant/Assets/Scene.scene",
+      "bytes": 3151,
+      "sha256": "e5714dea2ab27922962423339376b1a8c316c22bf7726eae0ace916b6805e7a4"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/Nonchalant/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "183bdb434a8f4eef5121ada192d5b647041d1bcc5626b9b709dece355f2c1515"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/Assets/Screen.renderTarget",
+      "file": "SnapLens/Normal/Nonchalant/Assets/Screen.renderTarget",
+      "bytes": 635,
+      "sha256": "eb8e0c91aae37566856fbac39a4fe396e24afc888d1f1cf09794d8e362895111"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/Assets/Screen.renderTarget.meta",
+      "file": "SnapLens/Normal/Nonchalant/Assets/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "698832a3c88cde95b554d6d27d8aa64ebc11926f11f6ad6e73527eb2fd00c4c5"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/icon.png",
+      "file": "SnapLens/Normal/Nonchalant/icon.png",
+      "bytes": 89489,
+      "sha256": "04fabc013edf02f31dac616c987e47df54667a3fc1b3087733b051c8ef5bea0d"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/Nonchalant.esproj",
+      "file": "SnapLens/Normal/Nonchalant/Nonchalant.esproj",
+      "bytes": 1220,
+      "sha256": "c9d555a0325e703a0b21afa99b641408acd94b2b322905ebb16e7f88fe23e618"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/preview.mp4",
+      "file": "SnapLens/Normal/Nonchalant/preview.mp4",
+      "bytes": 2525523,
+      "sha256": "da166a1bd792215475bbcaece4b47174058c57ac2c41dbf5fdff888098a930bd"
+    },
+    {
+      "source": "CornerLenses/Projects/Nonchalant/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Normal/Nonchalant/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/Assets/Corner.js",
+      "file": "SnapLens/Normal/Roblox Astonished/Assets/Corner.js",
+      "bytes": 1666,
+      "sha256": "549888cb0b94f29f6a91fb91a9c2d7c2cd831312acf30032ee283aa095488f23"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/Assets/Corner.js.meta",
+      "file": "SnapLens/Normal/Roblox Astonished/Assets/Corner.js.meta",
+      "bytes": 1469,
+      "sha256": "0fd3c9295c62e550481b0ef38dd74b337e2e7dff3276f16ecdb5f17f33f8326d"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/Roblox Astonished/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "2c20a424b701819fa2d8373ee6ffa95bcc9826dd76413619134e7897292aae7d"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/Roblox Astonished/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "8748ee3c9a6f76e0dd3be2673e269e34ed956a49a5093221273f735c73c1859e"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/Assets/Image.graphShader",
+      "file": "SnapLens/Normal/Roblox Astonished/Assets/Image.graphShader",
+      "bytes": 77487,
+      "sha256": "7a4744b3e3432ee305dd669598e40c3ce20eab7bc699635d6003518e9b912d96"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/Assets/Image.graphShader.meta",
+      "file": "SnapLens/Normal/Roblox Astonished/Assets/Image.graphShader.meta",
+      "bytes": 494,
+      "sha256": "21e49f10b07772001cd917b013b9c867a42a5962d035933524e86e42e46884fc"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/Assets/Image.mat",
+      "file": "SnapLens/Normal/Roblox Astonished/Assets/Image.mat",
+      "bytes": 1421,
+      "sha256": "c4eb58002b395e9a50458321f8daac613f54e0e755d1ad4b355b349c9303d204"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/Assets/Image.mat.meta",
+      "file": "SnapLens/Normal/Roblox Astonished/Assets/Image.mat.meta",
+      "bytes": 484,
+      "sha256": "d65ef4e40ee4075632cd54b5bea11b85821bb4aa5d339c7c60a10036d7377ef2"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/Assets/Overlay.png",
+      "file": "SnapLens/Normal/Roblox Astonished/Assets/Overlay.png",
+      "bytes": 465506,
+      "sha256": "342f9bfc8a642d5a49a9c4e9c32ae2988ffc912337eb7b0e03c6d53ab2f374a0"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/Assets/Overlay.png.meta",
+      "file": "SnapLens/Normal/Roblox Astonished/Assets/Overlay.png.meta",
+      "bytes": 604,
+      "sha256": "7a90bcf2331eb3cd9345dd5c436b2027ed49483a8021d7135248117b5e490840"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/Assets/Scene.scene",
+      "file": "SnapLens/Normal/Roblox Astonished/Assets/Scene.scene",
+      "bytes": 3164,
+      "sha256": "0d92a36df8554287014dd87cae80aa62958a2956f2a91c5c9ca57958353ab097"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/Roblox Astonished/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "27782a971c14d225a3f2309162f15ce129dd609318cf7d914777b2a8c50c813e"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/Assets/Screen.renderTarget",
+      "file": "SnapLens/Normal/Roblox Astonished/Assets/Screen.renderTarget",
+      "bytes": 635,
+      "sha256": "488288b0767e051a235bd979955ef587c2ac75e5086ac8f41a551bc68a36b92d"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/Assets/Screen.renderTarget.meta",
+      "file": "SnapLens/Normal/Roblox Astonished/Assets/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "337af41c69a27ec9dd6db9653830c974aeca047578dfc636eec8a243bcc71069"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/icon.png",
+      "file": "SnapLens/Normal/Roblox Astonished/icon.png",
+      "bytes": 85593,
+      "sha256": "fdaf60f5fd64d0258ec4158033dfe19ef244c49837e35cfaeebe36c1a7c67551"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/preview.mp4",
+      "file": "SnapLens/Normal/Roblox Astonished/preview.mp4",
+      "bytes": 69488,
+      "sha256": "60b9eb99356d510c38924f841b40a5e9dbfca8b5d13d7f926de2617a49fb66de"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/preview.png",
+      "file": "SnapLens/Normal/Roblox Astonished/preview.png",
+      "bytes": 324160,
+      "sha256": "b08cd61f566330a15dbcca6d387dd9bbe5734b93405f1ad590afd8ad3b731794"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/PUBLISHING.md",
+      "file": "SnapLens/Normal/Roblox Astonished/PUBLISHING.md",
+      "bytes": 879,
+      "sha256": "0bac8d3d7e3d1a8bdaa22ce96d2e3fb4003d1fd656506dd074c21965e9cd02aa"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/Roblox Astonished.esproj",
+      "file": "SnapLens/Normal/Roblox Astonished/Roblox Astonished.esproj",
+      "bytes": 1217,
+      "sha256": "4b73cce8733869fcd86b2e1047ddc71f7066b603c0d17ebc03d142c641c9a4eb"
+    },
+    {
+      "source": "CornerLenses/Projects/Roblox Astonished/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Normal/Roblox Astonished/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/Assets/Corner.js",
+      "file": "SnapLens/Normal/Shrek/Assets/Corner.js",
+      "bytes": 1546,
+      "sha256": "852692a292e886ee1f05a5c4140d6946115498643bb9c210878054f54667ddde"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/Assets/Corner.js.meta",
+      "file": "SnapLens/Normal/Shrek/Assets/Corner.js.meta",
+      "bytes": 1469,
+      "sha256": "f3f8491cc60bf601610aaa73c040277a8c2c8c57e328688fe0d7fc362b4be378"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/Shrek/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "f59e2dcd1b870192362a96c48d3f2c19989ea52113a4ce4a184c24489705b5a8"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/Shrek/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "8cec23770ddd76a1303dc811581186ec78b429f69842d80d248033746067338d"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/Assets/Image.graphShader",
+      "file": "SnapLens/Normal/Shrek/Assets/Image.graphShader",
+      "bytes": 77487,
+      "sha256": "7a4744b3e3432ee305dd669598e40c3ce20eab7bc699635d6003518e9b912d96"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/Assets/Image.graphShader.meta",
+      "file": "SnapLens/Normal/Shrek/Assets/Image.graphShader.meta",
+      "bytes": 494,
+      "sha256": "fe0a3e89cbcfb6de59e6ce523299b56b556b40848e3a41e179e3975b7c8b059a"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/Assets/Image.mat",
+      "file": "SnapLens/Normal/Shrek/Assets/Image.mat",
+      "bytes": 1421,
+      "sha256": "9fd6cbd22c6d779f7be03013c4d93758b9a5d2befd78b720363ae9efa80f7701"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/Assets/Image.mat.meta",
+      "file": "SnapLens/Normal/Shrek/Assets/Image.mat.meta",
+      "bytes": 484,
+      "sha256": "3212e96e36c180dea7b860213438430985ae093168e9453c711654dc743e1da4"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/Assets/Scene.scene",
+      "file": "SnapLens/Normal/Shrek/Assets/Scene.scene",
+      "bytes": 3152,
+      "sha256": "57056276666bea3e83b1a8d5bf53c80716ec21a838c762eb089cb61f5ec40a2d"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/Shrek/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "976114b60e8629608f94f1ed07d7a59ba1327892453b8041a43e7cf6431c4555"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/Assets/Screen.renderTarget",
+      "file": "SnapLens/Normal/Shrek/Assets/Screen.renderTarget",
+      "bytes": 635,
+      "sha256": "2f45579770eb98b859a2a4b5d96fb29c079f23c8ca050bd436b96f0769ce337a"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/Assets/Screen.renderTarget.meta",
+      "file": "SnapLens/Normal/Shrek/Assets/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "224bfebe7d364da2d51b37f8a806077b62b7d44e8c2c14cdf487dd0ec765f41c"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/Assets/Shrek.png",
+      "file": "SnapLens/Normal/Shrek/Assets/Shrek.png",
+      "bytes": 46970,
+      "sha256": "1c70d5f74fd9ca59a32ce4295f5fe5ae807734a71402d57cdac99509d628cb5b"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/Assets/Shrek.png.meta",
+      "file": "SnapLens/Normal/Shrek/Assets/Shrek.png.meta",
+      "bytes": 604,
+      "sha256": "39d6ed990ced81e05acb4517bc7f2678cd27b4b6c703e3e2701f4be3640dca98"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/icon.png",
+      "file": "SnapLens/Normal/Shrek/icon.png",
+      "bytes": 87955,
+      "sha256": "47d0018e8dda920956377ffd35707ad92e0ac98c90c5ba62867b43b3e44b0b4c"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/preview.mp4",
+      "file": "SnapLens/Normal/Shrek/preview.mp4",
+      "bytes": 2388031,
+      "sha256": "826ac720513dc5aae6b4dfaff679905a0c262a03e891fb6260040633fd53ed19"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/Shrek.esproj",
+      "file": "SnapLens/Normal/Shrek/Shrek.esproj",
+      "bytes": 1215,
+      "sha256": "faac0110786af6c972407a3f271c6f3d28a43e9a042b81a50fe02ae4d75e76fb"
+    },
+    {
+      "source": "CornerLenses/Projects/Shrek/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Normal/Shrek/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/Assets/Corner.js",
+      "file": "SnapLens/Normal/SpongeBob/Assets/Corner.js",
+      "bytes": 1669,
+      "sha256": "3200e728d3333e61373c7e45f5ee44583c2c0ef995d6dceaf6d54131299e77be"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/Assets/Corner.js.meta",
+      "file": "SnapLens/Normal/SpongeBob/Assets/Corner.js.meta",
+      "bytes": 1469,
+      "sha256": "f1c82291d548da4bcbca77e645b5fbba0a2084495ec4407fe505ee0632c4b10e"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/SpongeBob/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "fb3fd97973ad823434937342ecd96f54f86d6765c530f98ec65add4da0537ea2"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/SpongeBob/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "6d4a21bb29862464f0dc7c21d83927a869f3b677c35b05cb0fcb3a7d0010bdd3"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/Assets/Image.graphShader",
+      "file": "SnapLens/Normal/SpongeBob/Assets/Image.graphShader",
+      "bytes": 77487,
+      "sha256": "7a4744b3e3432ee305dd669598e40c3ce20eab7bc699635d6003518e9b912d96"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/Assets/Image.graphShader.meta",
+      "file": "SnapLens/Normal/SpongeBob/Assets/Image.graphShader.meta",
+      "bytes": 494,
+      "sha256": "93352c277521f499d442653973124d569ec88cd59bad7b5aceb2f3a6cc0d7ed4"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/Assets/Image.mat",
+      "file": "SnapLens/Normal/SpongeBob/Assets/Image.mat",
+      "bytes": 1421,
+      "sha256": "47b1c148b40e3000f8cb85e5eaa739d95b2617ea88a4660eaa54dd3c608259a9"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/Assets/Image.mat.meta",
+      "file": "SnapLens/Normal/SpongeBob/Assets/Image.mat.meta",
+      "bytes": 484,
+      "sha256": "1ea168ab3d0ba3714191bc2fe377dc7568ad0b86643f368940adda720783802e"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/Assets/Scene.scene",
+      "file": "SnapLens/Normal/SpongeBob/Assets/Scene.scene",
+      "bytes": 3156,
+      "sha256": "43d4c1625c0bf2d603dd5fa267fb6dc526b5f6a3857320a9d67c3d4b67b980f4"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/SpongeBob/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "53e45f7f0c80c226c4d767fd7a791db73a42cd4a8cc2a07b0d2cd65b6d1c878a"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/Assets/Screen.renderTarget",
+      "file": "SnapLens/Normal/SpongeBob/Assets/Screen.renderTarget",
+      "bytes": 635,
+      "sha256": "0440a3c184177c3741b7b4f8d7e4fd2a1e4eb4bab6fc8443d674b57e5079c2e0"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/Assets/Screen.renderTarget.meta",
+      "file": "SnapLens/Normal/SpongeBob/Assets/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "bc64e528e5fb5b7de18142743d6ce425beaa972e21b578ac66831f3d5f0c4025"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/Assets/SpongeBob.png",
+      "file": "SnapLens/Normal/SpongeBob/Assets/SpongeBob.png",
+      "bytes": 459396,
+      "sha256": "083897aac4145ff04e9feba804b7987e553eed4b610b0b9108899164c901e398"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/Assets/SpongeBob.png.meta",
+      "file": "SnapLens/Normal/SpongeBob/Assets/SpongeBob.png.meta",
+      "bytes": 604,
+      "sha256": "698993f201fd18ba5e807b9e66a24dbfcea638367a2040b4d07a7f374d578856"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/icon.png",
+      "file": "SnapLens/Normal/SpongeBob/icon.png",
+      "bytes": 144528,
+      "sha256": "6e0a333bf4976cfcb13c84c432737fc0651993cd926f4d913d19f98615ec571e"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/preview.mp4",
+      "file": "SnapLens/Normal/SpongeBob/preview.mp4",
+      "bytes": 2440655,
+      "sha256": "cbd9a8cb8fa220cb54e98f04380a0c018b55e3a75ffbc868a3619c53173b239d"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/SpongeBob.esproj",
+      "file": "SnapLens/Normal/SpongeBob/SpongeBob.esproj",
+      "bytes": 1219,
+      "sha256": "87095533d4189c25fb7fa1761b48307afebb684d995ca1f1f0d92d4273223d19"
+    },
+    {
+      "source": "CornerLenses/Projects/SpongeBob/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Normal/SpongeBob/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/Assets/Corner.js",
+      "file": "SnapLens/Normal/Stuart Guilty/Assets/Corner.js",
+      "bytes": 1666,
+      "sha256": "e8c7561d1a4b9f50cef7503ba58df0e8ed8ac4900658b826da75df9dca5d4060"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/Assets/Corner.js.meta",
+      "file": "SnapLens/Normal/Stuart Guilty/Assets/Corner.js.meta",
+      "bytes": 1469,
+      "sha256": "90ec9253a4f220cb7af7cc52b98a292b421578d26392574375b403bebbc181c8"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/Stuart Guilty/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "3edc40316ae9c30686b8d2005e789872f6c9b9b3c21929f18660be0f69f7b26c"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/Stuart Guilty/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "094e84c56d5e85521eea1a23905663e04afd9f15f8a33cf38d36f93a4a83b832"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/Assets/Image.graphShader",
+      "file": "SnapLens/Normal/Stuart Guilty/Assets/Image.graphShader",
+      "bytes": 77487,
+      "sha256": "7a4744b3e3432ee305dd669598e40c3ce20eab7bc699635d6003518e9b912d96"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/Assets/Image.graphShader.meta",
+      "file": "SnapLens/Normal/Stuart Guilty/Assets/Image.graphShader.meta",
+      "bytes": 494,
+      "sha256": "2c1a754dc51ed509f35afbb0f9c82b7bad902ec2c0c38e163d7859dc373f697a"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/Assets/Image.mat",
+      "file": "SnapLens/Normal/Stuart Guilty/Assets/Image.mat",
+      "bytes": 1421,
+      "sha256": "294827282e10110d2971cfe37d2d9739aac0ea76355ba5868b2f630e01397e94"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/Assets/Image.mat.meta",
+      "file": "SnapLens/Normal/Stuart Guilty/Assets/Image.mat.meta",
+      "bytes": 484,
+      "sha256": "fd1aa83f2b419a9ede783f3d3344ad7f54beb71ce2501c9e2ddbb0b701d8960e"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/Assets/Overlay.png",
+      "file": "SnapLens/Normal/Stuart Guilty/Assets/Overlay.png",
+      "bytes": 501785,
+      "sha256": "5024d4f45741cb6706740af10d39e365664de51a8b1d541c88274df618ea6de9"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/Assets/Overlay.png.meta",
+      "file": "SnapLens/Normal/Stuart Guilty/Assets/Overlay.png.meta",
+      "bytes": 604,
+      "sha256": "4faa586ca94c166a7d99e52acdd6cb75f493ad62069ea096889bf3e88a813cfb"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/Assets/Scene.scene",
+      "file": "SnapLens/Normal/Stuart Guilty/Assets/Scene.scene",
+      "bytes": 3160,
+      "sha256": "76a042874a54399db5b3380d77afdddf0446887fa91976cf1e7d014c4e9e43d1"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/Stuart Guilty/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "a46b537364f6c10f915106a8bf69afcc465fe2b3d0a3913b1706e45864bd4019"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/Assets/Screen.renderTarget",
+      "file": "SnapLens/Normal/Stuart Guilty/Assets/Screen.renderTarget",
+      "bytes": 635,
+      "sha256": "2ff188a9f241f70f705918dc758b8d0fe447c08c4ac4c7535ea485d2e49d0a4b"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/Assets/Screen.renderTarget.meta",
+      "file": "SnapLens/Normal/Stuart Guilty/Assets/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "8c549515b81025b47cf8b0a8b6ce5bfb30f2c9efbcc94d07671fae79563792c7"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/icon.png",
+      "file": "SnapLens/Normal/Stuart Guilty/icon.png",
+      "bytes": 82767,
+      "sha256": "1045cdf82bd6f00b7ab3cb7572fd9387539a688c89afc57a63c9b96e19c89201"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/preview.mp4",
+      "file": "SnapLens/Normal/Stuart Guilty/preview.mp4",
+      "bytes": 67961,
+      "sha256": "ec863d71b1360861d491a83d176f13e2f1b480077ff1353f76b5645ad412cb60"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/preview.png",
+      "file": "SnapLens/Normal/Stuart Guilty/preview.png",
+      "bytes": 348369,
+      "sha256": "5244e0ccb88e2176cff88637f0e23bc6108ce5b242b5f431ca437b183e5fbf1a"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/PUBLISHING.md",
+      "file": "SnapLens/Normal/Stuart Guilty/PUBLISHING.md",
+      "bytes": 867,
+      "sha256": "5383321436e7302cac09a68907d0c939094b9c68c309d5683fa5498dfabc8cb1"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/Stuart Guilty.esproj",
+      "file": "SnapLens/Normal/Stuart Guilty/Stuart Guilty.esproj",
+      "bytes": 1213,
+      "sha256": "c65b6426b2180ca0fe96d9568fb564f5f9193b0de0a6d27be0f168ffe6eb9782"
+    },
+    {
+      "source": "CornerLenses/Projects/Stuart Guilty/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Normal/Stuart Guilty/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/Assets/Corner.js",
+      "file": "SnapLens/Normal/Varun Dhawan/Assets/Corner.js",
+      "bytes": 1667,
+      "sha256": "df0ad87d78e298fde364ad323b00df0f437735d57b138a88434ddf4d0542bf40"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/Assets/Corner.js.meta",
+      "file": "SnapLens/Normal/Varun Dhawan/Assets/Corner.js.meta",
+      "bytes": 1469,
+      "sha256": "dd741d151347bd701c269565698e03c16554826e5c3faa1e5f61d91dbd59e54d"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Normal/Varun Dhawan/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "73ac61879c12fd4aa7521d9f7d3e165dc39cd8ffbd44b4182ed8c2b72b52ddd7"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Normal/Varun Dhawan/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 494,
+      "sha256": "097b8a937330d144c84935bbd471bcd9cd07256732bdce814e50dbe09895a2e0"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/Assets/Image.graphShader",
+      "file": "SnapLens/Normal/Varun Dhawan/Assets/Image.graphShader",
+      "bytes": 77487,
+      "sha256": "7a4744b3e3432ee305dd669598e40c3ce20eab7bc699635d6003518e9b912d96"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/Assets/Image.graphShader.meta",
+      "file": "SnapLens/Normal/Varun Dhawan/Assets/Image.graphShader.meta",
+      "bytes": 494,
+      "sha256": "f9cc1e3d18c18aa7a06748159baaba960ab9a4d45dc74cd9b83f4ccb504d8fd5"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/Assets/Image.mat",
+      "file": "SnapLens/Normal/Varun Dhawan/Assets/Image.mat",
+      "bytes": 1421,
+      "sha256": "a999aa4a5a8a52db7068ffe4914eb8b1ce1d1a8dff114a158a7fa67ab24a159a"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/Assets/Image.mat.meta",
+      "file": "SnapLens/Normal/Varun Dhawan/Assets/Image.mat.meta",
+      "bytes": 484,
+      "sha256": "5c1a37728c59c616912510de4f53f305d4a0299cacdbbfdaa1de9dbb774f5e88"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/Assets/Overlay.png",
+      "file": "SnapLens/Normal/Varun Dhawan/Assets/Overlay.png",
+      "bytes": 357947,
+      "sha256": "af350a8a671cdf76423b067a7bac0935f3361b8a1514d7ec947c4c6460628b42"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/Assets/Overlay.png.meta",
+      "file": "SnapLens/Normal/Varun Dhawan/Assets/Overlay.png.meta",
+      "bytes": 604,
+      "sha256": "670d6f61beb9d72d4c87cff7d33a5cb0964fe705571677a2d2d5e135ab694bd8"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/Assets/Scene.scene",
+      "file": "SnapLens/Normal/Varun Dhawan/Assets/Scene.scene",
+      "bytes": 3159,
+      "sha256": "94cce1d33dae610a7836cde085f5009194c45c5354b6fde6f78d11232827391b"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/Assets/Scene.scene.meta",
+      "file": "SnapLens/Normal/Varun Dhawan/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "29a4e9abc05272793119f71924c96d08ce5ea1c70a4593664e332e988286e6d1"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/Assets/Screen.renderTarget",
+      "file": "SnapLens/Normal/Varun Dhawan/Assets/Screen.renderTarget",
+      "bytes": 635,
+      "sha256": "0429e0b0a728b27cf7d6a759039f61ea19c00c07b73acb5b75ccec3efbb0aa90"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/Assets/Screen.renderTarget.meta",
+      "file": "SnapLens/Normal/Varun Dhawan/Assets/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "3b35a1418679467f3847a25ad018aae765387ceee3118d56d3b3f6430130fe03"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/icon.png",
+      "file": "SnapLens/Normal/Varun Dhawan/icon.png",
+      "bytes": 86273,
+      "sha256": "5261f9efd43f6a84c7911cf7b3051bb6a0f6edd523540b82990eb949b6ad47a0"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/preview.mp4",
+      "file": "SnapLens/Normal/Varun Dhawan/preview.mp4",
+      "bytes": 77947,
+      "sha256": "1737a79e73635edd56e63a160e98d1efad6bc38e3bd6fdd8ccce39e09147198b"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/preview.png",
+      "file": "SnapLens/Normal/Varun Dhawan/preview.png",
+      "bytes": 433040,
+      "sha256": "d2008a45b89286a576a223f5c76c5663c243e658ad95b95a7cab772fa395466a"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/PUBLISHING.md",
+      "file": "SnapLens/Normal/Varun Dhawan/PUBLISHING.md",
+      "bytes": 864,
+      "sha256": "290274246ca4b493fee53838a6737e37e234766800e9781f732423b4760e2e00"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Normal/Varun Dhawan/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "CornerLenses/Projects/Varun Dhawan/Varun Dhawan.esproj",
+      "file": "SnapLens/Normal/Varun Dhawan/Varun Dhawan.esproj",
+      "bytes": 1212,
+      "sha256": "53061134b6455b622de2a9c3fc9e1e22e9308ce9a370f47331182378f5970a66"
+    }
+  ]
+}

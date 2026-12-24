@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-12-23T13:13:33.284Z",
+  "browser": "Microsoft Edge",
+  "consoleErrors": [],
+  "checks": [
+    "title/start",
+    "drag power",
+    "throw collision",
+    "reload",
+    "hold/release hide",
+    "AI attacks",
+    "leaderboard pauses combat",
+    "result/replay",
+    "320/390/768px layouts"
+  ],
+  "lensStudioPreview": {
+    "status": "user-reported pass",
+    "details": "Game renders with no red Logger errors; reported before the leaderboard correction."
+  },
+  "phone": {
+    "model": "iPhone 13",
+    "status": "retest requested",
+    "reportedIssue": "Snapchat leaderboard did not load; built-in fallback appeared to contain fake stats.",
+    "controls": "Aiming, Hide and Play Again have not been individually confirmed."
+  },
+  "nativeLeaderboard": {
+    "status": "fixed locally; awaiting device verification",
+    "changes": [
+      "Native submitScore and show now use the same service",
+      "Wait for score acknowledgement before pending leaderboard opening",
+      "Hide copied component score text; no fallback rankings",
+      "Show submission/open errors and timeouts, with explicit retry"
+    ],
+    "resetSchedule": "unverified"
+  },
+  "automatedTests": {
+    "passed": 19,
+    "failed": 0
+  },
+  "publishingMedia": {
+    "status": "prepared and validated",
+    "validation": "publishing/media-validation.json",
+    "importedIntoLensStudio": false
+  },
+  "publishedByAgent": false
+}

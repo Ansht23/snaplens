@@ -1,0 +1,95 @@
+- !<Scene/824f9a7d-9652-4393-b33b-2f6a74411708>
+  PackagePath: ""
+  objects:
+    - !<own> 12214584-efa7-47b1-9bf4-b3d55f4a2cbf
+    - !<own> 479230a3-2e4e-46eb-a892-1a36e9b56b3e
+  layers: !<Layers/f6685dde-d077-4e7a-99e0-e902d0e9c4fd>
+    userLayers:
+      []
+  RenderOutput: !<reference> 80c89f98-4866-4a17-93b3-1f962d92baf2
+  RenderPreviewOutput: !<reference> 80c89f98-4866-4a17-93b3-1f962d92baf2
+  RenderOverlayOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  PhysicsRootWorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  HiddenInCaptureLayers: 0
+  HiddenInDisplayLayers: 0
+  PrefabPreviewEnvironmentInitialized: false
+  PrefabPreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/12214584-efa7-47b1-9bf4-b3d55f4a2cbf>
+  PrefabRemaps:
+    []
+  Name: Portrait Camera
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8fb5c761-cee4-4f2c-b7fc-d5909c9b4375
+- !<Camera/8fb5c761-cee4-4f2c-b7fc-d5909c9b4375>
+  PrefabRemaps:
+    []
+  Name: Camera
+  Enabled: true
+  renderLayer: 1
+  MipmapLevel: 0
+  RenderOrder: 0
+  Size: 20.000000
+  Near: 1.000000
+  Far: 1000.000000
+  Fov: 63.541019
+  ClearColor: !<CameraClearColor>
+    Mode: None
+    Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  ClearDepth: !<CameraClearDepth>
+    Mode: Value
+    Value: 1.000000
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Aspect: 0.562500
+  CameraType: Orthographic
+  DepthMode: Regular
+  DeviceProperty: All
+  AspectPreset: Custom
+  OitLayers: NoOit
+  RenderTarget: !<reference> 80c89f98-4866-4a17-93b3-1f962d92baf2
+  DepthStencilRenderTarget: !<reference> 00000000-0000-0000-0000-000000000000
+  MaskTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
+  DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
+- !<ScriptComponent/4006b24e-dfa1-48c1-b236-2c01b41d1b0c>
+  PrefabRemaps:
+    []
+  Name: Corner image
+  Enabled: true
+  ScriptAsset: !<reference> fb21e511-f5f7-4176-81aa-3dc11795d465
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      material: !<reference.Material> 5f4342b1-2326-4393-8a93-f2ad22f8a3ff
+      camera: !<reference.Camera> 8fb5c761-cee4-4f2c-b7fc-d5909c9b4375
+      texture: !<reference.Texture> 5f7beddf-9d38-4c4b-ad32-2fa444decbad
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/479230a3-2e4e-46eb-a892-1a36e9b56b3e>
+  PrefabRemaps:
+    []
+  Name: Dog Smart
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 4006b24e-dfa1-48c1-b236-2c01b41d1b0c

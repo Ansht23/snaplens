@@ -1,0 +1,95 @@
+- !<Scene/56069cb1-bb08-47a0-9541-d1c6e105b63f>
+  PackagePath: ""
+  objects:
+    - !<own> aadea778-2aa5-4fa0-8500-9c3c258225df
+    - !<own> b862d37c-a845-44b9-8395-d1a5c881cee4
+  layers: !<Layers/c721c959-66f6-4435-8b6f-ec69a9ff611d>
+    userLayers:
+      []
+  RenderOutput: !<reference> 6239dfb1-cb91-4039-99f6-74c617502487
+  RenderPreviewOutput: !<reference> 6239dfb1-cb91-4039-99f6-74c617502487
+  RenderOverlayOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  PhysicsRootWorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  HiddenInCaptureLayers: 0
+  HiddenInDisplayLayers: 0
+  PrefabPreviewEnvironmentInitialized: false
+  PrefabPreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/aadea778-2aa5-4fa0-8500-9c3c258225df>
+  PrefabRemaps:
+    []
+  Name: Portrait Camera
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> bbd9f1eb-7df7-4f8c-af22-4c80c277b428
+- !<Camera/bbd9f1eb-7df7-4f8c-af22-4c80c277b428>
+  PrefabRemaps:
+    []
+  Name: Camera
+  Enabled: true
+  renderLayer: 1
+  MipmapLevel: 0
+  RenderOrder: 0
+  Size: 20.000000
+  Near: 1.000000
+  Far: 1000.000000
+  Fov: 63.541019
+  ClearColor: !<CameraClearColor>
+    Mode: None
+    Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  ClearDepth: !<CameraClearDepth>
+    Mode: Value
+    Value: 1.000000
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Aspect: 0.562500
+  CameraType: Orthographic
+  DepthMode: Regular
+  DeviceProperty: All
+  AspectPreset: Custom
+  OitLayers: NoOit
+  RenderTarget: !<reference> 6239dfb1-cb91-4039-99f6-74c617502487
+  DepthStencilRenderTarget: !<reference> 00000000-0000-0000-0000-000000000000
+  MaskTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
+  DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
+- !<ScriptComponent/842d386a-6190-41b2-a364-0f0c161b1ae2>
+  PrefabRemaps:
+    []
+  Name: Corner image
+  Enabled: true
+  ScriptAsset: !<reference> 407319de-cf6d-4067-b5fb-79f75950078c
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      material: !<reference.Material> fccceb7b-c761-4732-8152-1da152995539
+      camera: !<reference.Camera> bbd9f1eb-7df7-4f8c-af22-4c80c277b428
+      texture: !<reference.Texture> 4b4fe833-88b1-473e-ab57-94e000a327f5
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/b862d37c-a845-44b9-8395-d1a5c881cee4>
+  PrefabRemaps:
+    []
+  Name: SpongeBob
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 842d386a-6190-41b2-a364-0f0c161b1ae2

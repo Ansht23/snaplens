@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/101a0a83-fc10-4a09-a17b-4ee8ee94ce8e>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> d9652748-f119-4067-a7f2-ffd1d21b6d42
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> d9652748-f119-4067-a7f2-ffd1d21b6d42
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 70e29a88-cb5d-4d29-8c05-60eee6762a1a
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/70e29a88-cb5d-4d29-8c05-60eee6762a1a>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 6ee2064b-8c15-43d4-8c3c-33d02d0a7eb9
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    biteSound: false
+    camera: false
+    font: false
+    leaderboardModule: false
+    material: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - material: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      camera: !<reference.Camera> 00000000-0000-0000-0000-000000000000
+      font: !<reference.Font> 00000000-0000-0000-0000-000000000000
+      biteSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      leaderboardModule: !<reference.LeaderboardModule> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

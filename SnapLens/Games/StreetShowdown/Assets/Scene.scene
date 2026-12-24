@@ -1,0 +1,268 @@
+- !<Scene/1309a0f4-4865-44b7-bd61-e16b35f45daf>
+  PackagePath: ""
+  objects:
+    - !<own> 6fb5425d-c43b-48ba-9951-5189c5fbcbd6
+    - !<own> 5bbd3a82-ed9e-458f-a4d0-e274f45b23a4
+    - !<own> ec925673-23f1-4ded-9b74-35182293fc64
+  layers: !<Layers/7047f85c-4c07-43cc-907a-7fc0497f50ee>
+    userLayers:
+      []
+  RenderOutput: !<reference> d2a7f75f-431d-4558-8f57-c7a28cf4f07a
+  RenderPreviewOutput: !<reference> d2a7f75f-431d-4558-8f57-c7a28cf4f07a
+  RenderOverlayOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  PhysicsRootWorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  HiddenInCaptureLayers: 0
+  HiddenInDisplayLayers: 0
+  PrefabPreviewEnvironmentInitialized: false
+  PrefabPreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000
+- !<ScriptComponent/0b109934-400e-4b6e-9e2d-765d54536d9c>
+  PrefabRemaps:
+    []
+  Name: LeaderboardInfo
+  Enabled: true
+  ScriptAsset: !<reference> 94192507-4215-4fb7-82da-cb82fe682ee3
+  ScriptInputsDefault:
+    autoInitialize: true
+    userLimit: true
+    scoreOrdering: true
+    customStickerId: true
+    bitmojiModule: true
+    remoteMediaModule: true
+    leaderboardModule: true
+    debugMode: true
+    entriesCount: true
+    scoreToSubmit: true
+    printDebugStatements: true
+    printWarningStatements: true
+    enableTextOnlyWhenLoaded: true
+    disableWhenAllRequiredTagsAreUndefined: true
+    bitmojis: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      autoInitialize: true
+      leaderboardName: StreetShowdownWeekly
+      userLimit: 10
+      scoreLifetimeOption: 1
+      leaderboardStartDate: 12/21/2026
+      scoreOrdering: 1
+      customStickerId: ""
+      bitmojiModule: !<reference.BitmojiModule> bc24cc0c-473c-4cf3-b875-6a9b6963eee3
+      remoteMediaModule: !<reference.RemoteMediaModule> 2f268c65-d2ff-44aa-be05-b291a8a4269d
+      leaderboardModule: !<reference.LeaderboardModule> b64949b3-b8e6-4e2f-9ebb-ef25f6f223d5
+      debugMode: 0
+      entriesCount: 10
+      scoreToSubmit: 100
+      printDebugStatements: true
+      printWarningStatements: true
+      enableTextOnlyWhenLoaded: true
+      disableWhenAllRequiredTagsAreUndefined: true
+      texts: !<reference.Text[]>
+        - !<reference> b55d4fc2-53d2-45cc-a770-72ae249f9022
+      bitmojis:
+        []
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/5bbd3a82-ed9e-458f-a4d0-e274f45b23a4>
+  PrefabRemaps:
+    []
+  Name: Street Showdown
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 73d3cb21-481f-48fd-9cba-618e65ceaece
+- !<SceneObject/6fb5425d-c43b-48ba-9951-5189c5fbcbd6>
+  PrefabRemaps:
+    []
+  Name: Portrait Camera
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c4042de8-1495-4171-9757-679a882c2769
+- !<ScriptComponent/73d3cb21-481f-48fd-9cba-618e65ceaece>
+  PrefabRemaps:
+    []
+  Name: Game
+  Enabled: true
+  ScriptAsset: !<reference> 794dc86a-621c-44da-923a-ef7bae87a056
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      material: !<reference.Material> 5f357275-f7e6-4ba0-a84f-17c610f54d92
+      camera: !<reference.Camera> c4042de8-1495-4171-9757-679a882c2769
+      font: !<reference.Font> f9064d69-503d-457a-9f91-a780986f387a
+      hitSound: !<reference.AudioTrackAsset> 68b41cd3-c53f-459d-b42e-1e1011e6e525
+      boundarySound: !<reference.AudioTrackAsset> 9743d54a-20b1-4a0b-ba28-d2348b1ba366
+      wicketSound: !<reference.AudioTrackAsset> fd48431d-0a90-4ade-af9f-da14b15271a6
+      leaderboardInfo: !<reference.ScriptComponent> 0b109934-400e-4b6e-9e2d-765d54536d9c
+      leaderboardModule: !<reference.LeaderboardModule> b64949b3-b8e6-4e2f-9ebb-ef25f6f223d5
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/9cba87a8-b512-433c-b3e4-719783a7dced>
+  PrefabRemaps:
+    []
+  Name: Friend scores
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 3.250000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b55d4fc2-53d2-45cc-a770-72ae249f9022
+- !<Text/b55d4fc2-53d2-45cc-a770-72ae249f9022>
+  PrefabRemaps:
+    []
+  Name: Text
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Text: |-
+    TOP  {displayName[0]?No scores yet}  {score[0]?}
+    YOU  {currentUserScore?Play a match}
+  CustomMaterial: !<reference> 00000000-0000-0000-0000-000000000000
+  Editable: false
+  ShowEditingPreview: true
+  TouchHandler: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableRichText: false
+  SizeToFit: false
+  FontSize: 14.260000
+  FontSource: !<reference> f9064d69-503d-457a-9f91-a780986f387a
+  PreferredStyle: Regular
+  LayoutRect:
+    left: -7.500000
+    bottom: -2.250000
+    right: 7.500000
+    top: 2.250000
+  DebugRenderLayoutRect: false
+  OverflowVertical: Overflow
+  OverflowHorizontal: Overflow
+  Fill: !<TextFill>
+    Mode: Solid
+    Color: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    Texture: !<reference> 00000000-0000-0000-0000-000000000000
+    ColorTint: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    TileCount: 5.000000
+    TileZone: Rect
+    TextureStretch: FitWidth
+  BlendMode: PremultipliedAlphaAuto
+  Outline: !<OutlineSettings>
+    Enabled: false
+    Fill: !<TextFill>
+      Mode: Solid
+      Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+      Texture: !<reference> 00000000-0000-0000-0000-000000000000
+      ColorTint: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+      TileCount: 5.000000
+      TileZone: Rect
+      TextureStretch: FitWidth
+    Size: 0.250000
+  Dropshadow: !<DropshadowSettings>
+    Enabled: false
+    Fill: !<TextFill>
+      Mode: Solid
+      Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+      Texture: !<reference> 00000000-0000-0000-0000-000000000000
+      ColorTint: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+      TileCount: 5.000000
+      TileZone: Rect
+      TextureStretch: FitWidth
+    OffsetX: 0.250000
+    OffsetY: 0.250000
+  Background: !<BackgroundSettings>
+    Enabled: false
+    Fill: !<TextFill>
+      Mode: Solid
+      Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+      Texture: !<reference> 00000000-0000-0000-0000-000000000000
+      ColorTint: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+      TileCount: 5.000000
+      TileZone: Rect
+      TextureStretch: FitWidth
+    Margins:
+      left: 0.000000
+      bottom: 0.000000
+      right: 0.000000
+      top: 0.000000
+    CornerRadius: 0.000000
+  AdvancedLayout: !<TextAdvancedLayout>
+    ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
+    LetterSpacing: 0.000000
+    LineSpacing: 1.000000
+    CapitalizationOverride: None
+  DepthTest: false
+  TwoSided: false
+- !<Camera/c4042de8-1495-4171-9757-679a882c2769>
+  PrefabRemaps:
+    []
+  Name: Camera
+  Enabled: true
+  renderLayer: 1
+  MipmapLevel: 0
+  RenderOrder: 0
+  Size: 20.000000
+  Near: 1.000000
+  Far: 1000.000000
+  Fov: 63.541019
+  ClearColor: !<CameraClearColor>
+    Mode: Color
+    Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  ClearDepth: !<CameraClearDepth>
+    Mode: Value
+    Value: 1.000000
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Aspect: 0.562500
+  CameraType: Orthographic
+  DepthMode: Regular
+  DeviceProperty: All
+  AspectPreset: Custom
+  OitLayers: NoOit
+  RenderTarget: !<reference> d2a7f75f-431d-4558-8f57-c7a28cf4f07a
+  DepthStencilRenderTarget: !<reference> 00000000-0000-0000-0000-000000000000
+  MaskTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
+  DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/ec925673-23f1-4ded-9b74-35182293fc64>
+  PrefabRemaps:
+    []
+  Name: LeaderboardInfo
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9cba87a8-b512-433c-b3e4-719783a7dced
+  Components:
+    - !<own> 0b109934-400e-4b6e-9e2d-765d54536d9c

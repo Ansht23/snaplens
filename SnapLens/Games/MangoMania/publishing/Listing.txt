@@ -1,0 +1,12 @@
+Mango Mania
+
+Suggested description
+One tap, one throw. Aim low and see how many mangoes you can slice. Can you reach 1,000?
+
+Suggested tags
+arcade, mango, fruit, timing
+
+Local media
+Use the attached icon.png and preview.mp4 in the project root. The 9.5-second native preview includes a 1,000-slice finish. The earlier browser gameplay file is historical.
+
+Submit all seven only after checks and rights confirmation. Corner image rights are unconfirmed. No new upload or submission.

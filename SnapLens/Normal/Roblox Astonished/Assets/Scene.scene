@@ -1,0 +1,95 @@
+- !<Scene/ee55e7eb-facf-401d-add5-45211e53cd18>
+  PackagePath: ""
+  objects:
+    - !<own> 81b708ab-1fdb-4c4d-ba43-e3ec247f0a2a
+    - !<own> 99da9a0c-0f9e-4bde-81fb-d3bce13afe43
+  layers: !<Layers/93307942-62b9-4189-a550-64f9a82678f6>
+    userLayers:
+      []
+  RenderOutput: !<reference> 71af822f-5aee-4aa0-8e2e-b33a724cd81b
+  RenderPreviewOutput: !<reference> 71af822f-5aee-4aa0-8e2e-b33a724cd81b
+  RenderOverlayOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  PhysicsRootWorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  HiddenInCaptureLayers: 0
+  HiddenInDisplayLayers: 0
+  PrefabPreviewEnvironmentInitialized: false
+  PrefabPreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/81b708ab-1fdb-4c4d-ba43-e3ec247f0a2a>
+  PrefabRemaps:
+    []
+  Name: Portrait Camera
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 9d719731-59d4-406d-9bda-79ef6f501fd0
+- !<Camera/9d719731-59d4-406d-9bda-79ef6f501fd0>
+  PrefabRemaps:
+    []
+  Name: Camera
+  Enabled: true
+  renderLayer: 1
+  MipmapLevel: 0
+  RenderOrder: 0
+  Size: 20.000000
+  Near: 1.000000
+  Far: 1000.000000
+  Fov: 63.541019
+  ClearColor: !<CameraClearColor>
+    Mode: None
+    Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  ClearDepth: !<CameraClearDepth>
+    Mode: Value
+    Value: 1.000000
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Aspect: 0.562500
+  CameraType: Orthographic
+  DepthMode: Regular
+  DeviceProperty: All
+  AspectPreset: Custom
+  OitLayers: NoOit
+  RenderTarget: !<reference> 71af822f-5aee-4aa0-8e2e-b33a724cd81b
+  DepthStencilRenderTarget: !<reference> 00000000-0000-0000-0000-000000000000
+  MaskTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
+  DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
+- !<ScriptComponent/f447aec2-bbec-43e6-8c30-07cc8d0b429f>
+  PrefabRemaps:
+    []
+  Name: Corner image
+  Enabled: true
+  ScriptAsset: !<reference> c7235c21-7178-4022-938e-ecd11a2477b8
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      material: !<reference.Material> 91ba9915-68cb-43fb-9613-519c1aacec68
+      camera: !<reference.Camera> 9d719731-59d4-406d-9bda-79ef6f501fd0
+      texture: !<reference.Texture> e615a38d-d61e-4a35-8b61-2211becfcd42
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/99da9a0c-0f9e-4bde-81fb-d3bce13afe43>
+  PrefabRemaps:
+    []
+  Name: Roblox Astonished
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f447aec2-bbec-43e6-8c30-07cc8d0b429f

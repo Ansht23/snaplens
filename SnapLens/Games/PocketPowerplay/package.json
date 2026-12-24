@@ -1,0 +1,1 @@
+{"name":"gully-cricket-validation","private":true,"scripts":{"build":"node tools/build.js","test":"node --test tests/*.test.js"}}

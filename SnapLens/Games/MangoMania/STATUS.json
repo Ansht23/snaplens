@@ -1,0 +1,32 @@
+{
+  "project": "Mango Mania",
+  "game": 2,
+  "updated": "2026-12-22",
+  "projectFile": "MangoMania.esproj",
+  "preview": "preview.html",
+  "screenshots": "gameplay.png",
+  "publication": "Submit all seven only after checks and rights confirmation. Corner image rights are unconfirmed. No new upload or submission.",
+  "localMedia": {
+    "icon": "icon.png",
+    "preview": "preview.mp4",
+    "capture": "Native Lens Studio Preview. Edited 9.5 s H.264, 720x1280. Attached and decoded locally. Earlier browser gameplay captures predate the new HUD."
+  },
+  "tests": {
+    "passed": 11,
+    "frameRates": [
+      15,
+      30,
+      60,
+      120
+    ],
+    "browser": "Standalone preview rebuilt without the trophy. Previous Chrome gameplay checks predate the integration."
+  },
+  "leaderboard": {
+    "package": "Packages/LeaderboardInfo.lsc",
+    "name": "MangoManiaSlices",
+    "score": "Slices at miss or win, including zero",
+    "validation": "Local Preview displayed sample scores and reported missing friend info. No live ranking or submission check. No uploads."
+  },
+  "nativePreview": "Local Lens Studio Preview logged one completion each at 0, 988 and 1000. Replay verified. Friends row hidden while slicing. Earlier peak-speed samples averaged 29.5 and 30.3 FPS. Best survived refresh and reset on profile switch. Moved prompts inside the checked safe region. Verified another 1,000-slice win and replay after moving controls.",
+  "nextCheck": "Check sound, performance and controls on a phone, then verify live friend standings when authorized and available."
+}

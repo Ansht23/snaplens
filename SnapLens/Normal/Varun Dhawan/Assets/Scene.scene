@@ -1,0 +1,95 @@
+- !<Scene/1f39a693-854c-408e-9114-b2f804c48f55>
+  PackagePath: ""
+  objects:
+    - !<own> c4a97fe4-6df0-47e7-9506-15fe2c5b34be
+    - !<own> 4ab74510-24fd-4cce-9789-bdefdb794fcb
+  layers: !<Layers/71080921-3df4-4119-9151-590f75dda3b6>
+    userLayers:
+      []
+  RenderOutput: !<reference> dbd456b8-7794-474b-b378-6b6509d2ef33
+  RenderPreviewOutput: !<reference> dbd456b8-7794-474b-b378-6b6509d2ef33
+  RenderOverlayOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  PhysicsRootWorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  HiddenInCaptureLayers: 0
+  HiddenInDisplayLayers: 0
+  PrefabPreviewEnvironmentInitialized: false
+  PrefabPreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/c4a97fe4-6df0-47e7-9506-15fe2c5b34be>
+  PrefabRemaps:
+    []
+  Name: Portrait Camera
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> d51c2ab6-a40d-4db2-96f2-d671e0e28460
+- !<Camera/d51c2ab6-a40d-4db2-96f2-d671e0e28460>
+  PrefabRemaps:
+    []
+  Name: Camera
+  Enabled: true
+  renderLayer: 1
+  MipmapLevel: 0
+  RenderOrder: 0
+  Size: 20.000000
+  Near: 1.000000
+  Far: 1000.000000
+  Fov: 63.541019
+  ClearColor: !<CameraClearColor>
+    Mode: None
+    Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  ClearDepth: !<CameraClearDepth>
+    Mode: Value
+    Value: 1.000000
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Aspect: 0.562500
+  CameraType: Orthographic
+  DepthMode: Regular
+  DeviceProperty: All
+  AspectPreset: Custom
+  OitLayers: NoOit
+  RenderTarget: !<reference> dbd456b8-7794-474b-b378-6b6509d2ef33
+  DepthStencilRenderTarget: !<reference> 00000000-0000-0000-0000-000000000000
+  MaskTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
+  DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
+- !<ScriptComponent/87515e49-1f70-43e0-8d38-7114d5edc71e>
+  PrefabRemaps:
+    []
+  Name: Corner image
+  Enabled: true
+  ScriptAsset: !<reference> c088a59b-5bb7-4158-b9db-fc3d6ba1d9bd
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      material: !<reference.Material> 976678d3-1072-4009-8171-5bb8c1c36bf8
+      camera: !<reference.Camera> d51c2ab6-a40d-4db2-96f2-d671e0e28460
+      texture: !<reference.Texture> 045eff7c-6f0e-4386-a0f5-57617b4d0d22
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/4ab74510-24fd-4cce-9789-bdefdb794fcb>
+  PrefabRemaps:
+    []
+  Name: Varun Dhawan
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 87515e49-1f70-43e0-8d38-7114d5edc71e

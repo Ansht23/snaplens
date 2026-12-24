@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-12-24T04:55:20.323Z",
+  "icon": "320x320 PNG",
+  "preview": "720x1280 H.264/AAC; approximately 8 seconds",
+  "decode": "passed",
+  "browserErrors": [],
+  "catches": 5,
+  "capture": "Offline renderer using the same game scripts, automated player movement",
+  "attachedInStudio": false
+}

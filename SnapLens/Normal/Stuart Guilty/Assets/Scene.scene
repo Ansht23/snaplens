@@ -1,0 +1,95 @@
+- !<Scene/41077ee0-0163-4f26-b235-a526a70c99a4>
+  PackagePath: ""
+  objects:
+    - !<own> 9db18a74-6c3d-4673-92ad-b18192e0fc33
+    - !<own> 85651e12-cf15-4ca5-823b-177f78ac8918
+  layers: !<Layers/1cebc232-e386-456a-bea0-b3788d8301db>
+    userLayers:
+      []
+  RenderOutput: !<reference> 6572882a-f45f-48f3-b53c-dbff94e2ce1d
+  RenderPreviewOutput: !<reference> 6572882a-f45f-48f3-b53c-dbff94e2ce1d
+  RenderOverlayOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  PhysicsRootWorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  HiddenInCaptureLayers: 0
+  HiddenInDisplayLayers: 0
+  PrefabPreviewEnvironmentInitialized: false
+  PrefabPreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/9db18a74-6c3d-4673-92ad-b18192e0fc33>
+  PrefabRemaps:
+    []
+  Name: Portrait Camera
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8cf81f5f-228b-4728-a4a3-a9ef0b8c5e6c
+- !<Camera/8cf81f5f-228b-4728-a4a3-a9ef0b8c5e6c>
+  PrefabRemaps:
+    []
+  Name: Camera
+  Enabled: true
+  renderLayer: 1
+  MipmapLevel: 0
+  RenderOrder: 0
+  Size: 20.000000
+  Near: 1.000000
+  Far: 1000.000000
+  Fov: 63.541019
+  ClearColor: !<CameraClearColor>
+    Mode: None
+    Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  ClearDepth: !<CameraClearDepth>
+    Mode: Value
+    Value: 1.000000
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Aspect: 0.562500
+  CameraType: Orthographic
+  DepthMode: Regular
+  DeviceProperty: All
+  AspectPreset: Custom
+  OitLayers: NoOit
+  RenderTarget: !<reference> 6572882a-f45f-48f3-b53c-dbff94e2ce1d
+  DepthStencilRenderTarget: !<reference> 00000000-0000-0000-0000-000000000000
+  MaskTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
+  DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
+- !<ScriptComponent/3fa9540f-c781-4e5d-be33-125c9c7e4b51>
+  PrefabRemaps:
+    []
+  Name: Corner image
+  Enabled: true
+  ScriptAsset: !<reference> 53cd49b5-4a92-4a3e-9bb7-c3edca4ba05f
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      material: !<reference.Material> 1ca2dbb0-6eab-4875-a0ae-4f3d5c22e376
+      camera: !<reference.Camera> 8cf81f5f-228b-4728-a4a3-a9ef0b8c5e6c
+      texture: !<reference.Texture> 34c513fc-9e09-4e79-9d22-6ee8d542bc0f
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/85651e12-cf15-4ca5-823b-177f78ac8918>
+  PrefabRemaps:
+    []
+  Name: Stuart Guilty
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 3fa9540f-c781-4e5d-be33-125c9c7e4b51

@@ -1,0 +1,16 @@
+**/Cache/
+**/Support/
+**/Workspaces/
+**/BackUp/
+**/node_modules/
+**/.codex/
+**/.claude/
+**/.cursor/
+**/.clad/
+**/.run/
+**/.vscode/
+**/.mcp.json
+**/ls-live-instance.json
+**/*.lock
+**/frames/
+**/*.raw

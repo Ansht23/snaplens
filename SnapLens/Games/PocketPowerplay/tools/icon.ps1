@@ -1,0 +1,26 @@
+Add-Type -AssemblyName System.Drawing
+$bmp = New-Object System.Drawing.Bitmap 320,320
+$g = [System.Drawing.Graphics]::FromImage($bmp)
+$g.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::AntiAlias
+$navy = New-Object System.Drawing.SolidBrush ([System.Drawing.Color]::FromArgb(8,18,42))
+$mint = New-Object System.Drawing.SolidBrush ([System.Drawing.Color]::FromArgb(102,255,184))
+$gold = New-Object System.Drawing.SolidBrush ([System.Drawing.Color]::FromArgb(255,204,61))
+$white = New-Object System.Drawing.SolidBrush ([System.Drawing.Color]::FromArgb(240,248,255))
+$pink = New-Object System.Drawing.SolidBrush ([System.Drawing.Color]::FromArgb(255,77,110))
+$g.FillRectangle($navy,0,0,320,320)
+$g.FillEllipse($mint,34,34,252,252)
+$g.FillEllipse($navy,44,44,232,232)
+$g.TranslateTransform(150,168)
+$g.RotateTransform(38)
+$g.FillRectangle($gold,-22,-52,44,118)
+$g.FillRectangle($white,-8,-105,16,54)
+$g.ResetTransform()
+$g.FillEllipse($pink,198,74,51,51)
+$pen=New-Object System.Drawing.Pen ([System.Drawing.Color]::White),3
+$g.DrawArc($pen,207,74,20,51,-70,160)
+$g.FillRectangle($white,91,230,8,30)
+$g.FillRectangle($white,108,230,8,30)
+$g.FillRectangle($white,125,230,8,30)
+$g.FillRectangle($gold,88,227,48,5)
+$bmp.Save((Join-Path $PSScriptRoot '../publishing/icon.png'),[System.Drawing.Imaging.ImageFormat]::Png)
+$pen.Dispose();$g.Dispose();$bmp.Dispose();$navy.Dispose();$mint.Dispose();$gold.Dispose();$white.Dispose();$pink.Dispose()

@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/4ef1a602-8ec8-4251-8395-99f1968f6cd5>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 794dc86a-621c-44da-923a-ef7bae87a056
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 794dc86a-621c-44da-923a-ef7bae87a056
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> e1adc5ba-9c09-41e6-837c-404013e87423
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/e1adc5ba-9c09-41e6-837c-404013e87423>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 8e6ba96a-b763-43b5-8efd-d656c77d98a7
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    boundarySound: false
+    camera: false
+    font: false
+    hitSound: false
+    leaderboardInfo: false
+    leaderboardModule: false
+    material: false
+    wicketSound: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - material: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      camera: !<reference.Camera> 00000000-0000-0000-0000-000000000000
+      font: !<reference.Font> 00000000-0000-0000-0000-000000000000
+      hitSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      boundarySound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      wicketSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      leaderboardInfo: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      leaderboardModule: !<reference.LeaderboardModule> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

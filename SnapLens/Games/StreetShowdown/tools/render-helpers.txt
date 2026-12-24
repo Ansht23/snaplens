@@ -1,0 +1,91 @@
+var root=script.getSceneObject(), mats={}, texts={}, sounds={}, pi=Math.PI;
+function clamp(x){return Math.max(0,Math.min(1,x));}
+function mix(x,y,t){return x+(y-x)*t;}
+function smooth(x){x=clamp(x);return x*x*(3-2*x);}
+function color(hex){
+    var n=parseInt(hex,16);
+    return new vec4((n>>16)/255,((n>>8)&255)/255,(n&255)/255,1);
+}
+function node(name,parent){
+    var o=global.scene.createSceneObject(name);o.setParent(parent||root);return o;
+}
+// 400 x 800 portrait coordinates. World origin is the center of the screen.
+function pose(o,x,y,s,a,sy){
+    var t=o.getTransform();
+    t.setLocalPosition(new vec3(x/40,-y/40,0));
+    if(s!==undefined){t.setLocalScale(new vec3(s,sy===undefined?s:sy,1));}
+    if(a!==undefined){t.setLocalRotation(quat.angleAxis(-a,new vec3(0,0,1)));}
+}
+function place(o,x,y,s,a,sy){pose(o,x,y-400,s,a,sy);}
+function buildMesh(batch){
+    var builder=new MeshBuilder([{name:'position',components:3},{name:'normal',components:3},{name:'texture0',components:2}]);
+    var vertices=batch.verts,indices=batch.indices;
+    builder.topology=MeshTopology.Triangles;builder.indexType=MeshIndexType.UInt16;
+    builder.appendVerticesInterleaved(vertices);builder.appendIndices(indices);builder.updateMesh();
+    return builder.getMesh();
+}
+function paint(name,parent,order,draw){
+    var o=node(name,parent), batches={};
+    // The bundled shader always passes depth. Explicit painter layers preserve
+    // occlusion across materials, while sharing one mesh per layer and color.
+    function poly(z,c,p){
+        var key=z+':'+c,b=batches[key];
+        if(!b){b=batches[key]={z:z,c:c,verts:[],indices:[]};}
+        var start=b.verts.length/8;
+        for(var i=0;i<p.length;i+=2){
+            b.verts.push(p[i]/40,-p[i+1]/40,0,0,0,1,0.5,0.5);
+            if(i>=4){
+                // Normalize every fan to +Z after converting from screen Y.
+                var cross=(p[i-2]-p[0])*(p[i+1]-p[1])-(p[i-1]-p[1])*(p[i]-p[0]);
+                var next=start+i/2;
+                if(cross>0){b.indices.push(start,next,next-1);}
+                else{b.indices.push(start,next-1,next);}
+            }
+        }
+    }
+    function box(z,c,x,y,w,h,r){
+        if(!r){poly(z,c,[x,y,x+w,y,x+w,y+h,x,y+h]);return;}
+        r=Math.min(r,w/2,h/2);
+        var p=[];
+        for(var i=0;i<4;i++){for(var j=0;j<=4;j++){
+            var a=(i+j/4)*pi/2;
+            p.push(x+(i===0||i===3?w-r:r)+r*Math.cos(a),y+(i<2?h-r:r)+r*Math.sin(a));
+        }}
+        poly(z,c,p);
+    }
+    function oval(z,c,x,y,w,h){
+        var p=[];for(var i=0;i<24;i++){p.push(x+w*Math.cos(i*pi/12),y+h*Math.sin(i*pi/12));}
+        poly(z,c,p);
+    }
+    function line(z,c,x,y,u,v,w){
+        var dx=u-x,dy=v-y,k=w*0.5/Math.sqrt(dx*dx+dy*dy||1),a=dy*k,b=-dx*k;
+        poly(z,c,[x+a,y+b,u+a,v+b,u-a,v-b,x-a,y-b]);
+    }
+    draw(poly,box,oval,line);
+    Object.keys(batches).forEach(function(k){
+        var b=batches[k],front=buildMesh(b);
+        if(!mats[b.c]){
+            var material=script.material.clone();
+            material.mainPass.twoSided=true;material.mainPass.baseColor=color(b.c);
+            mats[b.c]=material;
+        }
+        var mesh=node(name+' '+k,o).createComponent('Component.RenderMeshVisual');
+        mesh.mesh=front;mesh.mainMaterial=mats[b.c];mesh.renderOrder=order+b.z;
+    });
+    return o;
+}
+function label(key,parent,x,y,size,c,value,order){
+    var o=node(key,parent),t=o.createComponent('Component.Text');
+    t.text=value||'';styleLabel(t,x,y,size,c,order);texts[key]=t;
+}
+function styleLabel(t,x,y,size,c,order){
+    t.size=size*43.886/40;t.font=script.font;t.weight=700;
+    t.horizontalAlignment=HorizontalAlignment.Center;t.verticalAlignment=VerticalAlignment.Center;
+    t.layoutRect=Rect.create(-5,5,-1.5,1.5);t.textFill.color=color(c);t.depthTest=false;
+    t.renderOrder=order||340;pose(t.getSceneObject(),x,y);
+}
+function say(k,s){if(texts[k].text!==s){texts[k].text=s;}}
+function sound(k){if(!muted){sounds[k].stop(false);sounds[k].play(1);}}
+['hit','boundary','wicket'].forEach(function(k){
+    var a=root.createComponent('Component.AudioComponent');a.audioTrack=script[k+'Sound'];a.volume=0.52;sounds[k]=a;
+});

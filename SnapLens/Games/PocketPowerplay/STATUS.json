@@ -1,0 +1,64 @@
+{
+  "project": "Gully Cricket",
+  "updatedAt": "2026-12-22",
+  "userDirection": "Submit all seven only after checks and rights confirmation. Corner image rights are unconfirmed. No new upload or submission.",
+  "workingRevision": {
+    "name": "Gully Cricket with LeaderboardInfo",
+    "preview": "preview.html",
+    "inningsViews": "innings-views.png",
+    "rendering": "Replaced negative scales with facing-specific meshes, normalized triangle winding, enlarged the distant bowler and added street spectators and props. Browser frames checked in both innings. Both ends of the lane were visible in native Preview.",
+    "validation": "Completed both toss orders on Medium in local Lens Studio Preview. No score at the interval. Player totals logged once, 4 and 17. Replay verified. Updated menu placement and speaker checked in native Preview. Verified batting, bowling, match end and replay.",
+    "submission": "Local checks only. The publishing record is historical."
+  },
+  "gameplay": {
+    "nativePreviewStartup": "fixed",
+    "nativePreviewMatch": {
+      "status": "completed",
+      "difficulty": "Medium",
+      "batFirst": "YOU 4/7, CPU 10/0. Score 4.",
+      "bowlFirst": "CPU 25/1, YOU 17/2. Score 17."
+    },
+    "deviceTest": "not run; no connected device or LEAF installation"
+  },
+  "publishing": {
+    "scope": "Historical record for the previous version only. Current approval status unknown.",
+    "exportAndUpload": "successful",
+    "lensStudioProjectSaved": true,
+    "gameLensEnabled": true,
+    "organization": "Ansh 🪐",
+    "folder": "Anshhhhh",
+    "snapchatTags": [
+      "cricket",
+      "game",
+      "sports",
+      "arcade"
+    ],
+    "singleTapTag": "not added; My Lenses tag control rejected the attempted values",
+    "creatorRewards": "Lens+ Payouts and Top Performer Payouts left off",
+    "gameplayPreview": {
+      "file": "lens_studio_preview.mp4",
+      "status": "attached but My Lenses reports Unable to play media; duration and format unverified"
+    },
+    "publishSubmission": "submitted successfully; My Lenses shows Processing with Public visibility while the Game Lens review is pending",
+    "lensId": "f2e91807-4e6d-4e28-888e-a864b406156d"
+  },
+  "tests": {
+    "npmTest": "18 passed, 0 failed",
+    "seededMatches": 6000,
+    "runtimeHost": "Mocked Lens, both toss orders"
+  },
+  "nextSteps": [
+    "Check the current project on a phone and verify live standings when available. Confirm the existing Lens status before submitting an update."
+  ],
+  "leaderboard": {
+    "package": "Packages/LeaderboardInfo.lsc",
+    "name": "GullyCricketRuns",
+    "score": "Player batting runs at match end, including zero, across all levels",
+    "validation": "Local Preview displayed sample scores and reported missing friend info. No live ranking or submission check. No uploads."
+  },
+  "localMedia": {
+    "icon": "icon.png",
+    "preview": "preview.mp4",
+    "capture": "Native Lens Studio Preview. Edited 9.5 s H.264, 720x1280. Attached and decoded locally. Earlier browser gameplay captures predate the new HUD."
+  }
+}

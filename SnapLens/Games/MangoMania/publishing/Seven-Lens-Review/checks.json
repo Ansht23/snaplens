@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Mango Mania",
+    "description": "Slice up to 1,000 mangoes with one throw.",
+    "tags": "arcade, mango, fruit, timing",
+    "project": "C:\\Users\\Ansh\\Work\\MangoMania\\MangoMania.esproj",
+    "previewSeconds": 9.5,
+    "videoBytes": 2997753,
+    "status": "Device and live leaderboard checks pending"
+  },
+  {
+    "name": "Gully Cricket",
+    "description": "Bat and bowl in a two-over street cricket match.",
+    "tags": "cricket, game, sports, arcade",
+    "project": "C:\\Users\\Ansh\\Work\\PocketPowerplay\\PocketPowerplay.esproj",
+    "previewSeconds": 9.5,
+    "videoBytes": 1696875,
+    "status": "Device and live leaderboard checks pending"
+  },
+  {
+    "name": "Nonchalant",
+    "description": "A peace sign in the lower-right corner.",
+    "tags": "reaction, peace sign",
+    "project": "C:\\Users\\Ansh\\Work\\CornerLenses\\Projects\\Nonchalant\\Nonchalant.esproj",
+    "previewSeconds": 4.5,
+    "videoBytes": 2525523,
+    "status": "Image rights and device checks pending"
+  },
+  {
+    "name": "SpongeBob",
+    "description": "A side-eye reaction at the bottom right.",
+    "tags": "reaction, side eye",
+    "project": "C:\\Users\\Ansh\\Work\\CornerLenses\\Projects\\SpongeBob\\SpongeBob.esproj",
+    "previewSeconds": 4.5,
+    "videoBytes": 2440655,
+    "status": "Image rights and device checks pending"
+  },
+  {
+    "name": "CJ",
+    "description": "A hands-on-head reaction in the lower-left corner.",
+    "tags": "reaction, surprise",
+    "project": "C:\\Users\\Ansh\\Work\\CornerLenses\\Projects\\CJ\\CJ.esproj",
+    "previewSeconds": 4.5,
+    "videoBytes": 2423170,
+    "status": "Image rights and device checks pending"
+  },
+  {
+    "name": "Crying",
+    "description": "A tearful reaction at the bottom left.",
+    "tags": "reaction, crying",
+    "project": "C:\\Users\\Ansh\\Work\\CornerLenses\\Projects\\Crying\\Crying.esproj",
+    "previewSeconds": 4.5,
+    "videoBytes": 2423945,
+    "status": "Image rights and device checks pending"
+  },
+  {
+    "name": "Shrek",
+    "description": "An ogre reaction in the lower-left corner.",
+    "tags": "reaction, ogre",
+    "project": "C:\\Users\\Ansh\\Work\\CornerLenses\\Projects\\Shrek\\Shrek.esproj",
+    "previewSeconds": 4.5,
+    "videoBytes": 2388031,
+    "status": "Image rights and device checks pending"
+  }
+]
