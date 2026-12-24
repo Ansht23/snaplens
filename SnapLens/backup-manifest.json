@@ -1,7 +1,7 @@
 {
   "createdAt": "2026-12-24T05:04:59.851Z",
-  "projectCount": 26,
-  "bytes": 101211920,
+  "projectCount": 27,
+  "bytes": 113219049,
   "files": [
     {
       "source": "MangoMania/Assets/Audio/boundary.wav",
@@ -3944,7 +3944,253 @@
       "file": "SnapLens/Normal/Mystery Slice 4/Assets/TileStages.png.meta",
       "bytes": 476,
       "sha256": "32a9d3b8a8067b67c966e35445c27a2dc38a82d02c4c105e84ee8c8d5c0800cd"
+    },
+    {
+      "source": "ZestSurge/Assets/Audio/Slice.wav",
+      "file": "SnapLens/Games/ZestSurge/Assets/Audio/Slice.wav",
+      "bytes": 28878,
+      "sha256": "9db13a1779c60f7cfdc0fcdfba119b875e18efe1ae83bfc6c6e998ca2297e2f7"
+    },
+    {
+      "source": "ZestSurge/Assets/Audio/Slice.wav.meta",
+      "file": "SnapLens/Games/ZestSurge/Assets/Audio/Slice.wav.meta",
+      "bytes": 496,
+      "sha256": "52417b38e353fa976fbf58d487b7593da0e67e0de0c6609c5090a77817c41046"
+    },
+    {
+      "source": "ZestSurge/Assets/Audio/Surge.wav",
+      "file": "SnapLens/Games/ZestSurge/Assets/Audio/Surge.wav",
+      "bytes": 1440078,
+      "sha256": "6da29162166f4261a2df4e641fdb561a11c0d795405735598e541d5706a71df8"
+    },
+    {
+      "source": "ZestSurge/Assets/Audio/Surge.wav.meta",
+      "file": "SnapLens/Games/ZestSurge/Assets/Audio/Surge.wav.meta",
+      "bytes": 496,
+      "sha256": "980011cc52bcbfab0db12b797824ad6828a26cd57a328b4fdb08193af0bba335"
+    },
+    {
+      "source": "ZestSurge/Assets/Fonts/Arcade.ttf",
+      "file": "SnapLens/Games/ZestSurge/Assets/Fonts/Arcade.ttf",
+      "bytes": 159184,
+      "sha256": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8"
+    },
+    {
+      "source": "ZestSurge/Assets/Fonts/Arcade.ttf.meta",
+      "file": "SnapLens/Games/ZestSurge/Assets/Fonts/Arcade.ttf.meta",
+      "bytes": 1460,
+      "sha256": "431ec023d24b05731c2ce455c6f1b5de8ce2ea1df2ef68b6deb5f22175c4f927"
+    },
+    {
+      "source": "ZestSurge/Assets/Fonts/OFL.txt",
+      "file": "SnapLens/Games/ZestSurge/Assets/Fonts/OFL.txt",
+      "bytes": 4388,
+      "sha256": "5c9e7eee5c6b25f4b05b8d53b2e470ea4962f9ced742d044a98f7d95d1375bab"
+    },
+    {
+      "source": "ZestSurge/Assets/Fonts/OFL.txt.meta",
+      "file": "SnapLens/Games/ZestSurge/Assets/Fonts/OFL.txt.meta",
+      "bytes": 484,
+      "sha256": "ebe9c85757a4317502f1d348547f101fbfb9a17d61af95f76f3ab245be8a8ce1"
+    },
+    {
+      "source": "ZestSurge/Assets/Materials/Arcade.graphShader",
+      "file": "SnapLens/Games/ZestSurge/Assets/Materials/Arcade.graphShader",
+      "bytes": 7675,
+      "sha256": "c114172c67eab27d4882469a5e9234039d448a4338afe1d793c329c08e061c88"
+    },
+    {
+      "source": "ZestSurge/Assets/Materials/Arcade.graphShader.meta",
+      "file": "SnapLens/Games/ZestSurge/Assets/Materials/Arcade.graphShader.meta",
+      "bytes": 494,
+      "sha256": "27c6766f95e6bd97beab87ee9b901bf19e3028f656cc48f294788eb02d23a509"
+    },
+    {
+      "source": "ZestSurge/Assets/Materials/Arcade.mat",
+      "file": "SnapLens/Games/ZestSurge/Assets/Materials/Arcade.mat",
+      "bytes": 2905,
+      "sha256": "0af1971dbbb071de1654afa01bc85a7714354ec96e471ad36f96a2c100ded1c0"
+    },
+    {
+      "source": "ZestSurge/Assets/Materials/Arcade.mat.meta",
+      "file": "SnapLens/Games/ZestSurge/Assets/Materials/Arcade.mat.meta",
+      "bytes": 484,
+      "sha256": "0457d50978ef9087807f415f39bdf8ffac82fdc43b73dca5e37f1813e7b19220"
+    },
+    {
+      "source": "ZestSurge/Assets/Rendering/Screen.renderTarget",
+      "file": "SnapLens/Games/ZestSurge/Assets/Rendering/Screen.renderTarget",
+      "bytes": 629,
+      "sha256": "a2d88858bb393991bf5c1796875f97971bc293fda66c0ed7277943fc80f236a2"
+    },
+    {
+      "source": "ZestSurge/Assets/Rendering/Screen.renderTarget.meta",
+      "file": "SnapLens/Games/ZestSurge/Assets/Rendering/Screen.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "9397846ed7362eb39244f71ccf7001f8e4cb837b941b2ce5d018373978cfc07f"
+    },
+    {
+      "source": "ZestSurge/Assets/Scene.scene",
+      "file": "SnapLens/Games/ZestSurge/Assets/Scene.scene",
+      "bytes": 5378,
+      "sha256": "d3dbc6310e1eaccbe7de8165b7d5069f68a2c06ccb68d13d05ed6d7e3c81e9ae"
+    },
+    {
+      "source": "ZestSurge/Assets/Scene.scene.meta",
+      "file": "SnapLens/Games/ZestSurge/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "86f686ef6b9763cdc2fbd8e2d9ce50b956cbf62182bc5bc4977cd8a3ef87388d"
+    },
+    {
+      "source": "ZestSurge/Assets/Scripts/Game.js",
+      "file": "SnapLens/Games/ZestSurge/Assets/Scripts/Game.js",
+      "bytes": 26250,
+      "sha256": "df494ccfe0cfbc86667b79e93b006a7d1bc6f436a6bc9f6cea8227dbd1bfea75"
+    },
+    {
+      "source": "ZestSurge/Assets/Scripts/Game.js.meta",
+      "file": "SnapLens/Games/ZestSurge/Assets/Scripts/Game.js.meta",
+      "bytes": 1774,
+      "sha256": "c0d4930771c42607004c85a940da61bfaa2a5cc2bbc71b0118779f0448a44622"
+    },
+    {
+      "source": "ZestSurge/Assets/Scripts/Round.js",
+      "file": "SnapLens/Games/ZestSurge/Assets/Scripts/Round.js",
+      "bytes": 3901,
+      "sha256": "6f4ebe38e95831faf8ad1021d234ae5bba84c73c287de5b7ce5680ace2216663"
+    },
+    {
+      "source": "ZestSurge/Assets/Scripts/Round.js.meta",
+      "file": "SnapLens/Games/ZestSurge/Assets/Scripts/Round.js.meta",
+      "bytes": 1215,
+      "sha256": "da84f654ddaf12da5c582a70bd9c801513322f354e8ac73ce31e5cec5f55cfc5"
+    },
+    {
+      "source": "ZestSurge/Packages/LeaderboardInfo.lsc",
+      "file": "SnapLens/Games/ZestSurge/Packages/LeaderboardInfo.lsc",
+      "bytes": 42144,
+      "sha256": "2c2a72e535cfd0552a0b16e8d28f9364c28ee6eb5cb23037041cce4d1b117019"
+    },
+    {
+      "source": "ZestSurge/Packages/LeaderboardInfo.lsc.meta",
+      "file": "SnapLens/Games/ZestSurge/Packages/LeaderboardInfo.lsc.meta",
+      "bytes": 444,
+      "sha256": "d4cc5c145cefe8035d9907c4c67d3b883e41448179f2d9e3604e667eefe120d4"
+    },
+    {
+      "source": "ZestSurge/PlayOffline.html",
+      "file": "SnapLens/Games/ZestSurge/PlayOffline.html",
+      "bytes": 2210477,
+      "sha256": "dd6f9b9391fb080482b88fd55e722e1b413298d5686b4da97131fc33d204c2f2"
+    },
+    {
+      "source": "ZestSurge/README.md",
+      "file": "SnapLens/Games/ZestSurge/README.md",
+      "bytes": 3178,
+      "sha256": "1d4f515707aff3af411fdff283c2b594b6a72a5e6af3f7ce2311f97eadc4bc35"
+    },
+    {
+      "source": "ZestSurge/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Games/ZestSurge/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "ZestSurge/ZestSurge.esproj",
+      "file": "SnapLens/Games/ZestSurge/ZestSurge.esproj",
+      "bytes": 1220,
+      "sha256": "bc9b56c7696d8f650ab2284b61071205cbecd767cc485b13227ea8dd1abf3fa4"
+    },
+    {
+      "source": "ZestSurge/icon.png",
+      "file": "SnapLens/Games/ZestSurge/icon.png",
+      "bytes": 240054,
+      "sha256": "b9b9c047863c9b62c07aa676b61222bdb521317a13e08b4f5ad42aea42846f7b"
+    },
+    {
+      "source": "ZestSurge/preview.mp4",
+      "file": "SnapLens/Games/ZestSurge/preview.mp4",
+      "bytes": 3583983,
+      "sha256": "5e6b4ec9e6d76223308f492fdb35060b4f0a6ecd5d9a876d0047dfaad618a6d5"
+    },
+    {
+      "source": "ZestSurge/publishing/Bomb.png",
+      "file": "SnapLens/Games/ZestSurge/publishing/Bomb.png",
+      "bytes": 284442,
+      "sha256": "ff3179974247ab3307015da3001201a759da3556cc8aed8b0932dbd2deb843f4"
+    },
+    {
+      "source": "ZestSurge/publishing/Explosion.png",
+      "file": "SnapLens/Games/ZestSurge/publishing/Explosion.png",
+      "bytes": 321110,
+      "sha256": "77da5dffbaa241951b107fd07a04df498d1925088546f1df6612c06089b23e43"
+    },
+    {
+      "source": "ZestSurge/publishing/IconMaster.png",
+      "file": "SnapLens/Games/ZestSurge/publishing/IconMaster.png",
+      "bytes": 1951381,
+      "sha256": "161853f7c51ea02259e41343fb76becf2bc93cb35f05181702c6798cc0311c46"
+    },
+    {
+      "source": "ZestSurge/publishing/PreviewCover.png",
+      "file": "SnapLens/Games/ZestSurge/publishing/PreviewCover.png",
+      "bytes": 313163,
+      "sha256": "6030bda72b77fc2d754feed9b4255d2c1bde25db025a9f5addab258fd6191692"
+    },
+    {
+      "source": "ZestSurge/publishing/Result.png",
+      "file": "SnapLens/Games/ZestSurge/publishing/Result.png",
+      "bytes": 292710,
+      "sha256": "1f14f9af3fe9a210131001aafa154ba45aa5f112f359dfeed9034d614fec7cc7"
+    },
+    {
+      "source": "ZestSurge/publishing/Rush.png",
+      "file": "SnapLens/Games/ZestSurge/publishing/Rush.png",
+      "bytes": 315900,
+      "sha256": "dc006ecf736ed0b581df426a1112ffdec0666c12b24cb460e679ec37bec81259"
+    },
+    {
+      "source": "ZestSurge/publishing/Slice.png",
+      "file": "SnapLens/Games/ZestSurge/publishing/Slice.png",
+      "bytes": 314581,
+      "sha256": "17246601237b11b616a0057a83914c0b9b244fc4975b3863f837edf6db760238"
+    },
+    {
+      "source": "ZestSurge/publishing/Start.png",
+      "file": "SnapLens/Games/ZestSurge/publishing/Start.png",
+      "bytes": 416964,
+      "sha256": "cee98162b045d126e11945c413fdebb08890f61b4bec2619fc7c3e4f13cb1e1c"
+    },
+    {
+      "source": "ZestSurge/tools/build.js",
+      "file": "SnapLens/Games/ZestSurge/tools/build.js",
+      "bytes": 8673,
+      "sha256": "c328700ba1acc8a11a0d584260d1db29e9064c238a73ef45879a4c8ab29d609f"
+    },
+    {
+      "source": "ZestSurge/tools/canvas.js",
+      "file": "SnapLens/Games/ZestSurge/tools/canvas.js",
+      "bytes": 3097,
+      "sha256": "84c8064c98cbaa1166d32985ef5b233b45c66d99048cbba3e6654e6ddb34b150"
+    },
+    {
+      "source": "ZestSurge/tools/package-lock.json",
+      "file": "SnapLens/Games/ZestSurge/tools/package-lock.json",
+      "bytes": 6309,
+      "sha256": "5e48759bd6231d0afc20e2db5198e0389c3d577d8ecaeced42dd21706989a52e"
+    },
+    {
+      "source": "ZestSurge/tools/package.json",
+      "file": "SnapLens/Games/ZestSurge/tools/package.json",
+      "bytes": 61,
+      "sha256": "ffcb3dd7b0dbebd4c7d4881f08d74a63819aa0d23bca06f52561cf82db4737da"
+    },
+    {
+      "source": "ZestSurge/tools/test.js",
+      "file": "SnapLens/Games/ZestSurge/tools/test.js",
+      "bytes": 6544,
+      "sha256": "aee3cef431e70594a894bbd7b6d8ce15ac4bbb7264a16e2489dd007d86299355"
     }
   ],
-  "updatedAt": "2026-12-24T17:24:45.345Z"
+  "updatedAt": "2026-12-24T17:42:35.503Z"
 }

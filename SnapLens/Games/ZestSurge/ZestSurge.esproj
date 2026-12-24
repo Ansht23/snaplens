@@ -1,0 +1,56 @@
+studioVersion:
+  major: 5
+  minor: 26
+  patch: 0
+  build: 26121504
+  type: Public
+coreVersion: 391
+clientVersion: 14.35
+updateCheckpoint: 114
+sceneId: 5b26e1c7-91c5-4bb3-9d9b-acf030ae626e
+metaInfo:
+  hints:
+    []
+  tags:
+    []
+  lensName: Zest Surge
+  lensDescriptors:
+    - AI_MUTATED
+  lensApplicableContext:
+    - live_camera
+    - reply_camera
+    - video_chat
+  lensApplicability:
+    - Front
+    - Back
+  lensClientCompatibilities:
+    - Mobile
+    - CameraKit
+  platformBundlesEnabled: false
+  allowSuspend: false
+  iconHash: f2de16bf717f0e612fe17ceb0ae3c6d4
+  videoPreviewHash: 0ab64b61d172389ee84436de460c2e4c
+  localizationsHash: ""
+  fromTemplateName: Default
+  fromTemplateUrl: Lens Studio 5.4.0.24110404
+  activationCamera: Front
+  sourceMapEnabled: false
+  shaderCacheInvalidationEnabled: false
+  usingMinClientVersions: false
+  androidMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  iOSMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  documentId: 393d5cc3-5a9a-4fb3-b630-ad2e70dc6137
+  originalDocumentId: 00000000-0000-0000-0000-000000000000
+  packageId: ""
+  packageVersion: ""
+  spkPrivilegeLevel: Generic
+  gluboEnabled: false
+targetPlatform: Snapchat

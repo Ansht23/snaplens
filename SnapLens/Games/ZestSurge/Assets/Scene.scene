@@ -1,0 +1,165 @@
+- !<Scene/5b26e1c7-91c5-4bb3-9d9b-acf030ae626e>
+  PackagePath: ""
+  objects:
+    - !<own> 00000000-0000-0065-0000-000000000064
+    - !<own> f418a0f8-b197-4594-ae54-f8e14acc7e06
+    - !<own> 8a8ab92c-377b-40be-8ee0-d2eaee69f988
+  layers: !<Layers/026ca9e7-8271-4a69-a662-0c69186f8e79>
+    userLayers:
+      []
+  RenderOutput: !<reference> 18848a5e-4b1b-49b1-bc4b-433b5bf4d01e
+  RenderPreviewOutput: !<reference> 18848a5e-4b1b-49b1-bc4b-433b5bf4d01e
+  RenderOverlayOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  PhysicsRootWorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  HiddenInCaptureLayers: 0
+  HiddenInDisplayLayers: 0
+  PrefabPreviewEnvironmentInitialized: false
+  PrefabPreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/00000000-0000-0065-0000-000000000064>
+  PrefabRemaps:
+    []
+  Name: Portrait Camera
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 00000000-0000-0065-0000-000000000065
+- !<Camera/00000000-0000-0065-0000-000000000065>
+  PrefabRemaps:
+    []
+  Name: Camera
+  Enabled: true
+  renderLayer: 1
+  MipmapLevel: 0
+  RenderOrder: 0
+  Size: 20.000000
+  Near: 1.000000
+  Far: 1000.000000
+  Fov: 63.541019
+  ClearColor: !<CameraClearColor>
+    Mode: Color
+    Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  ClearDepth: !<CameraClearDepth>
+    Mode: Value
+    Value: 1.000000
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Aspect: 0.562500
+  CameraType: Orthographic
+  DepthMode: Regular
+  DeviceProperty: All
+  AspectPreset: Custom
+  OitLayers: NoOit
+  RenderTarget: !<reference> 18848a5e-4b1b-49b1-bc4b-433b5bf4d01e
+  DepthStencilRenderTarget: !<reference> 00000000-0000-0000-0000-000000000000
+  MaskTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
+  DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
+- !<ScriptComponent/27cee660-84d4-43e2-9b6f-59c76d21cfaf>
+  PrefabRemaps:
+    []
+  Name: Game
+  Enabled: true
+  ScriptAsset: !<reference> 5292239f-7a9c-429d-b71f-ec8db82fc949
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      material: !<reference.Material> f6b5e0e1-1255-4410-843e-fe8166d7c386
+      camera: !<reference.Camera> 00000000-0000-0065-0000-000000000065
+      font: !<reference.Font> 7f79bbb7-9519-4797-8695-884125eca223
+      hitSound: !<reference.AudioTrackAsset> d0e61688-89a5-4b87-b1d3-89357dee2ca4
+      music: !<reference.AudioTrackAsset> 7932bd61-3b4f-465f-bb2d-2d7cfb6995df
+      leaderboardInfo: !<reference.ScriptComponent> da177da4-f743-4859-ad16-e5aeb867bba2
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/8a8ab92c-377b-40be-8ee0-d2eaee69f988>
+  PrefabRemaps:
+    []
+  Name: LeaderboardInfo
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> da177da4-f743-4859-ad16-e5aeb867bba2
+- !<ScriptComponent/da177da4-f743-4859-ad16-e5aeb867bba2>
+  PrefabRemaps:
+    []
+  Name: LeaderboardInfo
+  Enabled: true
+  ScriptAsset: !<reference> 94192507-4215-4fb7-82da-cb82fe682ee3
+  ScriptInputsDefault:
+    autoInitialize: true
+    userLimit: true
+    scoreLifetimeOption: true
+    scoreOrdering: true
+    customStickerId: true
+    bitmojiModule: true
+    remoteMediaModule: true
+    leaderboardModule: true
+    debugMode: true
+    entriesCount: true
+    scoreToSubmit: true
+    printWarningStatements: true
+    enableTextOnlyWhenLoaded: true
+    disableWhenAllRequiredTagsAreUndefined: true
+    texts: true
+    bitmojis: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      autoInitialize: true
+      leaderboardName: ZestSurgePoints
+      userLimit: 10
+      scoreLifetimeOption: 3
+      leaderboardStartDate: 12/24/2026
+      scoreOrdering: 1
+      customStickerId: ""
+      bitmojiModule: !<reference.BitmojiModule> bc24cc0c-473c-4cf3-b875-6a9b6963eee3
+      remoteMediaModule: !<reference.RemoteMediaModule> 2f268c65-d2ff-44aa-be05-b291a8a4269d
+      leaderboardModule: !<reference.LeaderboardModule> b64949b3-b8e6-4e2f-9ebb-ef25f6f223d5
+      debugMode: 0
+      entriesCount: 10
+      scoreToSubmit: 100
+      printDebugStatements: false
+      printWarningStatements: true
+      enableTextOnlyWhenLoaded: true
+      disableWhenAllRequiredTagsAreUndefined: true
+      texts: !<reference.Text[]>
+        []
+      bitmojis:
+        []
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/f418a0f8-b197-4594-ae54-f8e14acc7e06>
+  PrefabRemaps:
+    []
+  Name: Zest Surge
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 27cee660-84d4-43e2-9b6f-59c76d21cfaf
