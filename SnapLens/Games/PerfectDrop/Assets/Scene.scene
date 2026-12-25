@@ -15,6 +15,58 @@
   HiddenInDisplayLayers: 0
   PrefabPreviewEnvironmentInitialized: false
   PrefabPreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000
+- !<ScriptComponent/290d3022-e321-4ff1-ae4b-bd011dc9ba88>
+  PrefabRemaps:
+    []
+  Name: LeaderboardInfo
+  Enabled: true
+  ScriptAsset: !<reference> 94192507-4215-4fb7-82da-cb82fe682ee3
+  ScriptInputsDefault:
+    autoInitialize: true
+    userLimit: true
+    scoreLifetimeOption: true
+    scoreOrdering: true
+    customStickerId: true
+    bitmojiModule: true
+    remoteMediaModule: true
+    leaderboardModule: true
+    debugMode: true
+    entriesCount: true
+    scoreToSubmit: true
+    printDebugStatements: true
+    printWarningStatements: true
+    enableTextOnlyWhenLoaded: true
+    disableWhenAllRequiredTagsAreUndefined: true
+    texts: true
+    bitmojis: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      autoInitialize: true
+      leaderboardName: CandyCatch
+      userLimit: 10
+      scoreLifetimeOption: 3
+      leaderboardStartDate: 12/22/2026
+      scoreOrdering: 1
+      customStickerId: ""
+      bitmojiModule: !<reference.BitmojiModule> bc24cc0c-473c-4cf3-b875-6a9b6963eee3
+      remoteMediaModule: !<reference.RemoteMediaModule> 2f268c65-d2ff-44aa-be05-b291a8a4269d
+      leaderboardModule: !<reference.LeaderboardModule> b64949b3-b8e6-4e2f-9ebb-ef25f6f223d5
+      debugMode: 0
+      entriesCount: 10
+      scoreToSubmit: 100
+      printDebugStatements: true
+      printWarningStatements: true
+      enableTextOnlyWhenLoaded: true
+      disableWhenAllRequiredTagsAreUndefined: true
+      texts: !<reference.Text[]>
+        []
+      bitmojis:
+        []
+  ScriptTypes:
+    "":
+      {}
 - !<ScriptComponent/2dbb8e92-05eb-4165-ad56-f59f7524f3b9>
   PrefabRemaps:
     []
@@ -22,7 +74,7 @@
   Enabled: true
   ScriptAsset: !<reference> d9652748-f119-4067-a7f2-ffd1d21b6d42
   ScriptInputsDefault:
-    {}
+    biteSound: true
   ScriptTypesDefault:
     {}
   ScriptInputs:
@@ -111,54 +163,3 @@
     []
   Components:
     - !<own> 290d3022-e321-4ff1-ae4b-bd011dc9ba88
-- !<ScriptComponent/290d3022-e321-4ff1-ae4b-bd011dc9ba88>
-  PrefabRemaps:
-    []
-  Name: LeaderboardInfo
-  Enabled: true
-  ScriptAsset: !<reference> 94192507-4215-4fb7-82da-cb82fe682ee3
-  ScriptInputsDefault:
-    autoInitialize: true
-    userLimit: true
-    scoreLifetimeOption: true
-    scoreOrdering: true
-    customStickerId: true
-    bitmojiModule: true
-    remoteMediaModule: true
-    leaderboardModule: true
-    debugMode: true
-    entriesCount: true
-    scoreToSubmit: true
-    printDebugStatements: true
-    printWarningStatements: true
-    enableTextOnlyWhenLoaded: true
-    disableWhenAllRequiredTagsAreUndefined: true
-    bitmojis: true
-  ScriptTypesDefault:
-    {}
-  ScriptInputs:
-    "":
-      autoInitialize: true
-      leaderboardName: CandyCatch
-      userLimit: 10
-      scoreLifetimeOption: 3
-      leaderboardStartDate: 12/22/2026
-      scoreOrdering: 1
-      customStickerId: ""
-      bitmojiModule: !<reference.BitmojiModule> bc24cc0c-473c-4cf3-b875-6a9b6963eee3
-      remoteMediaModule: !<reference.RemoteMediaModule> 2f268c65-d2ff-44aa-be05-b291a8a4269d
-      leaderboardModule: !<reference.LeaderboardModule> b64949b3-b8e6-4e2f-9ebb-ef25f6f223d5
-      debugMode: 0
-      entriesCount: 10
-      scoreToSubmit: 100
-      printDebugStatements: true
-      printWarningStatements: true
-      enableTextOnlyWhenLoaded: true
-      disableWhenAllRequiredTagsAreUndefined: true
-      texts:
-        []
-      bitmojis:
-        []
-  ScriptTypes:
-    "":
-      {}
