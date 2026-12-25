@@ -6,7 +6,7 @@ For Lens+ exclusivity, review the [Lens+ terms and enrollment instructions](http
 
 ## Listing copy
 
-Hold to fire and drag to aim. Blast asteroids before they reach your ship. Grab a six-second shield or double your points. How many waves can you survive?
+Hold to fire and drag to aim. Blast asteroids before they reach your ship. Pick up a shield or double your points for 10 seconds. How many waves can you survive?
 
 ## Final checks
 

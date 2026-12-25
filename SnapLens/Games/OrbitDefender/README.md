@@ -14,7 +14,11 @@ The pips above each asteroid show its remaining armor. Only the final shot score
 | 2 | 20 | 40 |
 | 3 | 30 | 60 |
 
-Shoot the floating gold coin to activate double points for 6 seconds. A gold laser and countdown mark the bonus. The score multiplier applies at destruction. Shoot the green shield to block all collisions for six seconds. Shield blocks give no points. Pickups rotate every 11 seconds. Missing one costs nothing. Waves last 15 seconds. Speed rises by 8 percentage points after each group of four waves, up to 132% on wave 17. Score has no effect on speed.
+Shoot the floating gold coin for 10 seconds of double points or the green shield for 10 seconds of protection. Shield blocks give no points. Pickups alternate every 11 seconds. If you collect one late, both can be active together. Their countdowns appear on either side of the score.
+
+Waves last 15 seconds. Base speed rises by 8 percentage points every four waves, reaching 132% on wave 17.
+
+**Above 5,000 points**, all asteroids move 20% faster, including those already in flight. The interval between spawns shortens by 10%. Every third spawn brings a second asteroid from the opposite side if there is room. The field holds up to nine asteroids. The increase happens once per run, and starting over restores the original pace.
 
 ## Publishing
 
@@ -22,7 +26,7 @@ This is the Lens+ candidate. The project has a dedicated Snapchat leaderboard na
 
 Suggested description
 
-Three hearts. A meteor storm. Hold to blast the rocks and shoot the gold coin for six seconds of double points. How long can you protect your orbit?
+Three hearts. A meteor storm. Hold to blast the rocks and shoot the gold coin for 10 seconds of double points. How long can you protect your orbit?
 
 ## Files
 

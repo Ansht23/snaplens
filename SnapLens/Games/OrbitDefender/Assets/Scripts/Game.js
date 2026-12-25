@@ -418,7 +418,6 @@ var bubble=paint('Deflector',root,157,function(P,B,O,L){
 var boostPanel=paint('Power time',root,213,function(P,B){
     B(0,'ffc837',-43,-16,86,32,16);
 });
-place(boostPanel,112,161);
 label('powerTime',boostPanel,0,0,16,ink,'',217);
 var waveText=node('Wave');place(waveText,-112,161);
 label('wave',waveText,0,0,14,accent,'',216);
@@ -479,9 +478,12 @@ function draw(){
     if(bonus)place(coin.enabled?coin:guard,bonus.x,bonus.y,1+.07*Math.sin(clock*9));
     bubble.enabled=play&&g.shield>0;place(bubble,0,pivot,1+.02*Math.sin(8*clock)+g.guardFlash*.57);
     guardTime.enabled=bubble.enabled;
-    say('guardTime','SHIELD  '+Math.ceil(g.shield-1e-8)+'s');
+    say('guardTime','SHIELD '+Math.ceil(g.shield-1e-8)+'s');
     var boost=g.boost>0;
-    waveText.enabled=play;say('wave','WAVE '+g.wave);
+    // A late pickup can overlap the next one. Keep both timers visible.
+    var both=boost&&g.shield>0;
+    place(boostPanel,both?-112:112,161);
+    waveText.enabled=play&&!both;say('wave','WAVE '+g.wave);
     boostPanel.enabled=play&&boost;say('powerTime','2x   '+Math.ceil(g.boost-1e-8)+'s');
     if(play)place(scorePanel,0,161,.74+.07*clamp(1-(clock-lastHit)*6));
     say('action',over?'PLAY AGAIN':'HOLD TO FIRE');

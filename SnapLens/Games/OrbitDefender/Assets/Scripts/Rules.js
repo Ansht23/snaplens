@@ -1,9 +1,10 @@
 //@component
 // All angles are clockwise radians from vertical. The protected sector is below.
 var limit=Math.PI/3,origin=635,maxRocks=9,period=.172;
-// Four 15-second waves at each speed. No speed changes on score or pickup.
+// Four 15-second waves per step, plus one fixed increase above 5,000.
+var hardThreshold=5000,powerDuration=10;
 function level(wave){return Math.max(0,Math.min(4,Math.floor((wave-1)/4)));}
-function speedFactor(wave){return 1+.08*level(wave);}
+function speedFactor(wave,score){return (1+.08*level(wave))*(score>hardThreshold?1.2:1);}
 exports.speedFactor=speedFactor;
 function bound(v,a,b){return Math.min(b,Math.max(a,v));}
 function entry(a,r){
@@ -24,7 +25,7 @@ Run.prototype.add=function(a,hp,distance,speed){
 Run.prototype.round=function(){
     this.state='play';this.t=0;this.rocks=[];this.lives=3;this.kills=0;
     this.score=0;this.dir=0;this.hold=false;this.cooldown=0;this.shot=0;this.beam=0;
-    this.damage=0;this.events=[];this.next=.93;this.wave=1;this.spawned=0;
+    this.damage=0;this.events=[];this.next=.93;this.wave=1;this.spawned=0;this.hardSpawns=0;
     this.power=null;this.boost=0;this.shield=0;this.nextPower=3.75;
     this.powerIndex=0;this.guardFlash=0;
     this.add(0,1,317,61);this.add(-.46,2,267,44);this.add(.63,3,207,32);
@@ -60,7 +61,7 @@ Run.prototype.fire=function(){
         if(along>0&&Math.abs(across)<=26){
             var front=along-Math.sqrt(26*26-across*across);
             if(front<dist){
-                this.power=null;this[p.kind]=6;this.length=front+12;
+                this.power=null;this[p.kind]=powerDuration;this.length=front+12;
                 this.events.push({kind:'power',bonus:p.kind,x:p.x,y:p.y});return;
             }
         }
@@ -78,12 +79,18 @@ Run.prototype.fire=function(){
     }
     this.events.push(event);
 };
-Run.prototype.spawn=function(){
-    var k=level(this.wave)/4,a,tries=0,crowded;
+Run.prototype.spawnRock=function(k,partner){
+    if(this.rocks.length>=maxRocks)return;
+    var a,tries=0,crowded;
     do{
         crowded=false;
-        // Mix high entries with lateral attacks across the entire upper arc.
-        a=(2*this.random()-1)*(this.random()<.42 ? .38 : limit);
+        if(partner===undefined){
+            a=(2*this.random()-1)*(this.random()<.42 ? .38 : limit);
+        }else{
+            // The partner arrives from the opposite side of the ship.
+            var inner=Math.max(0,.60-Math.abs(partner));
+            a=(partner<0?1:-1)*(inner+(limit-inner)*this.random());
+        }
         for(var i=0;i<this.rocks.length;i++){
             if(Math.abs(a-this.rocks[i].a)<.26){crowded=true;break;}
         }
@@ -93,7 +100,16 @@ Run.prototype.spawn=function(){
     var speed=30*(1.08-this.random()*.16)*(1.12-.08*hp);
     this.add(a,hp,range,speed*Math.pow(range/165,.84));
     this.spawned++;
-    this.next+=.96-.16*k+this.random()*.12;
+    return a;
+};
+Run.prototype.spawn=function(){
+    var k=level(this.wave)/4,hard=this.score>hardThreshold;
+    var first=this.spawnRock(k);
+    if(hard&&first!==undefined){
+        this.hardSpawns++;
+        if(this.hardSpawns%3===0)this.spawnRock(k,first);
+    }
+    this.next+=(.96-.16*k+this.random()*.12)*(hard ? .90 : 1);
 };
 Run.prototype.tick=function(dt){
     if(this.state==='aim')return;
@@ -114,7 +130,7 @@ Run.prototype.tick=function(dt){
     }
     this.wave=1+Math.floor((this.t+1e-8)/15);this.next-=dt;
     if(this.next<=0)this.spawn();
-    var speedScale=speedFactor(this.wave);
+    var speedScale=speedFactor(this.wave,this.score);
     for(var i=this.rocks.length-1;i>=0;i--){
         var r=this.rocks[i];r.range-=r.speed*speedScale*dt;r.age+=dt;r.flash=Math.max(0,r.flash-dt);
         if(this.shield>0&&r.range<=r.r+47){

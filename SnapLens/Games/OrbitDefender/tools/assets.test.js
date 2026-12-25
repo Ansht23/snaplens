@@ -84,3 +84,24 @@ test('demo pointer events start, track, and release the laser on a tall screen',
  surface.onpointerdown(at(0,300));surface.onpointermove(at(-100,635));
  assert.equal(game.dir,-Math.PI/3);surface.onpointerup(at(-100,441));assert(!game.hold);
 });
+
+test('late pickup leaves two readable countdowns, then restores the wave label',()=>{
+ const vm=require('node:vm');
+ const code=fs.readFileSync(path.join(base,'PlayOffline.html'),'utf8').split('<script>')[1].split('canvas.onpointerdown')[0];
+ const {g,step,visuals}=vm.runInNewContext(code+';({g:api.game,step,visuals})',{
+  document:{querySelector:()=>({getContext(){}})},Path2D:class{moveTo(){} lineTo(){} closePath(){}}
+ });
+ const text=name=>visuals.find(c=>c.type==='Component.Text'&&c.o.name===name);
+ const coin=text('powerTime'),guard=text('guardTime'),wave=text('wave');
+ g.round();g.next=Infinity;g.rocks=[];g.nextPower=.1;
+ const collect=()=>{g.press(g.power.x,g.power.y);g.release();step(0);};
+ for(let i=0;i<41;i++)step(.1);
+ collect();assert.match(coin.text,/10s$/);
+ for(let i=0;i<71;i++)step(.1);
+ collect();assert.match(guard.text,/10s$/);assert.match(coin.text,/3s$/);
+ assert(guard.o.parent.enabled&&coin.o.parent.enabled);
+ assert(coin.o.parent.x<0&&guard.o.parent.x>0);
+ assert.equal(wave.o.parent.enabled,false);
+ for(let i=0;i<29;i++)step(.1);
+ assert(!coin.o.parent.enabled&&guard.o.parent.enabled&&wave.o.parent.enabled);
+});

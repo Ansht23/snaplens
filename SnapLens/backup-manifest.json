@@ -1,7 +1,7 @@
 {
   "createdAt": "2026-12-24T05:04:59.851Z",
   "projectCount": 29,
-  "bytes": 120286911,
+  "bytes": 120291949,
   "files": [
     {
       "source": "MangoMania/Assets/Audio/boundary.wav",
@@ -4584,8 +4584,8 @@
     {
       "source": "OrbitDefender/Assets/Scripts/Game.js",
       "file": "SnapLens/Games/OrbitDefender/Assets/Scripts/Game.js",
-      "bytes": 22352,
-      "sha256": "d9d61180acab342e794b88e106b3ee959dcf69a0dca4478dad8eb5c9f6834cdb"
+      "bytes": 22477,
+      "sha256": "f8f47982aff46c5b790ebd501ca6f235e8b970732641410d6e9f206f88353277"
     },
     {
       "source": "OrbitDefender/Assets/Scripts/Game.js.meta",
@@ -4596,8 +4596,8 @@
     {
       "source": "OrbitDefender/Assets/Scripts/Rules.js",
       "file": "SnapLens/Games/OrbitDefender/Assets/Scripts/Rules.js",
-      "bytes": 5911,
-      "sha256": "a135f12722746b96a7b1cfe6eddcf629043feca877559dec060bf7c0bb0638e4"
+      "bytes": 6524,
+      "sha256": "307bf6a96de881ecde1ef4ac9e7566819f625847523abfaebcced7399632fedd"
     },
     {
       "source": "OrbitDefender/Assets/Scripts/Rules.js.meta",
@@ -4638,8 +4638,8 @@
     {
       "source": "OrbitDefender/PlayOffline.html",
       "file": "SnapLens/Games/OrbitDefender/PlayOffline.html",
-      "bytes": 335403,
-      "sha256": "d5832ec4f8f8dcb204709910a5d28feddf5ba02e7182a8a9950e5ce257da8408"
+      "bytes": 336141,
+      "sha256": "764b1b283c8694934015e5b1e1a3fc72a288e7ccfdefdcfd513bdde55dcead7c"
     },
     {
       "source": "OrbitDefender/preview.mp4",
@@ -4692,14 +4692,14 @@
     {
       "source": "OrbitDefender/publishing/Submission.md",
       "file": "SnapLens/Games/OrbitDefender/publishing/Submission.md",
-      "bytes": 1513,
-      "sha256": "55c14043e8976f2e54a989333c56a0fb791d9611c132d5f2c00616474c34251d"
+      "bytes": 1520,
+      "sha256": "1e132a8a3f51d438e0dcedf39e4ec8142a39f7dc14e36c3302a9efbb56e13676"
     },
     {
       "source": "OrbitDefender/README.md",
       "file": "SnapLens/Games/OrbitDefender/README.md",
-      "bytes": 2305,
-      "sha256": "8ebcc1c097c954cf9d42f51fa56d97e6250c148fa9448bb115cda5df2568be77"
+      "bytes": 2580,
+      "sha256": "b5164ad7dad8ec8e9aa4c49149d6700318a6b57a3b6eb319bdda575026b98c54"
     },
     {
       "source": "OrbitDefender/THIRD_PARTY_LICENSES.md",
@@ -4710,15 +4710,15 @@
     {
       "source": "OrbitDefender/tools/assets.test.js",
       "file": "SnapLens/Games/OrbitDefender/tools/assets.test.js",
-      "bytes": 6593,
-      "sha256": "f7800b8d66f15929cb1f6f299a0292e484c9930b3ab93de1745f1a3901bb63fb"
+      "bytes": 7745,
+      "sha256": "b2329d643af04786358c67deaa7a3ec39cc48304d27c6dfbc71368f98613d59e"
     },
     {
       "source": "OrbitDefender/tools/rules.test.js",
       "file": "SnapLens/Games/OrbitDefender/tools/rules.test.js",
-      "bytes": 7568,
-      "sha256": "470fa8ea54ae5218f314936a4007358d526f6173a6290840533a090c65c50096"
+      "bytes": 9696,
+      "sha256": "2bf440adde19645b59aa74dc219ca0517c2e61aa4b690d445b9b16bd2d5bd220"
     }
   ],
-  "updatedAt": "2026-12-25T06:28:06.508Z"
+  "updatedAt": "2026-12-25T09:55:22.378Z"
 }
