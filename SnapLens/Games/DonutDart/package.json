@@ -1,0 +1,7 @@
+{
+  "name": "donutdart",
+  "private": true,
+  "scripts": {
+    "test": "node --test tools/assets.test.js tools/rules.test.js"
+  }
+}

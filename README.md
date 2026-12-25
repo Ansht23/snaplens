@@ -9,3 +9,5 @@ These snapshots come from saved local projects. The owner confirmed publication 
 [Zest Surge](SnapLens/Games/ZestSurge) includes its corrected 320 x 320 icon and gameplay preview. Snapchat publication is unconfirmed.
 
 Original project license notices are retained. Supplied reaction images and third-party characters retain their respective owners' rights; this repository grants no additional rights to those assets.
+
+[Donut Dart](SnapLens/Games/DonutDart) is the standard release. [Orbit Defender](SnapLens/Games/OrbitDefender) is the Lens+ candidate. Both projects include standalone browser demos, preview videos, 320 x 320 icons, tests and submission notes. Live Snapchat verification and submission are pending.

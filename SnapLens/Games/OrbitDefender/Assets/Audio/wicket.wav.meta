@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/eb74c24b-04f8-4385-a79b-faec87dd5daa>
+  ImportedAssetIds:
+    FileAudioTrack: !<reference> 1d19c3d9-fc2e-4728-b4d8-50ce08066f6e
+  ImporterName: FileAudioTrackImporter
+  PrimaryAsset: !<reference> 1d19c3d9-fc2e-4728-b4d8-50ce08066f6e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
