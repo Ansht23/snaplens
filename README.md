@@ -13,3 +13,5 @@ Original project license notices are retained. Supplied reaction images and thir
 [Donut Dart](SnapLens/Games/DonutDart) is the standard release. [Orbit Defender](SnapLens/Games/OrbitDefender) is the Lens+ candidate. Both projects include standalone browser demos, preview videos, 320 x 320 icons, tests and submission notes. Live Snapchat verification and submission are pending.
 
 [My Life Partner](SnapLens/Normal/My%20Life%20Partner) is a Cupid-themed lens. Open `WhoWillBeMyLifePartner.esproj` in Lens Studio 5.26 and tap the screen or start recording to spin the eight reels. The folder includes the [icon](SnapLens/Normal/My%20Life%20Partner/icon.png) and [video preview](SnapLens/Normal/My%20Life%20Partner/preview.mp4).
+
+[Javelin Challenge](SnapLens/Games/JavelinChallenge) includes the Lens Studio project, a personal-best challenge, native leaderboard, Lens+ trials, [offline practice](SnapLens/Games/JavelinChallenge/PlayOffline.html) and [gameplay preview](SnapLens/Games/JavelinChallenge/preview.mp4).

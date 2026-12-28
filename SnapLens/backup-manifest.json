@@ -1,7 +1,7 @@
 {
   "createdAt": "2026-12-24T05:04:59.851Z",
-  "projectCount": 30,
-  "bytes": 123546995,
+  "projectCount": 31,
+  "bytes": 125176769,
   "files": [
     {
       "source": "MangoMania/Assets/Audio/boundary.wav",
@@ -4796,7 +4796,277 @@
       "file": "SnapLens/Normal/My Life Partner/preview.mp4",
       "bytes": 1328077,
       "sha256": "0ecbaa6714112803aa11af5e7ab95d68d32d7aa91d9f81f2176eab304b6b84fb"
+    },
+    {
+      "source": "JavelinChallenge/.gitattributes",
+      "file": "SnapLens/Games/JavelinChallenge/.gitattributes",
+      "bytes": 26535,
+      "sha256": "0648e9b7c7acb831e07b1d75cc2726d4c1df79713d1c3515221736efdcf492cc"
+    },
+    {
+      "source": "JavelinChallenge/.gitignore",
+      "file": "SnapLens/Games/JavelinChallenge/.gitignore",
+      "bytes": 688,
+      "sha256": "107a9fdfeea8be809203e470f3f903764a401fe5222c10de069a74c27ab43e11"
+    },
+    {
+      "source": "JavelinChallenge/AGENTS.md",
+      "file": "SnapLens/Games/JavelinChallenge/AGENTS.md",
+      "bytes": 6691,
+      "sha256": "81e3eb7186497252cbbd0fd009abb8d572ee1cf44bdfeb56eb8583049216badd"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Audio/impact.wav",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Audio/impact.wav",
+      "bytes": 37088,
+      "sha256": "ca284349f0e3065686361cacfa1434ee6a3e0fbd86b7826f5c389c35451ed2c3"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Audio/impact.wav.meta",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Audio/impact.wav.meta",
+      "bytes": 496,
+      "sha256": "35a2f312ac9731a440c3cbf189048b2470cb58eb14cb4dad7e2f4a999513b209"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Audio/launch.wav",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Audio/launch.wav",
+      "bytes": 45026,
+      "sha256": "757cc1a6636c625b92b1c8683eddd67e29c7b72673df7e9ca31167d6bbf105e8"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Audio/launch.wav.meta",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Audio/launch.wav.meta",
+      "bytes": 496,
+      "sha256": "7500a5ac2972e564c1fa9ff1a0ec2cdd06dd2b8942ab025ed56940b3036912a5"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Audio/lock.wav",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Audio/lock.wav",
+      "bytes": 10186,
+      "sha256": "1d81b8817e6b50968745c460585013b93386c3f55250e1b4c78a3994c41060e3"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Audio/lock.wav.meta",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Audio/lock.wav.meta",
+      "bytes": 496,
+      "sha256": "0c8a3984fa6091f5d9c593e9f7524e9e359c01868aa163e3ee759e3c69f3ba99"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Audio/record.wav",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Audio/record.wav",
+      "bytes": 57374,
+      "sha256": "5cc1e7a188ca78f224fd6353b35c47d9786c71741eba0a2696f87418d6d8eb90"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Audio/record.wav.meta",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Audio/record.wav.meta",
+      "bytes": 496,
+      "sha256": "d47fc3fa9621454b30cfeabfcecd4d26f6518c0f8385dc5fad24397ebf0ffb36"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Device Camera Texture.deviceCameraTexture",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Device Camera Texture.deviceCameraTexture",
+      "bytes": 80,
+      "sha256": "7c3581713cfb449c79acad65e208185569621342604f6213a2f2038a11410948"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Device Camera Texture.deviceCameraTexture.meta",
+      "bytes": 574,
+      "sha256": "389023e16c905f5276039f200b782025888d9da112e52d2effe1a1d33fa1e625"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Draw.js",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Draw.js",
+      "bytes": 9391,
+      "sha256": "4ccdad2759d0272f4b7fdf024204c42c3e100a8762570c5f62096f0fe31fff90"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Draw.js.meta",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Draw.js.meta",
+      "bytes": 1215,
+      "sha256": "293d379cb104fec3ec5d8414cd2fa3ff2856335d34acece7ef798df64fd9e21b"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Fonts/Arcade.ttf",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Fonts/Arcade.ttf",
+      "bytes": 159184,
+      "sha256": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Fonts/Arcade.ttf.meta",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Fonts/Arcade.ttf.meta",
+      "bytes": 1460,
+      "sha256": "309043f1844a5464814233945e2337dbc1729555daa5e4d8aed78d2404d33460"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Fonts/OFL.txt",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Fonts/OFL.txt",
+      "bytes": 4388,
+      "sha256": "5c9e7eee5c6b25f4b05b8d53b2e470ea4962f9ced742d044a98f7d95d1375bab"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Fonts/OFL.txt.meta",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Fonts/OFL.txt.meta",
+      "bytes": 484,
+      "sha256": "af83c9f899ccfc0c7236efc021d056e2676f35ac32ee33654e4a59a50d7b85e6"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Game.js",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Game.js",
+      "bytes": 4607,
+      "sha256": "c3af09053f449974c04c9ebf2f9687e720285ea39b1450c23343cba922c06df2"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Game.js.meta",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Game.js.meta",
+      "bytes": 1215,
+      "sha256": "80b46827a06d86ef9613835c25b5c63504cd835ef2a8f0cc40df1e11bb5d944d"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Javelin.js",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Javelin.js",
+      "bytes": 6977,
+      "sha256": "b636be24fc3d1519a69ce4a8bd75d573a99b1bc2905567bf9a31e2d1c5bf57cb"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Javelin.js.meta",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Javelin.js.meta",
+      "bytes": 2118,
+      "sha256": "9b5551abb1ffd0d39794b5d7ba26a1f8a4859da432ac4d624b9d1a5c5655c069"
+    },
+    {
+      "source": "JavelinChallenge/Assets/LensPlus.remoteServiceModule",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/LensPlus.remoteServiceModule",
+      "bytes": 130,
+      "sha256": "e5d075c9541a434ef5158d4b7ab287df0193aeebb091d94d3c9dec576c693d13"
+    },
+    {
+      "source": "JavelinChallenge/Assets/LensPlus.remoteServiceModule.meta",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/LensPlus.remoteServiceModule.meta",
+      "bytes": 506,
+      "sha256": "d47b637628156120a1821255a984ee63822ed256e348597c8d6d4d2730448015"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Materials/Arcade.graphShader",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Materials/Arcade.graphShader",
+      "bytes": 7675,
+      "sha256": "c114172c67eab27d4882469a5e9234039d448a4338afe1d793c329c08e061c88"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Materials/Arcade.graphShader.meta",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Materials/Arcade.graphShader.meta",
+      "bytes": 494,
+      "sha256": "f4d6f43a931313d7a842515fb57c016f2b16e1188b94f67841a9b6cfc12c32f0"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Materials/Arcade.mat",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Materials/Arcade.mat",
+      "bytes": 2909,
+      "sha256": "e98a13c3cbe9fcd07ac6a70333596c83e0c308b8ca2ee4e18797b01fb5f777c5"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Materials/Arcade.mat.meta",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Materials/Arcade.mat.meta",
+      "bytes": 484,
+      "sha256": "9f07444ac7917d9c6b145d8d0a6345ddb62105b577b0c9ab86bd7c0005a02248"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Render Target.renderTarget",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Render Target.renderTarget",
+      "bytes": 607,
+      "sha256": "46b96024c16ade993639324adc66fde5cc29e208e7449d95e911bbc52916a468"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Render Target.renderTarget.meta",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Render Target.renderTarget.meta",
+      "bytes": 492,
+      "sha256": "2f137835b09f375cbdb6e8adf16c5843d6982fbb381a8edddd83f894c2be138f"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Scene.scene",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Scene.scene",
+      "bytes": 3683,
+      "sha256": "3a3b8297d139efb3f3ea37290fd79adc8568358d8e870ef8d482d3b38b532f4b"
+    },
+    {
+      "source": "JavelinChallenge/Assets/Scene.scene.meta",
+      "file": "SnapLens/Games/JavelinChallenge/Assets/Scene.scene.meta",
+      "bytes": 478,
+      "sha256": "eb7d036048087b89dc504ab8d601ce28915819f2ed7633eb1d3c736bae86531c"
+    },
+    {
+      "source": "JavelinChallenge/CLAUDE.md",
+      "file": "SnapLens/Games/JavelinChallenge/CLAUDE.md",
+      "bytes": 11,
+      "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
+    },
+    {
+      "source": "JavelinChallenge/JavelinChallenge.esproj",
+      "file": "SnapLens/Games/JavelinChallenge/JavelinChallenge.esproj",
+      "bytes": 1217,
+      "sha256": "e8275236a02ee5b109b7043234759ad3ee6707416abbccdf47a5f7bb53b0ff7b"
+    },
+    {
+      "source": "JavelinChallenge/Packages/LeaderboardInfo.lsc",
+      "file": "SnapLens/Games/JavelinChallenge/Packages/LeaderboardInfo.lsc",
+      "bytes": 42144,
+      "sha256": "2c2a72e535cfd0552a0b16e8d28f9364c28ee6eb5cb23037041cce4d1b117019"
+    },
+    {
+      "source": "JavelinChallenge/Packages/LeaderboardInfo.lsc.meta",
+      "file": "SnapLens/Games/JavelinChallenge/Packages/LeaderboardInfo.lsc.meta",
+      "bytes": 444,
+      "sha256": "d4cc5c145cefe8035d9907c4c67d3b883e41448179f2d9e3604e667eefe120d4"
+    },
+    {
+      "source": "JavelinChallenge/PlayOffline.html",
+      "file": "SnapLens/Games/JavelinChallenge/PlayOffline.html",
+      "bytes": 228081,
+      "sha256": "c008187a43324e3a9cf2dd880d98b0fc9e419ea4ad0dc05e71ec83625410b9a3"
+    },
+    {
+      "source": "JavelinChallenge/README.txt",
+      "file": "SnapLens/Games/JavelinChallenge/README.txt",
+      "bytes": 2224,
+      "sha256": "1e2050a987eeea9d793e167d73ff40ad3b14b69e96cecf42c20d85086000589b"
+    },
+    {
+      "source": "JavelinChallenge/THIRD_PARTY_LICENSES.md",
+      "file": "SnapLens/Games/JavelinChallenge/THIRD_PARTY_LICENSES.md",
+      "bytes": 3555,
+      "sha256": "18c5e2cd28c553cee12feb7f14e32622bf966832ebe07227c0dbe3c06cdc72a9"
+    },
+    {
+      "source": "JavelinChallenge/icon.png",
+      "file": "SnapLens/Games/JavelinChallenge/icon.png",
+      "bytes": 410648,
+      "sha256": "bbe31c67d62e87e03deab51b9d874f9cad86a56698f1fee87a30e769806fd152"
+    },
+    {
+      "source": "JavelinChallenge/preview.mp4",
+      "file": "SnapLens/Games/JavelinChallenge/preview.mp4",
+      "bytes": 535074,
+      "sha256": "ea35ff0191b68bd4bdf4b9467259b0d09fe4fe9ced976f3640ffe36c1642f68d"
+    },
+    {
+      "source": "JavelinChallenge/publishing/Submission.txt",
+      "file": "SnapLens/Games/JavelinChallenge/publishing/Submission.txt",
+      "bytes": 1446,
+      "sha256": "52752ea88fbe5c9bb143e06f87f78fe7617480e8b2e6a9d3cff80a8b19e5f088"
+    },
+    {
+      "source": "JavelinChallenge/tools/preview.cjs",
+      "file": "SnapLens/Games/JavelinChallenge/tools/preview.cjs",
+      "bytes": 4012,
+      "sha256": "3286f2bed1f5b3d887d06c9d138d542027601ff5605f57cfafc80985053c4ce5"
+    },
+    {
+      "source": "JavelinChallenge/tools/test.cjs",
+      "file": "SnapLens/Games/JavelinChallenge/tools/test.cjs",
+      "bytes": 6195,
+      "sha256": "f85f97c25e529b9c893a0cdd13b392bfbf05d10a6512849bd25b88314a066b75"
     }
   ],
-  "updatedAt": "2026-12-27T06:32:24.070Z"
+  "updatedAt": "2026-12-28T06:45:16.036Z"
 }

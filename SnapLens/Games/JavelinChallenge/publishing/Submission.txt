@@ -1,0 +1,28 @@
+Javelin Challenge
+
+Suggested listing
+Tap to lock your angle, then tap again for power. Beat your personal best
+and Snap your score to a friend. Three free throws a day, unlimited with Lens+.
+
+Suggested tags
+javelin, athletics, sports, throw, timing, track and field, challenge, leaderboard
+
+Submission settings
+Use Game as the category and Public visibility. Keep the Lens+ module attached.
+Select icon.png (320 x 320) and preview.mp4 (720 x 1280) from the project root.
+Use Upload Video With Lens so the game is applied only once. The video shows a
+timed double hit rendered with the shared game code and original sound effects.
+Confirm the first frame, circular icon crop and video in Project Info.
+Review the signed-in creator profile and the Lens Studio validation report.
+
+Device QA
+Check both iOS and Android. Verify touch alignment, safe areas, audio and the
+leaderboard. A device push may allow unlimited plays before Exclusive status.
+After Snap marks the game Exclusive, check a free account across three throws,
+close and reopen, dismiss and retry the offer, and check unlimited access with
+Lens+. Compare two opted-in friends' scores in the native panel. Scores are cm.
+
+Local checks completed
+Game logic, trial rollover, simulated payment responses, best-only submissions,
+panel request and failure handling, and perfect timing at 30, 60 and 120 fps.
+Live eligibility, payments, friends' rankings and Snap review remain unverified.
