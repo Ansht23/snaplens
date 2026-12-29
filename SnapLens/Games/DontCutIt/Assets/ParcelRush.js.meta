@@ -1,0 +1,191 @@
+- !<AssetImportMetadata/3465df44-f7c1-483e-bb99-8f0440de7d09>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 399d2ff1-8839-4d4b-b5ee-53df1b317478
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 399d2ff1-8839-4d4b-b5ee-53df1b317478
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> f70ff725-ec7b-4d5e-8187-220c3772646c
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/f70ff725-ec7b-4d5e-8187-220c3772646c>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: a59f59cd-7839-43f0-998e-df73d0c50454
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    again: false
+    badTape: false
+    bandit: false
+    beat: false
+    best: false
+    blade: false
+    bonus: false
+    buzz: false
+    car: false
+    closeCard: false
+    dark: false
+    duck: false
+    duel: false
+    full: false
+    gem: false
+    green: false
+    heart: false
+    help: false
+    leaderboard: false
+    lost: false
+    n0: false
+    n1: false
+    n2: false
+    n3: false
+    n4: false
+    n5: false
+    n6: false
+    n7: false
+    n8: false
+    n9: false
+    nice: false
+    offline: false
+    oops: false
+    pad: false
+    parcel: false
+    pauseBtn: false
+    paused: false
+    play: false
+    publishScore: false
+    ranking: false
+    red: false
+    resume: false
+    safeTape: false
+    seam: false
+    sendHint: false
+    shop: false
+    snip: false
+    results: false
+    ink0: false
+    ink1: false
+    ink2: false
+    ink3: false
+    ink4: false
+    ink5: false
+    ink6: false
+    ink7: false
+    ink8: false
+    ink9: false
+    postNow: false
+    sent: false
+    sending: false
+    retryPost: false
+    zeroRun: false
+    unavailable: false
+    personalBest: false
+    tiedBest: false
+    bestGap: false
+    spriteMat: false
+    stolen: false
+    teddy: false
+    ten: false
+    title: false
+    twenty: false
+    waiting: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - leaderboard: !<reference.LeaderboardModule> 00000000-0000-0000-0000-000000000000
+      buzz: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      snip: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      publishScore: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      waiting: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      offline: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      closeCard: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      sendHint: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      beat: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      duel: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ranking: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      again: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      badTape: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      bandit: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      best: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      blade: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      bonus: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      car: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      dark: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      duck: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      full: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      gem: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      green: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      heart: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      help: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      lost: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      n0: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      n1: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      n2: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      n3: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      n4: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      n5: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      n6: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      n7: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      n8: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      n9: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      nice: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      oops: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      pad: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      parcel: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      pauseBtn: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      paused: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      play: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      red: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      resume: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      safeTape: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      seam: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      shop: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      stolen: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      teddy: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ten: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      title: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      twenty: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      results: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink0: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink1: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink2: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink3: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink4: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink5: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink6: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink7: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink8: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink9: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      postNow: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      sent: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      sending: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      retryPost: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      zeroRun: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      unavailable: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      personalBest: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      tiedBest: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      bestGap: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      spriteMat: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

@@ -15,3 +15,5 @@ Original project license notices are retained. Supplied reaction images and thir
 [My Life Partner](SnapLens/Normal/My%20Life%20Partner) is a Cupid-themed lens. Open `WhoWillBeMyLifePartner.esproj` in Lens Studio 5.26 and tap the screen or start recording to spin the eight reels. The folder includes the [icon](SnapLens/Normal/My%20Life%20Partner/icon.png) and [video preview](SnapLens/Normal/My%20Life%20Partner/preview.mp4).
 
 [Javelin Challenge](SnapLens/Games/JavelinChallenge) includes the Lens Studio project, a personal-best challenge, native leaderboard, Lens+ trials, [offline practice](SnapLens/Games/JavelinChallenge/PlayOffline.html) and [gameplay preview](SnapLens/Games/JavelinChallenge/preview.mp4).
+
+[Don't Cut It!](SnapLens/Games/DontCutIt) is a parcel-cutting game with a raccoon, timed rounds, sound effects and a native leaderboard. Open `DontCutIt.esproj` in Lens Studio 5.26. See the [preview](SnapLens/Games/DontCutIt/preview.mp4) and [submission notes](SnapLens/Games/DontCutIt/publishing/Submission.txt). Run `node SnapLens/Games/DontCutIt/tools/test.cjs` for offline gameplay checks.

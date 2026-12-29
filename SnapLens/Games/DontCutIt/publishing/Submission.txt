@@ -1,0 +1,39 @@
+DONT CUT IT   /   SNAPCHAT RELEASE CHECKLIST
+
+Status
+Local checks passed for 74 script inputs, 30 simulated rounds and video decoding.
+The saved project includes icon.png and preview.mp4. The publishing folder also contains the original media.
+Live Snapchat testing, editor validation and submission are still pending.
+
+Listing name
+Dont Cut It
+
+Description
+Cut the yellow tape before the raccoon grabs your parcel! Dodge the red X, collect five prizes and challenge a friend to beat your score.
+
+Suggested tags
+game, arcade, unboxing, raccoon, challenge
+
+In Lens Studio
+1. Open DontCutIt.esproj in Lens Studio 5.26.
+2. In Project Settings, check that the platform is Snapchat and the name is Dont Cut It.
+3. Under Distribution Settings, confirm the crop or import publishing/LensIcon.png as the Lens Icon. Check the circular crop.
+4. If the preview is missing, choose Upload Video With Lens for publishing/LensPreview.mp4. The video already contains the game.
+5. Save, reopen Project Settings and confirm that both previews appear. Check the compiled Lens size and clear any validation errors.
+
+On-phone checks
+1. Tap PLAY. Tap a yellow strip twice. Only the first tap should add points.
+2. Finish the yellow strips to drop a toy into the bin. Avoid red X strips.
+3. Pause and resume. Let the bar empty to lose a heart. Lose all three hearts and tap PLAY AGAIN.
+4. Check the best score after reopening. Check the buttons are clear of Snapchat controls.
+5. If you want to post a real score, tap the green line on the results card. Check for the confirmation, then open LEADERBOARD.
+6. Choose MENU, then CHALLENGE. Capture a Snap and check the score card before choosing any recipients.
+
+Submission
+Confirm the correct Snapchat profile and visibility, review the listing and submit for review when ready.
+
+The game saves your best score and prize collection locally. Every fifth parcel doubles cut points.
+A perfect cut lands within 2.7% of the screen width from the strip centre. A clean parcel has all perfect cuts.
+The nine-second preview uses the game script, simulated taps, the snip sound and the error buzz.
+It is not a capture from a phone. No account submission has been made.
+
