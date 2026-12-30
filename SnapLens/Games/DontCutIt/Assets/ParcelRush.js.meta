@@ -34,6 +34,7 @@
     bandit: false
     beat: false
     best: false
+    bestGap: false
     blade: false
     bonus: false
     buzz: false
@@ -47,6 +48,16 @@
     green: false
     heart: false
     help: false
+    ink0: false
+    ink1: false
+    ink2: false
+    ink3: false
+    ink4: false
+    ink5: false
+    ink6: false
+    ink7: false
+    ink8: false
+    ink9: false
     leaderboard: false
     lost: false
     n0: false
@@ -66,43 +77,32 @@
     parcel: false
     pauseBtn: false
     paused: false
+    personalBest: false
     play: false
+    postNow: false
     publishScore: false
     ranking: false
     red: false
+    results: false
     resume: false
+    retryPost: false
     safeTape: false
     seam: false
     sendHint: false
+    sending: false
+    sent: false
     shop: false
     snip: false
-    results: false
-    ink0: false
-    ink1: false
-    ink2: false
-    ink3: false
-    ink4: false
-    ink5: false
-    ink6: false
-    ink7: false
-    ink8: false
-    ink9: false
-    postNow: false
-    sent: false
-    sending: false
-    retryPost: false
-    zeroRun: false
-    unavailable: false
-    personalBest: false
-    tiedBest: false
-    bestGap: false
     spriteMat: false
     stolen: false
     teddy: false
     ten: false
+    tiedBest: false
     title: false
     twenty: false
+    unavailable: false
     waiting: false
+    zeroRun: false
   ScriptTypesHidden:
     {}
   ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
@@ -112,7 +112,27 @@
   Attachments:
     []
   DefaultScriptInputs:
-    - leaderboard: !<reference.LeaderboardModule> 00000000-0000-0000-0000-000000000000
+    - bestGap: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      tiedBest: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      personalBest: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      unavailable: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      zeroRun: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      retryPost: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      sending: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      sent: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      postNow: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink9: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink8: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink7: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink6: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink5: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink4: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink3: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink2: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink1: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ink0: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      results: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      leaderboard: !<reference.LeaderboardModule> 00000000-0000-0000-0000-000000000000
       buzz: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
       snip: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
       publishScore: !<reference.Texture> 00000000-0000-0000-0000-000000000000
@@ -165,26 +185,6 @@
       ten: !<reference.Texture> 00000000-0000-0000-0000-000000000000
       title: !<reference.Texture> 00000000-0000-0000-0000-000000000000
       twenty: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      results: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      ink0: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      ink1: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      ink2: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      ink3: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      ink4: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      ink5: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      ink6: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      ink7: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      ink8: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      ink9: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      postNow: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      sent: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      sending: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      retryPost: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      zeroRun: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      unavailable: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      personalBest: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      tiedBest: !<reference.Texture> 00000000-0000-0000-0000-000000000000
-      bestGap: !<reference.Texture> 00000000-0000-0000-0000-000000000000
       spriteMat: !<reference.Material> 00000000-0000-0000-0000-000000000000
   ScriptTypes:
     -

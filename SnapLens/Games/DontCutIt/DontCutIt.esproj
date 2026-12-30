@@ -28,7 +28,7 @@ metaInfo:
   platformBundlesEnabled: false
   allowSuspend: false
   iconHash: 8b268e06044553d761d687fa5700193b
-  videoPreviewHash: e628da06defa337ce7ab1f694e86bed2
+  videoPreviewHash: 1aa5ef63f6b452e77a8ca07bac8a601a
   localizationsHash: ""
   fromTemplateName: Empty Project
   fromTemplateUrl: Lens Studio 5.0.9.24031623

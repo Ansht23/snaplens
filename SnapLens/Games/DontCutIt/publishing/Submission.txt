@@ -22,18 +22,18 @@ In Lens Studio
 5. Save, reopen Project Settings and confirm that both previews appear. Check the compiled Lens size and clear any validation errors.
 
 On-phone checks
-1. Tap PLAY. Tap a yellow strip twice. Only the first tap should add points.
-2. Finish the yellow strips to drop a toy into the bin. Avoid red X strips.
+1. Watch the automatic demonstration, toggle sound, then tap PLAY. Tap a dashed strip twice. The first tap scores and the second costs a life.
+2. The first four parcels have two cuts each. Later layouts use two to four cuts, with the first red strip on parcel eleven and up to five strips total. A tap on blank cardboard or red tape costs one heart. Finished cuts stay open.
 3. Pause and resume. Let the bar empty to lose a heart. Lose all three hearts and tap PLAY AGAIN.
 4. Check the best score after reopening. Check the buttons are clear of Snapchat controls.
-5. If you want to post a real score, tap the green line on the results card. Check for the confirmation, then open LEADERBOARD.
+5. If you want to post a real score, tap the green line on the results card. Check for the confirmation, then open LEADERBOARD. Check Friends, Global and My runs. The named DontCutIt board uses a 365-day lifetime. My runs is local.
 6. Choose MENU, then CHALLENGE. Capture a Snap and check the score card before choosing any recipients.
 
 Submission
 Confirm the correct Snapchat profile and visibility, review the listing and submit for review when ready.
 
-The game saves your best score and prize collection locally. Every fifth parcel doubles cut points.
-A perfect cut lands within 2.7% of the screen width from the strip centre. A clean parcel has all perfect cuts.
-The nine-second preview uses the game script, simulated taps, the snip sound and the error buzz.
+The game saves your best score, sound preference and prize collection locally. Every fifth parcel doubles cut points.
+A perfect cut lands within 1.2% of the screen width from the strip centre. A clean parcel has all perfect cuts.
+The latest standalone gameplay demo is publishing/Gameplay.mp4. The project retains its saved preview.mp4.
 It is not a capture from a phone. No account submission has been made.
 

@@ -9,6 +9,8 @@
   RenderPreviewOutput: !<reference> 923415f5-4245-4675-ade1-6d69d6d23e71
   RenderOverlayOutput: !<reference> 00000000-0000-0000-0000-000000000000
   PhysicsRootWorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  HiddenInCaptureLayers: 0
+  HiddenInDisplayLayers: 0
   PrefabPreviewEnvironmentInitialized: false
   PrefabPreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000
 - !<SceneObject/00000000-0000-0065-0000-000000000064>
@@ -70,6 +72,37 @@
     {}
   ScriptInputs:
     "":
+      bestGap: !<reference.Texture> 23ba8cc1-bef9-4f54-992f-5333126172b0
+      tiedBest: !<reference.Texture> 7e449316-5454-40d1-a924-c6feaf26b234
+      personalBest: !<reference.Texture> aa216ade-910e-4f8b-b270-bfbf2b140e1c
+      unavailable: !<reference.Texture> bb6cc940-1407-4642-a3c4-eb09c80fcf4e
+      zeroRun: !<reference.Texture> bad186a8-ff79-4e67-bd42-d05ffcfe4544
+      retryPost: !<reference.Texture> 76aeee29-69e9-4aeb-8d6d-d11987a633ed
+      sending: !<reference.Texture> f8634978-4712-4b86-b004-e94b4f8f92c7
+      sent: !<reference.Texture> 77b75765-98a6-470f-b97f-32db7598e91b
+      postNow: !<reference.Texture> eb030d74-9963-47d0-b8ea-db5b325217c8
+      ink9: !<reference.Texture> bc5d2659-e4eb-4549-aa2d-0cb30b9cfecc
+      ink8: !<reference.Texture> 19b577cf-7140-4b2f-93e4-9bbf8ecd5b1b
+      ink7: !<reference.Texture> 70bc6491-bfcf-472e-8553-6b1579048fdd
+      ink6: !<reference.Texture> 4e476ec8-f83a-4392-bf83-acfd96dcfdcf
+      ink5: !<reference.Texture> dd16870d-1bd3-4d60-8814-c9bb7da056f9
+      ink4: !<reference.Texture> 37d072c7-6636-497b-a10c-0425cb12fa97
+      ink3: !<reference.Texture> 2d051cf8-3630-4dc4-a1f7-0c52b45ce435
+      ink2: !<reference.Texture> d5543d12-4457-4f96-ba5a-dd743e42d171
+      ink1: !<reference.Texture> 576c5308-611b-4320-9a1b-e38ac1f6bb9b
+      ink0: !<reference.Texture> ae78261d-2ab3-43d8-84a8-2ac2461d2b6d
+      results: !<reference.Texture> 1a868ed1-d230-42d3-a77a-9eae74c49a5c
+      leaderboard: !<reference.LeaderboardModule> b64949b3-b8e6-4e2f-9ebb-ef25f6f223d5
+      buzz: !<reference.AudioTrackAsset> 547764e1-94bb-417a-942e-68d770e457fd
+      snip: !<reference.AudioTrackAsset> 6aa0da25-ceca-47f1-b737-1a93c4e52ca4
+      publishScore: !<reference.Texture> dc51af86-f6e1-4bc3-a5a2-ef3352691208
+      waiting: !<reference.Texture> 20ee027f-70a2-4088-8a9c-4ce2b35bc8fc
+      offline: !<reference.Texture> 9cffc2eb-9efc-44fe-88b5-c36f7fb8981c
+      closeCard: !<reference.Texture> b687cad3-a576-4874-97b7-c0c8529cc140
+      sendHint: !<reference.Texture> 40e278c7-5fc3-4a5b-b3dc-a22184db5618
+      beat: !<reference.Texture> fa3806a8-57d7-4d8d-81c5-e684b345d15b
+      duel: !<reference.Texture> b33bdeb2-d103-4b7b-a689-69cdc5480e09
+      ranking: !<reference.Texture> 34707e9d-9343-46f3-995f-992a1287c26a
       again: !<reference.Texture> 36d3d5eb-e42a-452a-b3cb-3c2e337e22f1
       badTape: !<reference.Texture> 13ea43ea-5305-4303-9c4c-750348afacf7
       bandit: !<reference.Texture> 5822993f-8407-453e-bd04-be9bbfdf53a3
@@ -112,37 +145,6 @@
       ten: !<reference.Texture> 5edb5c22-c3da-4095-8872-b31b18a1582f
       title: !<reference.Texture> 7542b939-456a-4928-addd-358893b3ffea
       twenty: !<reference.Texture> 40e9ad83-b1bb-4731-b590-7676977e5f73
-      ranking: !<reference.Texture> 34707e9d-9343-46f3-995f-992a1287c26a
-      duel: !<reference.Texture> b33bdeb2-d103-4b7b-a689-69cdc5480e09
-      beat: !<reference.Texture> fa3806a8-57d7-4d8d-81c5-e684b345d15b
-      sendHint: !<reference.Texture> 40e278c7-5fc3-4a5b-b3dc-a22184db5618
-      closeCard: !<reference.Texture> b687cad3-a576-4874-97b7-c0c8529cc140
-      offline: !<reference.Texture> 9cffc2eb-9efc-44fe-88b5-c36f7fb8981c
-      waiting: !<reference.Texture> 20ee027f-70a2-4088-8a9c-4ce2b35bc8fc
-      publishScore: !<reference.Texture> dc51af86-f6e1-4bc3-a5a2-ef3352691208
-      snip: !<reference.AudioTrackAsset> 6aa0da25-ceca-47f1-b737-1a93c4e52ca4
-      buzz: !<reference.AudioTrackAsset> 547764e1-94bb-417a-942e-68d770e457fd
-      leaderboard: !<reference.LeaderboardModule> b64949b3-b8e6-4e2f-9ebb-ef25f6f223d5
-      results: !<reference.Texture> 1a868ed1-d230-42d3-a77a-9eae74c49a5c
-      ink0: !<reference.Texture> ae78261d-2ab3-43d8-84a8-2ac2461d2b6d
-      ink1: !<reference.Texture> 576c5308-611b-4320-9a1b-e38ac1f6bb9b
-      ink2: !<reference.Texture> d5543d12-4457-4f96-ba5a-dd743e42d171
-      ink3: !<reference.Texture> 2d051cf8-3630-4dc4-a1f7-0c52b45ce435
-      ink4: !<reference.Texture> 37d072c7-6636-497b-a10c-0425cb12fa97
-      ink5: !<reference.Texture> dd16870d-1bd3-4d60-8814-c9bb7da056f9
-      ink6: !<reference.Texture> 4e476ec8-f83a-4392-bf83-acfd96dcfdcf
-      ink7: !<reference.Texture> 70bc6491-bfcf-472e-8553-6b1579048fdd
-      ink8: !<reference.Texture> 19b577cf-7140-4b2f-93e4-9bbf8ecd5b1b
-      ink9: !<reference.Texture> bc5d2659-e4eb-4549-aa2d-0cb30b9cfecc
-      postNow: !<reference.Texture> eb030d74-9963-47d0-b8ea-db5b325217c8
-      sent: !<reference.Texture> 77b75765-98a6-470f-b97f-32db7598e91b
-      sending: !<reference.Texture> f8634978-4712-4b86-b004-e94b4f8f92c7
-      retryPost: !<reference.Texture> 76aeee29-69e9-4aeb-8d6d-d11987a633ed
-      zeroRun: !<reference.Texture> bad186a8-ff79-4e67-bd42-d05ffcfe4544
-      unavailable: !<reference.Texture> bb6cc940-1407-4642-a3c4-eb09c80fcf4e
-      personalBest: !<reference.Texture> aa216ade-910e-4f8b-b270-bfbf2b140e1c
-      tiedBest: !<reference.Texture> 7e449316-5454-40d1-a924-c6feaf26b234
-      bestGap: !<reference.Texture> 23ba8cc1-bef9-4f54-992f-5333126172b0
       spriteMat: !<reference.Material> 11f1f1af-d191-408a-bfd2-87c74bfc053b
   ScriptTypes:
     "":

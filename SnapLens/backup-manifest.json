@@ -1,7 +1,7 @@
 {
   "createdAt": "2026-12-24T05:04:59.851Z",
   "projectCount": 32,
-  "bytes": 130935381,
+  "bytes": 131962602,
   "files": [
     {
       "source": "MangoMania/Assets/Audio/boundary.wav",
@@ -5094,14 +5094,14 @@
     {
       "source": "DontCutIt/Assets/ParcelRush.js",
       "file": "SnapLens/Games/DontCutIt/Assets/ParcelRush.js",
-      "bytes": 15903,
-      "sha256": "689446a5c84d0798f93a8f7b9aa6eb34ce6d74fffbed9a53e7d9efa01b836035"
+      "bytes": 24465,
+      "sha256": "14b9bad8fc1bc3fef6859c27f33d40c1f19bac0931f66070291d26719bb9a38b"
     },
     {
       "source": "DontCutIt/Assets/ParcelRush.js.meta",
       "file": "SnapLens/Games/DontCutIt/Assets/ParcelRush.js.meta",
       "bytes": 7748,
-      "sha256": "2ee6fd6c7348379d7fc732f4eb23abc7b6932256a694651651939dbb5cc06732"
+      "sha256": "0b9715a3be6529a30903278002cbaf4eafbf6f4e5f06500a91b78df82a2adc16"
     },
     {
       "source": "DontCutIt/Assets/Render Target.renderTarget",
@@ -5118,8 +5118,8 @@
     {
       "source": "DontCutIt/Assets/Scene.scene",
       "file": "SnapLens/Games/DontCutIt/Assets/Scene.scene",
-      "bytes": 7725,
-      "sha256": "c3268e11320cebedae334b0485077894ced990d89663377df97ed73c29925f6b"
+      "bytes": 7779,
+      "sha256": "0b831bf6677395d603fd8f2f4b3b27df8f808d199e8d3027a838a1dcd4832a76"
     },
     {
       "source": "DontCutIt/Assets/Scene.scene.meta",
@@ -5142,8 +5142,8 @@
     {
       "source": "DontCutIt/Assets/again.png",
       "file": "SnapLens/Games/DontCutIt/Assets/again.png",
-      "bytes": 9641,
-      "sha256": "d156d3a0c23ea5d3e4f78803aef3137d5bc27e34a539e2389447e132aecaf55f"
+      "bytes": 9312,
+      "sha256": "c9f928c626f5b033eb05b875cc01919f664850e88a0c2205e244a6e45f937fde"
     },
     {
       "source": "DontCutIt/Assets/again.png.meta",
@@ -5310,8 +5310,8 @@
     {
       "source": "DontCutIt/Assets/full.png",
       "file": "SnapLens/Games/DontCutIt/Assets/full.png",
-      "bytes": 11173,
-      "sha256": "e7a358f095763da52fb0019f37a179cf5ae27721d1232ab9e0fdd5bb5c556d15"
+      "bytes": 21640,
+      "sha256": "0f5e7eabb222e493ccb70111489922a890578d05cad227b7defb5f01c83e69f0"
     },
     {
       "source": "DontCutIt/Assets/full.png.meta",
@@ -5358,8 +5358,8 @@
     {
       "source": "DontCutIt/Assets/help.png",
       "file": "SnapLens/Games/DontCutIt/Assets/help.png",
-      "bytes": 11563,
-      "sha256": "6b54d3be1098b967aca6da17357a7b77ce2b4e9c1eb1762cdf9472e2cc1ea02d"
+      "bytes": 54537,
+      "sha256": "17c2be874669c6f7dd3444115bf869be8eb6c03515a50df5df53f837cccd4052"
     },
     {
       "source": "DontCutIt/Assets/help.png.meta",
@@ -5502,8 +5502,8 @@
     {
       "source": "DontCutIt/Assets/lost.png",
       "file": "SnapLens/Games/DontCutIt/Assets/lost.png",
-      "bytes": 13628,
-      "sha256": "cef084a58cb6a0231c768849f2b7db49c84f3ffe5c5370fdf9ecf9a169875dba"
+      "bytes": 13040,
+      "sha256": "495b7e2453551cd5d6b174f8d82110a463ff906470a76c59fa15d17766c64f9f"
     },
     {
       "source": "DontCutIt/Assets/lost.png.meta",
@@ -5754,8 +5754,8 @@
     {
       "source": "DontCutIt/Assets/publishScore.png",
       "file": "SnapLens/Games/DontCutIt/Assets/publishScore.png",
-      "bytes": 10572,
-      "sha256": "988f5208ef8cdf50c81c3ab57d5306394edf38628df9f61f74aaffe135cd83d7"
+      "bytes": 22377,
+      "sha256": "322fe8f14c975cc4ce7c70a2b59558ae18389f0d97177b52565bece26afd4461"
     },
     {
       "source": "DontCutIt/Assets/publishScore.png.meta",
@@ -5826,8 +5826,8 @@
     {
       "source": "DontCutIt/Assets/safeTape.png",
       "file": "SnapLens/Games/DontCutIt/Assets/safeTape.png",
-      "bytes": 2994,
-      "sha256": "6e2b167f7ec39d304dcd3b035b4552e9218298efbedf5625d5324e8f167c1247"
+      "bytes": 4144,
+      "sha256": "ec3a089fbfd0b15912f09609d65788791601372fbba454808577f64ce7e123ad"
     },
     {
       "source": "DontCutIt/Assets/safeTape.png.meta",
@@ -6019,7 +6019,7 @@
       "source": "DontCutIt/DontCutIt.esproj",
       "file": "SnapLens/Games/DontCutIt/DontCutIt.esproj",
       "bytes": 1200,
-      "sha256": "e4d393a7565313c2457c0cf49a469da3557ccb9804304ab55c31ac55eb4b10b0"
+      "sha256": "cf2ef8d39548705608f0975ab64ec17f7f94aae736e938f58f0c95c97e95612f"
     },
     {
       "source": "DontCutIt/icon.png",
@@ -6030,8 +6030,8 @@
     {
       "source": "DontCutIt/preview.mp4",
       "file": "SnapLens/Games/DontCutIt/preview.mp4",
-      "bytes": 746816,
-      "sha256": "6bd335774ab5d3f1692133483b91ab1b42c16e957092764394f9f1c2194802c5"
+      "bytes": 518620,
+      "sha256": "73e05377c9d29f7efa06924247c5074b391ef31736351e712bc607a3bf06aa64"
     },
     {
       "source": "DontCutIt/publishing/GameOver.png",
@@ -6054,15 +6054,21 @@
     {
       "source": "DontCutIt/publishing/Submission.txt",
       "file": "SnapLens/Games/DontCutIt/publishing/Submission.txt",
-      "bytes": 2186,
-      "sha256": "fbdb0b92b2236fb6e9bd8888862dbfe70fe7c0ae367179ab02886d842feb5118"
+      "bytes": 2540,
+      "sha256": "52f548764bca39ac0d9c818e18fbb77a4ea0b96c99b0c07e613425521add6bd4"
     },
     {
       "source": "DontCutIt/tools/test.cjs",
       "file": "SnapLens/Games/DontCutIt/tools/test.cjs",
-      "bytes": 3140,
-      "sha256": "83ca829be28ea40105c2550a39f3eccabb6fc86f5c3d3b81cdd9e2ef7011b076"
+      "bytes": 5367,
+      "sha256": "84f7efba0dabdb4bbc4d2e442a35f96d5453013bf90d5eb839893bcee8ca7994"
+    },
+    {
+      "source": "DontCutIt/publishing/Gameplay.mp4",
+      "file": "SnapLens/Games/DontCutIt/publishing/Gameplay.mp4",
+      "bytes": 1178741,
+      "sha256": "c02d2f49c1a57a1c4f521c395db67f43a1196d4c64c04b87f600d2fb4c441042"
     }
   ],
-  "updatedAt": "2026-12-29T15:44:33.299Z"
+  "updatedAt": "2026-12-30T05:01:21.530Z"
 }
